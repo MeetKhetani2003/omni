@@ -1,0 +1,21 @@
+location: Spawn:94.509:87.000:63.782
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&6💰 &e&lᴄʀᴇᴀᴛᴇ ʏᴏᴜʀ ᴏᴡɴ ꜱʜᴏᴘ &6💹'
+    height: 0.5
+  - content: '&fHow to create a chest shop?'
+  - content: '&aLook at a chest, hold an item '
+  - content: '&ain your hand and use the command:'
+  - content: '&e→ /qs create [price]'
+  - content: '&f'
+  - content: '&b💡 &lʜɪɴᴛ'
+  - content: '&fCreate &a/pwarp create [name] &fin your '
+  - content: '&fzone so that users can visit your shop.'
+    height: 0.3
+  actions: {}

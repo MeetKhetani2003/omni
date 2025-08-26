@@ -1,0 +1,39 @@
+tokenCount: 2
+tokens:
+  '0':
+    identifier: lucky
+    itemstack:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TRIPWIRE_HOOK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"☘ ʟᴜᴄᴋʏ ᴄᴀʀᴅ ✪","italic":false,"color":"green"}'
+        lore:
+        - '{"text":"","italic":false,"color":"white"}'
+        - '{"text":" →  ","extra":[{"text":"ᴜꜱᴇ ɪᴛ ᴛᴏ ᴏᴘᴇɴ ᴛʜᴇ ʟᴜᴄᴋ ʀᴏʏᴀʟᴇ  ","color":"white"}],"italic":false,"color":"green"}'
+        - '{"text":"","italic":false,"color":"white"}'
+        - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/mobcoins
+          ","color":"green"}],"color":"white"}],"italic":false,"color":"green"}'
+        - '{"text":"","italic":false,"color":"white"}'
+        enchants:
+          minecraft:smite: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        PublicBukkitValues: |-
+          {
+              "mythicmobs:type": "lucky_card"
+          }
+  '1':
+    identifier: default
+    itemstack:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLD_NUGGET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Token","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+        lore:
+        - '{"text":"","extra":[{"text":"Default Slot Machine Token","strikethrough":false,"obfuscated":false,"bold":false,"italic":true,"underlined":false,"color":"aqua"}]}'

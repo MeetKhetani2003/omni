@@ -1,0 +1,55 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 110.235.239.222
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1755564800632
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755566594080
+  login: 1755566201273
+money: '24736.12'
+last-account-name: X_XJustinBGX_X
+lastlocation:
+  world: 1f2cebf7-5442-4443-a589-82830ef43dff
+  world-name: world_nether
+  x: 1301.2475514111475
+  y: 32.875
+  z: 5017.1705355174145
+  yaw: 96.75115203857422
+  pitch: 9.787125587463379
+logoutlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 92.58068232864342
+  y: 83.0
+  z: 101.62551469058452
+  yaw: 122.81365966796875
+  pitch: 17.216663360595703
+homes:
+  myhome:
+    world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+    world-name: world
+    x: 2676.4182137873204
+    y: 73.0
+    z: -3624.5150653035043
+    yaw: 42.301513671875
+    pitch: 19.38714599609375
+  home:
+    world: 1f2cebf7-5442-4443-a589-82830ef43dff
+    world-name: world_nether
+    x: 1996.300000011921
+    y: 74.0
+    z: 2761.324043009922
+    yaw: -37.95050048828125
+    pitch: 26.100008010864258

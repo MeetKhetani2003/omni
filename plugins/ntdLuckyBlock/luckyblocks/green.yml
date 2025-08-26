@@ -1,0 +1,83 @@
+texture: 1b7a1c5da1d362fa357db9889fa6a06a6032e24508481daca914e762660b948
+
+name: '&aMoney LuckyBlock'
+lore:
+- '&7Place me :D'
+
+shop: false
+price: 250
+
+animation: true
+animation_type: MOBSPAWNER_FLAMES
+
+craft:
+  default: false
+  custom: false
+eco: false
+drop:
+  '0':
+  - 'ENTITY : SLIME : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '1':
+  - 'ENTITY : SKELETON : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '2':
+  - 'CONSOLE : eco give %player% 10000'
+  '3':
+  - 'ENTITY : CREEPER : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '4':
+  - 'ENTITY : ZOMBIE : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '5':
+  - 'CONSOLE : eco give %player% 20000'
+  '6':
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '7':
+  - 'SPECIAL : PIG : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '8':
+  - 'CONSOLE : eco give %player% 30000'
+  '9':
+  - 'SPECIAL : WATER_BUCKET : 64'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '10':
+  - 'SPECIAL : LIGHTNING : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '11':
+  - 'CONSOLE : eco give %player% 40000'
+  '12':
+  - 'SPECIAL : EXPERIENCE_EXPLOSION : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '13':
+  - 'SPECIAL : PIG : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '14':
+  - 'CONSOLE : eco give %player% 50000'
+  '15':
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '16':
+  - 'SPECIAL : PIG : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '17':
+  - 'CONSOLE : eco give %player% 60000'
+  '18':
+  - 'ENTITY : CREEPER : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '19':
+  - 'ENTITY : ZOMBIE : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '20':
+  - 'CONSOLE : eco give %player% 100000'
+  '21':
+  - 'ENTITY : SLIME : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '22':
+  - 'ENTITY : SKELETON : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '23':
+  - 'CONSOLE : eco give %player% 70000'
+  '24':
+  - 'CONSOLE : eco give %player% 80000'
+  '25':
+  - 'CONSOLE : eco give %player% 5000'

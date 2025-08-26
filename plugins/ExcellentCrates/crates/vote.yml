@@ -1,0 +1,1095 @@
+Name: '#FEEE11&lᴠ#FEEC20&lᴏ#FEEA2F&lᴛ#FDE83E&lᴇ #FDE55B&lᴄ#FDE36A&lʀ#FCE179&lᴀ#FCDF88&lᴛ#FCDD97&lᴇ &e🎁'
+Permission_Required: false
+Opening:
+  Cooldown: 0
+Key:
+  Required: true
+  Ids:
+  - vote
+Block:
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: true
+    Template: vote
+    Y_Offset: 0.0
+  Effect:
+    Model: helix
+    Particle:
+      Name: ANGRY_VILLAGER
+  Positions:
+  - 99,83,117,Spawn
+Milestones:
+  Repeatable: false
+Rewards:
+  List:
+    arrow:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:64,id:"minecraft:arrow"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:64,id:"minecraft:arrow"}'
+            DataVersion: 4189
+    bow:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:bow"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:bow"}'
+            DataVersion: 4189
+    carrot:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:64,id:"minecraft:carrot"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:64,id:"minecraft:carrot"}'
+            DataVersion: 4189
+    chainmail_boots:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:chainmail_boots"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:chainmail_boots"}'
+            DataVersion: 4189
+    coal:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:32,id:"minecraft:coal"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:32,id:"minecraft:coal"}'
+            DataVersion: 4189
+    copper_ingot:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:64,id:"minecraft:copper_ingot"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:64,id:"minecraft:copper_ingot"}'
+            DataVersion: 4189
+    diamond:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:4,id:"minecraft:diamond"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:4,id:"minecraft:diamond"}'
+            DataVersion: 4189
+    diamond_chestplate:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:diamond_chestplate"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:diamond_chestplate"}'
+            DataVersion: 4189
+    diamond_pickaxe:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:diamond_pickaxe"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:diamond_pickaxe"}'
+            DataVersion: 4189
+    diamond_sword:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:diamond_sword"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:diamond_sword"}'
+            DataVersion: 4189
+    emerald:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:8,id:"minecraft:emerald"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:8,id:"minecraft:emerald"}'
+            DataVersion: 4189
+    ender_pearl:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:4,id:"minecraft:ender_pearl"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:4,id:"minecraft:ender_pearl"}'
+            DataVersion: 4189
+    flint_and_steel:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:flint_and_steel"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:flint_and_steel"}'
+            DataVersion: 4189
+    gold_ingot:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:8,id:"minecraft:gold_ingot"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:8,id:"minecraft:gold_ingot"}'
+            DataVersion: 4189
+    golden_leggings:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:golden_leggings"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:golden_leggings"}'
+            DataVersion: 4189
+    iron_axe:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:iron_axe"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:iron_axe"}'
+            DataVersion: 4189
+    iron_helmet:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:iron_helmet"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:iron_helmet"}'
+            DataVersion: 4189
+    iron_ingot:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:16,id:"minecraft:iron_ingot"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:16,id:"minecraft:iron_ingot"}'
+            DataVersion: 4189
+    lapis_lazuli:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:16,id:"minecraft:lapis_lazuli"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:16,id:"minecraft:lapis_lazuli"}'
+            DataVersion: 4189
+    lava_bucket:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:lava_bucket"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:lava_bucket"}'
+            DataVersion: 4189
+    netherite_ingot:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:netherite_ingot"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:netherite_ingot"}'
+            DataVersion: 4189
+    oak_log:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:64,id:"minecraft:oak_log"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:64,id:"minecraft:oak_log"}'
+            DataVersion: 4189
+    redstone_dust:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:16,id:"minecraft:redstone"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:16,id:"minecraft:redstone"}'
+            DataVersion: 4189
+    shield:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:shield"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:shield"}'
+            DataVersion: 4189
+    spyglass:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:spyglass"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:spyglass"}'
+            DataVersion: 4189
+    steak:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:64,id:"minecraft:cooked_beef"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:64,id:"minecraft:cooked_beef"}'
+            DataVersion: 4189
+    totem_of_undying:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:totem_of_undying"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:totem_of_undying"}'
+            DataVersion: 4189
+    water_bucket:
+      Type: ITEM
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:1,id:"minecraft:water_bucket"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{count:1,id:"minecraft:water_bucket"}'
+            DataVersion: 4189
+    __1:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{PublicBukkitValues:{"excellentcrates:crate_key.id":"rare"}},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#11BFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#17AAFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#1C95FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#2280FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#286BFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴋ","underlined":false},{"bold":true,"color":"#2D56FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#3341FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ","underlined":false}],"text":""}''},count:1,id:"minecraft:cyan_candle"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    __3:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{PublicBukkitValues:{"excellentcrates:crate_key.id":"legendary"}},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF7E14","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#FF891D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FF9426","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#FF9F2F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FFAA38","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#FFB541","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#FFBF4B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFCA54","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFD55D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFE066","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴋ","underlined":false},{"bold":true,"color":"#FFEB6F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FFF678","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ","underlined":false}],"text":""}''},count:1,id:"minecraft:orange_candle"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    __2:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{PublicBukkitValues:{"excellentcrates:crate_key.id":"money"}},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#14FF16","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#19FF33","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#1FFF50","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#24FF6D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#2AFF8B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#2FFFA8","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴋ","underlined":false},{"bold":true,"color":"#35FFC5","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#3AFFE2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ","underlined":false}],"text":""}''},count:1,id:"minecraft:lime_candle"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    __4:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{PublicBukkitValues:{"excellentcrates:crate_key.id":"omni"}},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#8B18BB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#821AC6","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#791CD2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#711EDD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+              ","underlined":false},{"bold":true,"color":"#6820E8","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴋ","underlined":false},{"bold":true,"color":"#5F22F4","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#5624FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ","underlined":false}],"text":""}''},count:1,id:"minecraft:purple_candle"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    __5:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{PublicBukkitValues:{"excellentcrates:crate_key.id":"vote"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"#FBEE00","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴠᴏᴛᴇ ᴋᴇʏ","underlined":false}],"text":""}''},count:3,id:"minecraft:yellow_candle"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    _:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{PublicBukkitValues:{"excellentcrates:crate_key.id":"spawner"}},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF1EE2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#FF2EE5","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴘ","underlined":false},{"bold":true,"color":"#FE3EE8","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false},{"bold":true,"color":"#FE4FEC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FD5FEF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#FD6FF2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FC7FF5","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ
+              ","underlined":false},{"bold":true,"color":"#FC90F9","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴋ","underlined":false},{"bold":true,"color":"#FBA0FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FBB0FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ","underlined":false}],"text":""}''},count:1,id:"minecraft:pink_candle"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+
+Last_Opener: ezLinpar
+Last_Reward: Elytra
+_dataver: 600
+ItemProvider:
+  Type: VANILLA
+  Tag:
+    Value: '{count:1,id:"minecraft:yellow_shulker_box"}'
+    DataVersion: 4189
+Preview:
+  Enabled: true
+  Id: default
+Animation:
+  Enabled: true
+  Id: enclosing
+Description: []
+ItemStackable: true

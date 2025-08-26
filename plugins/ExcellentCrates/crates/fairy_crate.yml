@@ -1,0 +1,708 @@
+Name: Fairy Crate
+Description: []
+ItemProvider:
+  Type: VANILLA
+  Tag:
+    Value: '{components:{"minecraft:custom_name":''{"bold":false,"extra":["Fairy Crate Crate"],"italic":false,"obfuscated":false,"strikethrough":false,"text":"","underlined":false}'',"minecraft:hide_additional_tooltip":{},"minecraft:profile":{id:[I;-850160402,1534147744,-2009838519,1945945916],name:"1ff041976a09dd05",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWZmMDQxOTc2YTA5ZGQwNTNlM2QxZDRlNjExYWFjMDk1OTRkNzRmYzcxYTBlYzRkYTAxMTA0MTZkMzE3ZGJhOCJ9fX0="}]}},count:1,id:"minecraft:player_head"}'
+    DataVersion: 4189
+ItemStackable: false
+Permission_Required: false
+Preview:
+  Enabled: true
+  Id: default
+Animation:
+  Enabled: true
+  Id: csgo
+Opening:
+  Cooldown: 0
+Key:
+  Required: true
+  Ids:
+  - fairy
+Block:
+  Positions:
+  - 0,81,56,Spawn
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: true
+    Template: default
+    Y_Offset: 0.0
+  Effect:
+    Model: none
+    Particle:
+      Name: CLOUD
+Milestones:
+  Repeatable: false
+_dataver: 600
+Rewards:
+  List:
+    fairy_helmet:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairyhelmet",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10001.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FBDE1E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FBE135","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FCE54B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FCE862","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FDEB78","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FDEF8F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#FDF2A5","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FEF5BC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#FEF8D2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#FFFCE9","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false}],"text":""}'',"minecraft:dyed_color":{rgb:11433260,show_in_tooltip:0b},"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Helmet"}''},count:1,id:"minecraft:leather_helmet"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_chestplate:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairychestplate",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10002.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FBDE1E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FBE02E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FCE33E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FCE54E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FCE75E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FCEA6E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#FDEC7E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#FDEF8F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FDF19F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#FEF3AF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#FEF6BF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴘ","underlined":false},{"bold":true,"color":"#FEF8CF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#FEFADF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFFDEF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:dyed_color":{rgb:11433260,show_in_tooltip:0b},"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Chestplate"}''},count:1,id:"minecraft:leather_chestplate"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_leggings:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairyleggings",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10002.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FBDE1E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FBE131","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FCE444","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FCE656","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FCE969","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FDEC7C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#FDEF8F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FDF1A1","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#FEF4B4","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#FEF7C7","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FEFADA","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#FFFCEC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false}],"text":""}'',"minecraft:dyed_color":{rgb:11433260,show_in_tooltip:0b},"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Leggings"}''},count:1,id:"minecraft:leather_leggings"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_boots:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairyboots",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10002.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FBDE1E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FBE237","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FCE550","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FCE969","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FDED82","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FDF09B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʙ","underlined":false},{"bold":true,"color":"#FEF4B4","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#FEF8CD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#FFFBE6","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false}],"text":""}'',"minecraft:dyed_color":{rgb:11433260,show_in_tooltip:0b},"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Boots"}''},count:1,id:"minecraft:leather_boots"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_wing:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_wing",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10018.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEB65","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFEE7B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFF191","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF4A7","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF6BD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false},{"bold":true,"color":"#FFF9D3","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFFCE9","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Wing"}''},count:1,id:"minecraft:paper"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_sword:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_sword",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10019.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FBDE1E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FBE237","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FCE550","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FCE969","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FDED82","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FDF09B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#FEF4B4","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false},{"bold":true,"color":"#FEF8CD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#FFFBE6","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Sword"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_greatsword:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_greatsword",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10014.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEA5C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFEB68","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFED75","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFEF81","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF08E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#FFF29A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF4A7","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FFF5B4","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFF7C0","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#FFF8CD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#FFFAD9","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false},{"bold":true,"color":"#FFFCE6","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#FFFDF2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Greatsword"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_pickaxe:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_pickaxe",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10002.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEA5F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFEC6F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFEE7F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF08F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF29F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴘ","underlined":false},{"bold":true,"color":"#FFF5AF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFF7BF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#FFF9CF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴋ","underlined":false},{"bold":true,"color":"#FFFBDF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFFDEF","italic":false,"obfuscated":false,"strikethrough":false,"text":"x","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Pickaxe"}''},count:1,id:"minecraft:iron_pickaxe"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_hammer:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_hammer",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10015.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEA61","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFED72","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFEF84","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF195","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF4A7","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#FFF6B9","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFF8CA","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#FFFADC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#FFFDED","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Hammer"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_scythe:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_scythe",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10016.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEA61","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFED72","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFEF84","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF195","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF4A7","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#FFF6B9","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#FFF8CA","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ","underlined":false},{"bold":true,"color":"#FFFADC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#FFFDED","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Scythe"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_fishing_rod:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_fishing_rod",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10002.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEA5C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFEB68","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFED75","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFEF81","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF08E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFF29A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFF4A7","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#FFF5B4","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#FFF7C0","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFF8CD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#FFFAD9","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ
+              ","underlined":false},{"bold":true,"color":"#FFFCE6","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFFDF2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy Fishing Rod"}''},count:1,id:"minecraft:fishing_rod"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_axe:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_axe",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10002.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEB68","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFEF81","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFF29A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF5B4","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF8CD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFFCE6","italic":false,"obfuscated":false,"strikethrough":false,"text":"x","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy Axe"}''},count:1,id:"minecraft:iron_axe"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_trident:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_trident",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10020.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEA5F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFEC6F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFEE7F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF08F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF29F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#FFF5AF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF7BF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFF9CF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#FFFBDF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FFFDEF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Trident"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_helmet_1:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_head",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10019.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEA61","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFED72","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFEF84","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF195","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF4A7","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#FFF6B9","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FFF8CA","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#FFFADC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#FFFDED","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Helmet"}''},count:1,id:"minecraft:paper"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_bow:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_bow",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10002.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#F7FF63","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#F8FF79","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#F9FF90","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FAFFA6","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FCFFBC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FDFFD2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʙ","underlined":false},{"bold":true,"color":"#FEFFE9","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy Bow"}''},count:1,id:"minecraft:bow"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_shovel:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_shovel",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10002.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEA61","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFED72","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFEF84","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF195","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF4A7","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#FFF6B9","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#FFF8CA","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#FFFADC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴠ","underlined":false},{"bold":true,"color":"#FFFDED","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Shovel"}''},count:1,id:"minecraft:iron_shovel"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_hoe:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_hoe",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10002.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEB68","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFEF81","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFF29A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF5B4","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF8CD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#FFFCE6","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy Hoe"}''},count:1,id:"minecraft:iron_hoe"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_spear:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_spear",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10017.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEB63","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFED76","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFF08A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF29D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF5B1","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#FFF7C4","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴘ","underlined":false},{"bold":true,"color":"#FFFAD8","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FFFCEB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Spear"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_shield:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_shield",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10002.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FBDE1E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FBE135","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FCE54B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FCE862","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FDEB78","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FDEF8F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#FDF2A5","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#FEF5BC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FEF8D2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#FFFCE9","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Shield"}''},count:1,id:"minecraft:shield"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_crossbow:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_crossbow",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10002.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEA5E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFEC6C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFEE7B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF08A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF298","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#FFF4A7","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF5B6","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#FFF7C4","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#FFF9D3","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#FFFBE2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʙ","underlined":false},{"bold":true,"color":"#FFFDF0","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Crossbow"}''},count:1,id:"minecraft:crossbow"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    fairy_staff:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_staff",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10018.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FFE84F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFEB63","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFED76","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#FFF08A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#FFF29D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ
+              ","underlined":false},{"bold":true,"color":"#FFF5B1","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#FFF7C4","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#FFFAD8","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#FFFCEB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#FFFFFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy
+              Staff"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189

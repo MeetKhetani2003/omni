@@ -1,0 +1,168 @@
+# PlayerAuctions by Olzie-12
+# https://www.spigotmc.org/resources/83073
+# We also have a discord server for help: https://olziedev.com/discord or check docs https://docs.olziedev.com/projects/playerauctions
+# Also if you find any bugs be happy to report them I will fix them :)
+# Made with love
+
+myauctions:
+  # Should you enable my auctions gui meaning players will be able to view their auctions?
+  enabled: true
+  # What is the name of the gui?
+  name: "myauctions"
+  # The title of the gui (Can use color codes)
+  title: "&0☀ | ᴍʏ ᴀᴜᴄᴛɪᴏɴꜱ - ([page]/[pages])"
+  # What is the size of this GUI? (multiples of 9 can only go up to 54)
+  size: 54
+  # What are the actions when this menu is opened up?
+  open-actions: []
+  # What are the actions when this menu is closed?
+  close-actions: []
+  # Should the page items be removed if there is page for that button. E.g. you're on page 0, it won't show the previous item.
+  # You can also put an item where this page item is, and it'll only show if the page item isn't there.
+  show-needed-page-items: false
+  # Should the menu just instantly cancel the auction and collect the item for the player?
+  cancel-collect: false
+  # What are the blacklisted slots that auctions will not appear in the GUI?
+  # This is useful if you want to add empty slots in the middle of the GUI instead of having an item there instead.
+  blacklisted-slots:
+    - ""
+
+  limit-placeholder:
+    enabled: true
+    material: BARRIER
+    data: 0
+    name: "&c&lLimit reached!"
+    lore:
+      - "&cYou can't place any more auctions!"
+  available-placeholder:
+    enabled: true
+    material: DIAMOND
+    data: 0
+    name: "&a&lAvailable auction slot"
+    lore:
+      - "&7You can sell items via /ah sell"
+
+  # Searching for auctions through the GUI
+  search:
+    # Should the feature be enabled?
+    # You will need ProtocolLib for this to work.
+    enabled: false
+    # What is the title for the inventory?
+    title: "&b&lSearch [search] - ([page]/[pages])"
+    # What are the premade lines in the sign? %search% is the variable they have to enter the auction in.
+    lines:
+      - "%search%"
+      - "----------------"
+      - "Please enter a"
+      - "search result."
+    # This is the sign material that will be used for the search. This is only allowed to be a sign.
+    material: OAK_SIGN
+    
+    item:
+      material: OAK_SIGN
+      data: 0
+      name: "&bSearch"
+      lore:
+        - "&eClick&b to search for an auction."
+        - " "
+        - "&bYou can search for auctions by:"
+        - "&e* Full IGN"
+        - "&e* Item name/Item type"
+        - "&e* Auction ID"
+      slot: 45
+      glowing: false
+
+  icon:
+    price-per-item: "([price_item] per item)"
+    none-price-per-item: ""
+    enchants-entry: "&d[enchant] [level]\n"
+    no-enchants-entry: "&cNone"
+    repair-cost: "&e • &7Repair Cost: &e[repair_cost] XP"
+    no-repair-cost: "&e • &7Repair Cost: &cNone"
+
+    item-flags:
+      - "HIDE_ATTRIBUTES"
+    lore:
+      - "[lore]"
+      - "&7&m                                                 &f"
+      - "&6 • &7Price: &6[price] [price_item] ⛁"
+      - "&c • &7Expires in: &c[expire]"
+      - "&a • &7Auctioned on: &a[date]"
+      - " "
+      - "&b[preview]"
+      - "&c → &7(&cLeft-Click &7to cancel your auction)"
+      - "&7&m                                                 &f"
+    # What are the commands that are ran when a player clicks on an auction?
+    commands: []
+
+  clickable-items:
+    previous-page:
+      name: "&c← ᴘʀᴇᴠɪᴏᴜꜱ ᴘᴀɢᴇ"
+      material: ARROW
+      lore:
+        - "&7Click to go to the previous page."
+      slot: 0
+      amount: 1
+      glowing: false
+
+
+    menu:
+      name: "&b🎯 ᴍᴇɴᴜ"
+      material: LECTERN
+      data: 0
+      lore:
+        - "&7Click to go back to the menu."
+      slot: 9
+      amount: 1
+      glowing: false
+
+    next-page:
+      name: "&aɴᴇxᴛ ᴘᴀɢᴇ →"
+      material: SPECTRAL_ARROW
+      data: 0
+      lore:
+        - "&7Click to go to the next page."
+      slot: 18
+      amount: 1
+      glowing: false
+
+    sort:
+      name: "&6🧩 ꜱᴏʀᴛ"
+      material: CLOCK
+      data: 0
+      lore:
+        - "&f "
+        - "&6• &fCurrent: &6%sort%"
+        - "&f "
+        - "&6→ Click to sort the GUI. ←"
+      slot: 36
+      amount: 1
+      glowing: false
+
+    expired:
+      # If you have enabled the my auctions GUI then this item wil appear into the main GUI.
+      name: "&c🗑 ᴇxᴘɪʀᴇᴅ"
+      material: HOPPER
+      data: 0
+      lore:
+        - "&7Click to view your expired auctions."
+      slot: 45
+      amount: 1
+      glowing: false
+
+
+  items:
+    1:
+      name: " "
+      material: "BLACK_STAINED_GLASS_PANE"
+      data: 4
+      slot:
+      - 1
+      - 10
+      - 19
+      - 27
+      - 28
+      - 37
+      - 46
+      amount: 1
+      glowing: false

@@ -1,0 +1,37 @@
+tasks:
+  mision:
+    type: "expearn"
+    amount: 30
+
+display:
+  name: "&2📖 &f| &aSoul magnet "
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Earn 30 Exp. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a2,000 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{mision:progress}&7/30 exp earned"
+  type: "EXPERIENCE_BOTTLE"
+
+rewards:
+  - "eco give {player} 2000"
+
+placeholders:
+  description: "&7Earn 30 Exp."
+  progress: " &8- &f{mision:progress}&7/30 exp earned"
+
+progress-placeholders:
+  '*': "&f{mision:progress}&7/30 exp earned"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 19

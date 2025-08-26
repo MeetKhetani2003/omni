@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "projectilelaunching"
+    amount: 64
+    projectile: 'ARROW'
+display:
+  name: "&6📖 &f| &eShooter"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Shoot 64 arrows "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 10,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/64 arrows shot"
+  type: "ARROW"
+
+rewards:
+  - "eco give {player} 10000"
+
+placeholders:
+  description: "&7Shoot 64 arrows."
+  progress: " &8- &f{quest:progress}&7/64 arrows shot"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 arrows shot"
+
+options:
+  category: "weekly"
+  requires:
+    - "wtaming3"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 4

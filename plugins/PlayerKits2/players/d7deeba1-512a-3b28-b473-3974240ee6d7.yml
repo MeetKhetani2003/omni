@@ -1,0 +1,6 @@
+name: SenpaiSpider
+kits:
+  user:
+    cooldown: 1755406172660
+    one_time: false
+    bought: false

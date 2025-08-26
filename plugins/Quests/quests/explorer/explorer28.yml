@@ -1,0 +1,41 @@
+tasks:
+  quest:
+    type: "walking"
+    distance: 140000
+display:
+  name: "&#9EB23B📖 &f| &#C7D36FExplorer #28"
+  lore-normal:
+    - ""
+    - " &#9EB23B📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#C7D36F • &7Travel 140,000 metres "
+    - ""
+    - " &#9EB23B🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#C7D36F • 111,397.85 ⛃ "
+    - " &#C7D36F • 50 EXP "
+  lore-started:
+    - ""
+    - " &#9EB23B📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#C7D36F • &a{quest:progress}&7/140,000 metres traveled"
+  type: "SPYGLASS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 111,397.85"
+  - "xp give {player} 50l"
+
+placeholders:
+  description: "&7Travel 140,000 metres."
+  progress: " &8- &f{quest:progress}&7/140,000 metres traveled"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/140,000 metres traveled"
+
+options:
+  category: "explorer"
+  requires:
+    - "explorer27"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 28

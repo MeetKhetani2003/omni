@@ -1,0 +1,137 @@
+messages:
+    Prefix: '&x&4&1&C&9&f&2&lʀᴇᴘᴏʀᴛꜱ &f•' # &x&A&C&f&2&f&1
+    Header: '&f---------------- &x&4&1&C&9&f&2&lʀᴇᴘᴏʀᴛꜱ &f----------------'
+    Footer: '&f------------------------------------------'
+    Note: '%prefix% &x&A&C&f&2&f&1To clear all the reports, type &f/reports clear&x&A&C&f&2&f&1.'
+    Reports-Cleared: '%prefix% &x&A&C&f&2&f&1All reports have been &asuccessfully &x&A&C&f&2&f&1cleared.'
+    Args-Error: '%prefix% &x&A&C&f&2&f&1Sorry, but that sub-command doesn''t exist.'
+    No-Permission: '%prefix% &x&A&C&f&2&f&1Sorry, but you don''t have permission to do that.'
+    Reloaded: '%prefix% &x&A&C&f&2&f&1You''ve &asuccessfully &x&A&C&f&2&f&1reloaded the configuration.'
+    Reported-Format: '%prefix% &c%player% &x&A&C&f&2&f&1was reported by &a%reporter% &x&A&C&f&2&f&1for &a%reason%&x&A&C&f&2&f&1.'
+    Report-Submitted: '%prefix% &a%player% &x&A&C&f&2&f&1has submitted a report. &8(&f/reports&8)'
+    Click-To-Info: '&7(Click to open the Reports GUI)'
+    Reports-Empty: '%prefix% &x&A&C&f&2&f&1Sorry, but no reports have been submitted.'
+    Specify-Reason: '%prefix% &x&A&C&f&2&f&1Please specify a reason for your report.'
+    Confirm: '%prefix% &x&A&C&f&2&f&1Please type &f/reports clear &x&A&C&f&2&f&1again to confirm.'
+    Cant-Report-Yourself: '%prefix% &x&A&C&f&2&f&1Sorry, but you can''t make a report on yourself.'
+    Cant-Report-That-Player: '%prefix% &x&A&C&f&2&f&1Sorry, but you can''t report %player%.'
+    Max-Reports-Reached: '%prefix% &x&A&C&f&2&f&1Sorry, but you can''t have more than %max%x reports at once.'
+    Nothing-To-Clear: '%prefix% &x&A&C&f&2&f&1Sorry, but there''s no reports to clear.'
+    Please-Wait: '%prefix% &x&A&C&f&2&f&1Sorry, but you must wait another &c%cooldown%s&x&A&C&f&2&f&1.'
+    Report-Usage: '%prefix% &f/report (name) (reason)'
+    Teleport-Message: '%prefix% &x&A&C&f&2&f&1You have teleported to &a%player%&x&A&C&f&2&f&1.'
+    Player-Has-To-Be-Online: '%prefix% &x&A&C&f&2&f&1Sorry, but you can''t report &c%player% &x&A&C&f&2&f&1as they''re not currently online.'
+    Claim-GUI-Not-Set-Up: '%prefix% &x&A&C&f&2&f&1Sorry, but that player wasn''t rewarded as they''re offline and you haven''t set up the Reports ClaimGUI. &8(&f/reports setupclaimgui)'
+    On-ClaimGUI-Open-Note: '%prefix% &x&A&C&f&2&f&1Place the rewards you want players to receive for a completed report if they''re offline at the time of the reports completion.'
+    Claim-GUI-Saved: '%prefix% &x&A&C&f&2&f&1The &bClaim GUI &x&A&C&f&2&f&1has been saved.'
+    Report-Is-Already-Complete: '%prefix% &x&A&C&f&2&f&1Sorry, but that report is already marked as &aComplete&x&A&C&f&2&f&1.'
+    Report-Must-Be-Complete-To-Delete: '%prefix% &x&A&C&f&2&f&1Sorry, but reports must be marked as ''&aComplete&x&A&C&f&2&f&1'' before deleting.'
+    Nothing-To-Claim: '%prefix% &x&A&C&f&2&f&1Sorry, but you have nothing to claim.'
+    Report-Is-Not-Complete: '%prefix% &x&A&C&f&2&f&1Sorry, but reports but be &aComplete &x&A&C&f&2&f&1to remove them.'
+    Not-In-The-Image-Proof-URL-Whitelist: '%prefix% &x&A&C&f&2&f&1Sorry, but &f%link% &x&A&C&f&2&f&1is &cnot &x&A&C&f&2&f&1a supported website. Supported&8: &x&A&C&f&2&f&1Imgur, PrntScr, Gyazo, Ibb & Pasteboard.'
+    No-Image-Attached: '%prefix% &x&A&C&f&2&f&1Sorry, but there''s no image proof attached to that report.'
+    Proof-Added: '%prefix% &x&A&C&f&2&f&1You''ve linked your proof image to your report.'
+    Added-URL-To-Whitelist: '%prefix% &x&A&C&f&2&f&1You &aadded &f%link% &x&A&C&f&2&f&1to the URL whitelist.'
+    Canceled-Providing-Proof-Image: '%prefix% &x&A&C&f&2&f&1You''ve canceled that report. You need to provide a link to any report you make so that said person you report can''t claim you were lying.'
+    Your-Report-Was-Denied: '%prefix% &x&A&C&f&2&f&1One of your recent reports has been &cdenied&x&A&C&f&2&f&1.'
+    Link-Format: '%prefix% &f%link%'
+    Provide-Image-Proof:
+    - '%prefix% &x&A&C&f&2&f&1Please provide a link to an image of proof for your report in chat.'
+    - '%prefix% &x&A&C&f&2&f&1You can type ''cancel'' to cancel your report.'
+    Player-Reported:
+    - ''
+    - '%header%'
+    - '  &x&A&C&f&2&f&1You''ve &fsuccessfully &x&A&C&f&2&f&1reported &c%player%&x&A&C&f&2&f&1.'
+    - '  &f• &x&A&C&f&2&f&1Reason &3→ &b%reason%&x&A&C&f&2&f&1.'
+    - '%footer%'
+    - ''
+    You-Have-Report-Rewards: '%prefix% &b&lHey! &x&A&C&f&2&f&1You have been rewarded from a report! &f/reports claim'
+settings:
+    Inform-Operators: true
+    Max-Reports-Per-Player: 3
+    # Reports that are marked as 'Complete' are not counted.
+    Command-Format: ' &3&l» &e%command% &3&l» &f%usage%'
+    Require-Reported-Player-To-Be-Online: true
+    Save-Reporters-Location: true
+    # This needs to be true to use the %reporter% placeholder in the 'Player-Commands' option
+    Tell-Players-They-Have-Rewards-In-Their-ClaimGUI: true
+    Perform-Commands-On-Report: false
+    Commands-Upon-Reports:
+    - 'staffchat %reporter% reported %reported% for %reason%'
+    Use-Header-&-Footer: true
+    Require-Image-Proof-Link-Before-Report-Creation: false
+    Tell-Reporter-Their-Report-Was-Denied: true
+    # The reporter will only receive a message if they're online at the time of the report being removed.
+    Open-Reports-GUI-Sound:
+        Enabled: true
+        Sound: BLOCK_CHEST_OPEN
+    Open-Claim-GUI-Sound:
+        Enabled: true
+        Sound: BLOCK_CHEST_OPEN
+    Clear-Reports-Timer: 3
+    Submit-Report-Timer: 60
+    # Timers are in seconds
+    Reports-Must-Be-Confirmed-To-Delete: true
+    Remove-Reports:
+        Click-Type: DROP
+    Change-Status:
+        Click-Type: RIGHT
+    Open-Proof-Link:
+        Click-Type: SHIFT_RIGHT
+    # RIGHT, LEFT, SHIFT_LEFT, SHIFT_RIGHT, MIDDLE, DROP, DOUBLE_CLICK, NUMBER_KEY
+    Statuses:
+        New: '&eNew'
+        WIP: '&6Being investigated'
+        Complete: '&aComplete'
+    Give-Reporter-Rewards-On-Report-Complete:
+        Enabled: false
+        Reporter-Is-Online:
+        - 'give %reporter% paper 1 name:&fHey,_thanks! lore:&fA_report_you_made_was_successfully_taken_care_of.|&fWe''d_like_to_thank_you_for_being_a_loyal_player!'
+        - 'give %reporter% diamond_block 1 name:&c❤'
+        Reporter-Is-Offline:
+        - 'mail send %reporter% A report you made was successfully taken care of. We''d like to thank you for being a loyal player! Check your Report Claims! /reports claim'
+        # Offline players can receive items by setting up /reports setupclaimgui
+    Image-Proof-URL-Whitelist:
+        - 'imgur.com'
+        - 'i.imgur.com'
+        - 'prntscr.com'
+        - 'gyazo.com'
+        - 'i.gyazo.com'
+        - 'i.ibb.co'
+        - 'ibb.co'
+        - 'pasteboard.co'
+sounds:
+    Enabled: true
+    Report-Submitted: ENTITY_PLAYER_LEVELUP
+    Player-Reported-Notification: BLOCK_ANVIL_FALL
+GUI:
+    Name: '&0☀ | ʀᴇᴘᴏʀᴛꜱ'
+    Size: 54
+    Default-Item:
+        Player-Commands:
+        - 'teleport %player%'
+        # Here's the format for when you want to where the report was created.
+        # Note: Does require the setting "Save-Reporters-Location" to be enabled. (!Disabled by default!)
+        # - 'teleport %reporter%
+        Material: PAPER
+        Name: '&a%reported%'
+        Lore:
+        - ''
+        - ' &b✈ | &fꜱᴛᴀᴛᴜꜱ &6→ %status%'
+        - ''
+        - ' &e✉ | &fꜱᴜʙᴍɪᴛᴛᴇᴅ ʙʏ &6→ &a%reporter%'
+        - ' &c⚠ | &fʀᴇᴘᴏʀᴛᴇᴅ &6→ &c%reported%'
+        - ''
+        - '&7 • (&aLeft-Click &7to teleport to &a%reported%&7)'
+        - '&7 • (&eRight-Click &7to update the report status)'
+        - '&7 • (&cDrop &7to remove this Report)'
+        - ''
+        - ' &e✉ | &fʀᴇᴀꜱᴏɴ &6↓'
+        Report-Reason-Color: '&c '
+        # The reports reason is listed below. (No longer a placeholder due to bugs)
+ClaimGUI:
+    Name: '&bClaim GUI'
+    Size: 27
+    Players-View:
+        Name: '&fYour Report Rewards'
+        Size: 27

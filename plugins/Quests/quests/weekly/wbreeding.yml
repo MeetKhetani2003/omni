@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "breeding"
+    amount: 64
+    mob: 'PIG'
+display:
+  name: "&6📖 &f| &eBreeder"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Breed 64 pigs "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 10,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/64 pigs raised"
+  type: "LEAD"
+
+rewards:
+  - "eco give {player} 10000"
+
+placeholders:
+  description: "&7Breed 64 pigs."
+  progress: " &8- &f{quest:progress}&7/64 pigs raised"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 pigs raised"
+
+options:
+  category: "weekly"
+  requires:
+    - "wprojectilelaunching3"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 7

@@ -1,0 +1,285 @@
+panels:
+  badges_other:
+    perm: default
+    rows: 4
+    title: "&0☀ | %cp-chosenPlayer%'s ʙᴀᴅɢᴇꜱ"
+    empty: BLACK_STAINED_GLASS_PANE
+    panelType:
+    - nocommand
+    item:
+      '10':
+        material: cps= %cp-chosenPlayer%
+        stack: 1
+        name: "&b✎ %cp-chosenPlayer%'s ᴘʀᴏɢʀᴇꜱꜱ:" 
+        lore:
+        - ''
+        - ' &b• #E7E7E7Badges: &e%parseother_{{cp-chosenPlayer}}_{javascript_badges_progress}%'
+        - ' &b• #E7E7E7Progress: %parseother_{{cp-chosenPlayer}}_{javascript_badges_bar}%'
+      '19':
+        material: LECTERN
+        stack: 1
+        name: '&b✎ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ'
+        lore:
+        - ''
+        - '      #E7E7E7ʙᴀᴅɢᴇꜱ ᴀʀᴇ ᴀᴡᴀʀᴅᴇᴅ ᴛᴏ '
+        - ' #E7E7E7ᴛʜᴇ ᴜꜱᴇʀ ꜰᴏʀ ᴄᴏᴍᴘʟᴇᴛɪɴɢ ǫᴜᴇꜱᴛꜱ.'
+        - ''
+
+      '12': #UNLOCKED
+        material: NETHERITE_SWORD
+        itemType:
+        - noAttributes 
+        enchanted:
+        - true
+        name: '&6🗡 &f| &6ᴋɪʟʟᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Demonstrate your prowess by bravely '
+        - ' #F76633   and powerfully eliminating enemies. &f• '
+        - ''
+        has0: #LOCKED %parseother_{{cp-chosenPlayer}}_{ }% 
+          value0: '%parseother_{{cp-chosenPlayer}}_{luckperms_check_permission_killer.badge.unlocked}%' 
+          compare0: 'no'
+          material: NETHERITE_SWORD
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oThis user has not '
+          - ' #F6431B&ounlocked this badge yet. '
+          - ''
+
+      '13':
+        material: CROSSBOW
+        enchanted:
+        - true
+        itemType:
+        - noAttributes 
+        stack: 1
+        name: '&6🏹 &f| &6ʜᴜɴᴛᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Hunt with precision and skill, '
+        - ' #F76633 mastering the art of survival. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%parseother_{{cp-chosenPlayer}}_{luckperms_check_permission_hunter.badge.unlocked}%' 
+          compare0: 'no'
+          material: CROSSBOW
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oThis user has not '
+          - ' #F6431B&ounlocked this badge yet. '
+          - ''
+
+
+      '14':
+        material: DIAMOND_PICKAXE
+        enchanted:
+        - true
+        itemType:
+        - noAttributes 
+        stack: 1
+        name: '&6⛏ &f| &6ᴍɪɴᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Extract precious minerals with dedication '
+        - ' #F76633        and underground expertise. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%parseother_{{cp-chosenPlayer}}_{luckperms_check_permission_miner.badge.unlocked}%' 
+          compare0: 'no'
+          material: DIAMOND_PICKAXE
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oThis user has not '
+          - ' #F6431B&ounlocked this badge yet. '
+          - ''
+
+
+      '15':
+        material: BRICKS
+        enchanted:
+        - true
+        itemType:
+        - noAttributes 
+        stack: 1
+        name: '&6🔨 &f| &6ʙᴜɪʟᴅᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Construct impressive structures,   '
+        - ' #F76633 showcasing creativity and mastery. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%parseother_{{cp-chosenPlayer}}_{luckperms_check_permission_builder.badge.unlocked}%' 
+          compare0: 'no'
+          material: BRICKS
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oThis user has not '
+          - ' #F6431B&ounlocked this badge yet. '
+          - ''
+
+
+      '16':
+        material: SPYGLASS
+        enchanted:
+        - true
+        itemType:
+        - noAttributes 
+        stack: 1
+        name: '&6🔎 &f| &6ᴇxᴘʟᴏʀᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Venture into unknown lands '
+        - ' #F76633 and uncover hidden wonders. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%parseother_{{cp-chosenPlayer}}_{luckperms_check_permission_explorer.badge.unlocked}%' 
+          compare0: 'no'
+          material: SPYGLASS
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oThis user has not '
+          - ' #F6431B&ounlocked this badge yet. '
+          - ''
+
+
+      '21':
+        material: ELYTRA
+        itemType:
+        - noAttributes 
+        enchanted:
+        - true
+        name: '&6🪁 &f| &6ɢʟɪᴅᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Soar through the sky with agility '
+        - ' #F76633  and skill, mastering the heights. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%parseother_{{cp-chosenPlayer}}_{luckperms_check_permission_glider.badge.unlocked}%' 
+          compare0: 'no'
+          material: ELYTRA
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oThis user has not '
+          - ' #F6431B&ounlocked this badge yet. '
+          - ''
+
+
+      '22':
+        material: IRON_AXE
+        itemType:
+        - noAttributes
+        enchanted:
+        - true
+        name: '&6🪓 &f| &6ʟᴜᴍʙᴇʀᴊᴀᴄᴋ  '
+        lore:
+        - ''
+        - ' &f• #F76633Chop down trees efficiently, '
+        - ' #F76633maintaining environmental balance. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%parseother_{{cp-chosenPlayer}}_{luckperms_check_permission_lumberjack.badge.unlocked}%' 
+          compare0: 'no'
+          material: IRON_AXE
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oThis user has not '
+          - ' #F6431B&ounlocked this badge yet. '
+          - ''
+
+      '23':
+        material: GOLDEN_HOE
+        itemType:
+        - noAttributes
+        enchanted:
+        - true
+        name: '&6🏜 &f| &6ꜰᴀʀᴍᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Cultivate and harvest crops, '
+        - ' #F76633ensuring the community''s prosperity. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%parseother_{{cp-chosenPlayer}}_{luckperms_check_permission_farmer.badge.unlocked}%' 
+          compare0: 'no'
+          material: GOLDEN_HOE
+          itemType:
+          - noAttributes
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oThis user has not '
+          - ' #F6431B&ounlocked this badge yet. '
+          - ''
+
+      '24':
+        material: FISHING_ROD
+        itemType:
+        - noAttributes
+        enchanted:
+        - true
+        name: '&6🎣 &f| &6ꜰɪꜱʜᴇʀᴍᴀɴ  '
+        lore:
+        - ''
+        - ' &f• #F76633Fish with patience and skill, '
+        - ' #F76633   mastering the waters.  &f• ' 
+        - ''
+        has0: #LOCKED
+          value0: '%parseother_{{cp-chosenPlayer}}_{luckperms_check_permission_fisherman.badge.unlocked}%' 
+          compare0: 'no'
+          material: FISHING_ROD
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oThis user has not '
+          - ' #F6431B&ounlocked this badge yet. '
+          - ''
+
+      '25':
+        material: SMITHING_TABLE
+        itemType:
+        - noAttributes 
+        enchanted:
+        - true
+        name: '&6⚓ &f| &6ʙʟᴀᴄᴋꜱᴍɪᴛʜ  '
+        lore:
+        - ''
+        - ' &f• #F76633Forge powerful tools and weapons, '
+        - ' #F76633    showcasing talent in smithing. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%parseother_{{cp-chosenPlayer}}_{luckperms_check_permission_blacksmith.badge.unlocked}%' 
+          compare0: 'no'
+          material: SMITHING_TABLE
+          itemType:
+          - noAttributes
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oThis user has not '
+          - ' #F6431B&ounlocked this badge yet. '
+          - ''

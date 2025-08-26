@@ -1,0 +1,32 @@
+id: '3'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 15b50268-1f07-4608-9ae8-ee3f1491768c
+world: Spawn
+location:
+  x: 73.53777920767986
+  y: 84.0
+  z: 120.59390974818096
+  yaw: -178.5285
+  pitch: -0.582105
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTcyMzkwOTIzNjk2NCwKICAicHJvZmlsZUlkIiA6ICI5OTRmZDZjOTIwYjU0ZDJmYmI1OWRkNDc5YmMxNzk0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJub3RmaWZ0ZWVuIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2ViMGZkYjNiZWI1ODRjMGE1NjkyODMwYTYwZDQ0ZWRiNWUyMWQxMmU3Y2ZiODhhNTA3MDYxZDU0MTc4ZWYyMjAiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzU2YzM1NjI4ZmUxYzRkNTlkZDUyNTYxYTNkMDNiZmE0ZTFhNzZkMzk3YzhiOWM0NzZjMmY3N2NiNmFlYmIxZGYiCiAgICB9CiAgfQp9;kfjvZ8r3WgR2V4X+OnnjDw9SUjgdWC35NO/D8B/fh/3tA68HFltjzCq7BTt+FbC0g/wULHKsKoufqnw7/xhxt5PItNueFIB9vFQKBCJmnuwWxQu4EU4sPSqx2Sk/2vhMJJjlcSjfVx4cmg5H238ejJQqDTryrw9TMMJQwlp0uXW4o2k+i1wI1M/rTQLZOqCZgmuuqFdce4XYO74Tq309+P9daVyLMYFy2uhcVpYFRIchsq8cc9ts91N7I15BMGgYgYAqDMl4hn8G03gBF0au2DykDhUwc7Xsq+wFt1RSZBL023LoOAd94Ezb237DTZJ5hyJEW7QcK8g8bTWTMSpYlt95aeZFhWl7BBRYGqvXXXBmLs+aGXErLIEGUA8rZpYjUBDAZH0EYcYGUgAg4cOfpL+TPAIiCx4ZEyzQ/iMoZUMJL6mPFNw4VtN7enhZJpD/Gf1g/hFWfTO11sflJhokGCTSi+zfWeF54xejhG0a/G1/6uEWSqWKSWGpuUNQnldoPiApGfq+e2+azSvE3JQv9qceffQXZsmrvEfrcWZv30/1L1zb8DS06c4nBBxMQP8HbBhJmIhj9Mwrf2/TB9IX+1ndcJ9r3UBlctMujRc3wPECcazdqDWXfsY0cljsQMlDxwsjkKqVaNkXKntbwK/fJ84PKx9NdMprZb58MbAZAao=;
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  look: CLOSEST_PLAYER
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines:
+  - '&b📬 &f| &b&lᴅᴀɪʟʏ ʀᴇᴡᴀʀᴅꜱ &f| &b📦'
+  - '&#cdcdcd(/rewards)'
+  - '&fᴄʟᴀɪᴍ ʏᴏᴜʀ ᴅᴀɪʟʏ &bʀᴇᴡᴀʀᴅ'
+  - ''
+  - '&b↓ ᴄʟɪᴄᴋ ʜᴇʀᴇ ↓'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;cmV3YXJkcw==;0;ANY_CLICK;0

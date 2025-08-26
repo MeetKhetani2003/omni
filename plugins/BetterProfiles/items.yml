@@ -1,0 +1,262 @@
+#           ___      _   _           ___          __ _ _                   Our plugins: https://alonsoaliaga.com/plugins
+#          | _ ) ___| |_| |_ ___ _ _| _ \_ _ ___ / _(_) |___ ___           Support server: https://alonsoaliaga.com/discord
+#          | _ \/ -_)  _|  _/ -_) '_|  _/ '_/ _ \  _| | / -_|_-<           Youtube: https://alonsoaliaga.com/play
+#          |___/\___|\__|\__\___|_| |_| |_| \___/_| |_|_\___/__/           Test server: plugins.alonsoaliaga.com
+#                            by AlonsoAliaga                               Twitch: https://alonsoaliaga.com/twitch
+#          Considering donating? https://alonsoaliaga.com/donate           Thanks for using my plugin <3.
+#  ======================================================================================================================================
+#  |                              This file has been updated using latest version of BetterProfiles.                                    |
+#  |                                                                                                                                    |
+#  |              Downloaded this jar in a server setup? Tell the author he is NOT allowed to upload someone else work!                 |
+#  |   Update to latest version as soon as possible. Support WON'T be given when using old versions. Specially from downloaded setups.  |
+#  | Remember: Support is only provided for .jar files downloaded DIRECTLY from spigotmc.org! Other files will be considered as invalid |
+#  |        as they are NOT the same .jar file the developer (me) uploaded and I cannot guarantee that the file is safe or not.         |
+#  |                   If you have issues with setup configs. Tell the setup author to update his config file.                          |
+#  =====================================================================================================================================
+Items:
+  player:
+    Slot: 14
+    Permission: "none" 
+    Item-type: "PROFILE_OWNER"
+    View-types:
+      type1:
+        Type: "REGULAR"
+    Material: "COBBLESTONE"
+    Data: -1
+    Custom-model-data: 0
+    Dynamic-slot: 0
+    Displayname: "&8%vault_prefix%{OWNER}"
+    Lore:
+    - "&f"
+    - "&b✈ | &fᴘɪɴɢ "
+    - "&b   %player_ping% ms"
+    - "&7"
+    - '&6✉ | &fꜰɪʀꜱᴛ ᴊᴏɪɴ '
+    - '&6   %player_first_join_date%'
+    - '&f'
+    - "&e⌚ | &fᴘʟᴀʏɪɴɢ ꜱɪɴᴄᴇ &e&o(ᴅᴀʏ #%lastloginapi_last_login_elapsed_days%)"
+    - "&e   %lastloginapi_last_login_elapsed%"
+    - "&7"
+    - "&6⌚ | &fᴘʟᴀʏɪɴɢ ᴛɪᴍᴇ"
+    - "&6   %statistic_time_played%"
+    - "&7"
+    - "&c⌚ | &fʟᴀꜱᴛ ʟᴏɢᴏᴜᴛ"
+    - "&c   %lastloginapi_last_logout_elapsed% - &c%lastloginapi_last_logout_date%"
+    - "&7"
+    Hide-flags:
+    - "ALL"
+    Glow: false
+    Close-on-click: false
+    Commands: []
+# statistic
+  statistic:
+    Slot: 15
+    Permission: "none"
+    Item-type: "REGULAR"
+    View-types:
+      type1:
+        Type: "REGULAR"
+    Material: "BOOK"
+    Custom-model-data: 0
+    Displayname: "&b✎ ꜱᴛᴀᴛɪꜱᴛɪᴄꜱ"
+    Lore:
+    - "&f"
+    - " #FF2EF6❥ %marriagemaster_PartnerDisplayName% "
+    - " &6⛃ %vault_eco_balance_formatted% ᴍᴏɴᴇʏ "
+    - " &a🗡 %statistic_player_kills% ᴋɪʟʟꜱ "
+    - " #FE3232☠ %statistic_deaths% ᴅᴇᴀᴛʜꜱ "
+    - "&7"
+    - " &e🗡 %statistic_mob_kills% ᴍᴏʙs ᴋɪʟʟᴇᴅ"
+    - " &6⛏ %statistic_mine_block% ᴍɪɴᴇᴅ ʙʟᴏᴄᴋs"
+    - " #ff3838✂ %statistic_craft_item% ᴄʀᴀғᴛᴇᴅ ɪᴛᴇᴍs"
+    - " #ffd5a2⚗ %statistic_break_item% ʙʀᴏᴋᴇɴ ɪᴛᴇᴍs"
+    - "&7"
+    Close-on-click: false
+    Commands: []
+  settings_only_owner:
+    Slot: 16
+    Permission: "none"
+    Item-type: "REGULAR"
+    View-types:
+      type1:
+        Type: "ONLY_OWNER"
+    Material: "COMPARATOR"
+    Custom-model-data: 0
+    Displayname: "&b✎ ʏᴏᴜʀ ꜱᴇᴛᴛɪɴɢꜱ"
+    Lore:
+    - "&7 • View your settings"
+    Close-on-click: true
+    Commands: 
+    - "[CONSOLE]sudo {PLAYER} settings" 
+    #- "[CONSOLE] ce call settings_call_profile silent:true player:{PLAYER}" 
+
+  badges_only_owner:
+    Slot: 23
+    Permission: "none"
+    Item-type: "REGULAR"
+    View-types:
+      type1:
+        Type: "ONLY_OWNER"
+    Material: "BELL"
+    Custom-model-data: 0
+    Displayname: "&b✎ ʏᴏᴜʀ ʙᴀᴅɢᴇꜱ"
+    Lore:
+    - "&7 • View your badges"
+    Close-on-click: true
+    Commands: 
+    #- "[CONSOLE]ce call badges_call_profile silent:true player:{PLAYER} %chosenPlayer%={TARGET}" 
+    - "[CONSOLE]sudo {PLAYER} badges" 
+
+  pwarps_only_owner:
+    Slot: 24
+    Permission: "none"
+    Item-type: "REGULAR"
+    View-types:
+      type1:
+        Type: "ONLY_OWNER"
+    Material: "ENDER_EYE"
+    Custom-model-data: 0
+    Displayname: "&b✎ ᴘᴡᴀʀᴘꜱ"
+    Lore:
+    - "&7 • View pwarps"
+    Close-on-click: true
+    Commands: 
+    - "[PLAYER]pwarp" 
+  homes_only_owner:
+    Slot: 25
+    Permission: "none"
+    Item-type: "REGULAR"
+    View-types:
+      type1:
+        Type: "ONLY_OWNER"
+    Material: "RED_BED"
+    Custom-model-data: 0
+    Displayname: "&b✎ ʏᴏᴜʀ ʜᴏᴍᴇꜱ"
+    Lore:
+    - "&7 • View your homes"
+    Close-on-click: true
+    Commands: 
+    - "[PLAYER]homes" 
+
+
+
+
+
+  badges_only_viewer:
+    Slot: 16
+    Permission: "none"
+    Item-type: "REGULAR"
+    View-types:
+      type1:
+        Type: "ONLY_VIEWER"
+    Material: "BELL"
+    Custom-model-data: 0
+    Displayname: "&b✎ {OWNER}'ꜱ ʙᴀᴅɢᴇꜱ"
+    Lore:
+    - "&7 • View badges"
+    Close-on-click: true
+    Commands: 
+    #- "[CHAT]HOLAAAA"
+    #- "[CONSOLE]say Server message"
+    - "[CONSOLE]sudo {PLAYER} badges {TARGET}"
+    #- '[CONSOLE]ce call badges_call_profile silent:true player:{PLAYER} %chosenPlayer%={TARGET}' # ce call badges_call_profile player:{PLAYER} %chosenPlayer%={TARGET}
+
+  request-tpa:
+    Slot: 23
+    Permission: "none"
+    Item-type: "REGULAR"
+    View-types:
+      type1:
+        Type: "ONLY_VIEWER"
+    Material: "FEATHER"
+    Custom-model-data: 0
+    Displayname: "&a✎ ᴛᴇʟᴇᴘᴏʀᴛ ʀᴇǫᴜᴇꜱᴛ"
+    Lore:
+    - "&7 • Send a tp request"
+    Close-on-click: true
+    Commands:
+    - "tpa {TARGET}"
+
+  trade-request:
+    Slot: 24
+    Permission: "none"
+    Item-type: "REGULAR"
+    View-types:
+      type1:
+        Type: "ONLY_VIEWER"
+    Material: "EMERALD"
+    Custom-model-data: 0
+    Displayname: "&a✎ ᴛʀᴀᴅᴇ ʀᴇǫᴜᴇꜱᴛ"
+    Lore:
+    - "&7 • Send trade request"
+    Close-on-click: true
+    Commands:
+    - "trade {TARGET}"
+
+  msg:
+    Slot: 25
+    Permission: "none"
+    Item-type: "REGULAR"
+    View-types:
+      type1:
+        Type: "ONLY_VIEWER"
+    Material: "PAPER"
+    Custom-model-data: 0
+    Displayname: "&a✎ ꜱᴇɴᴅ ᴍꜱɢ"
+    Lore:
+    - "&7 • Send a msg"
+    Close-on-click: true
+    Commands:
+    - "msg {TARGET} Hello!"
+
+
+
+#ONLY FOR STAFF
+  punish:
+    Slot: 41
+    Permission: "betterprofiles.items.punish"
+    Item-type: "REGULAR"
+    View-types:
+      type1:
+        Type: "ONLY_VIEWER"
+    Material: "TNT"
+    Custom-model-data: 0
+    Displayname: "&#f63130[!] ᴘᴜɴɪꜱʜ ᴏᴘᴛɪᴏɴꜱ"
+    Close-on-click: true
+    Lore:
+    - "&f • Click to open GUI"
+    Commands:
+    - "[CONSOLE] sudo {PLAYER} punish {TARGET}"
+  invsee:
+    Slot: 42
+    Permission: "betterprofiles.items.invsee"
+    Item-type: "REGULAR"
+    View-types:
+      type1:
+        Type: "ONLY_VIEWER"
+    Material: "CHEST"
+    Custom-model-data: 0
+    Displayname: "&6[!] ᴠɪᴇᴡ ɪɴᴠᴇɴᴛᴏʀʏ"
+    Close-on-click: true
+    Lore:
+    - "&f • Click to see Inventory "
+    Commands:
+    - "invsee {TARGET}"
+
+  enderchestsee:
+    Slot: 43
+    Permission: "betterprofiles.items.enderchestsee"
+    Item-type: "REGULAR"
+    View-types:
+      type1:
+        Type: "ONLY_VIEWER"
+    Material: "ENDER_CHEST"
+    Custom-model-data: 0
+    Displayname: "&6[!] ᴠɪᴇᴡ ᴇɴᴅᴇʀᴄʜᴇꜱᴛ"
+    Close-on-click: true
+    Lore:
+    - "&f • Click to see Enderchest "
+    Commands:
+    - "enderchest {TARGET}"
+  
+  

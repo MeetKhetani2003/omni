@@ -1,0 +1,37 @@
+tasks:
+  farming:
+    type: "farming"
+    amount: 64
+    block: CARROTS
+display:
+  name: "&2📖 &f| &aFarmer #2 "
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Crop 64 carrots. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a2,500 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{farming:progress}&7/64 carrots harvested"
+  type: "CARROT"
+
+rewards:
+  - "eco give {player} 2500"
+
+placeholders:
+  description: "&7Crop 64 carrots."
+  progress: " &8- &f{farming:progress}&7/64 carrots harvested"
+
+progress-placeholders:
+  '*': "&f{farming:progress}&7/64 carrots harvested"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 14

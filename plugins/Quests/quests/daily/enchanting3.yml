@@ -1,0 +1,37 @@
+tasks:
+  mision:
+    type: "enchanting"
+    amount: 25
+
+display:
+  name: "&2📖 &f| &aWizard #3"
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Enchant 25 items. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a4,500 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{mision:progress}&7/25 enchanted items"
+  type: "LAPIS_LAZULI"
+
+rewards:
+  - "eco give {player} 4500"
+
+placeholders:
+  description: "&7Enchant 25 items."
+  progress: " &8- &f{mision:progress}&7/25 enchanted items"
+
+progress-placeholders:
+  '*': "&f{mision:progress}&7/25 enchanted items"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 18

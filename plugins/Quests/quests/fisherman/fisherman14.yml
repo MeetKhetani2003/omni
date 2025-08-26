@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "fishing"
+    amount: 850
+    item: COD
+display:
+  name: "&#FF4646📖 &f| &#FF8585Fisherman #14"
+  lore-normal:
+    - ""
+    - " &#FF4646📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FF8585 • &7Catch 850 cod "
+    - ""
+    - " &#FF4646🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FF8585 • 120,430.11 ⛃ "
+    - " &#FF8585 • 35 EXP "
+  lore-started:
+    - ""
+    - " &#FF4646📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FF8585 • &a{quest:progress}&7/850 cod caught"
+  type: "fishing_rod"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 120,430.11"
+  - "xp give {player} 35l"
+
+placeholders:
+  description: "&7Catch 850 cod."
+  progress: " &8- &f{quest:progress}&7/850 cod caught"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/850 cod caught"
+
+options:
+  category: "fisherman"
+  requires:
+    - "fisherman13"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 14

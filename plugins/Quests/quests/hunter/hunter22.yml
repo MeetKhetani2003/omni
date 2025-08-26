@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 350
+    mob: GHAST
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter #22"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 350 Ghast "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 331,182.80 ⛃ "
+    - " &#9CDBA6 • 80 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/350 Ghast hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 331,182.80"
+  - "xp give {player} 80l"
+
+placeholders:
+  description: "&7Hunt 350 Ghast."
+  progress: " &8- &f{quest:progress}&7/350 Ghast hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/350 Ghast hunted"
+
+options:
+  category: "hunter"
+  requires:
+    - "hunter21"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 22

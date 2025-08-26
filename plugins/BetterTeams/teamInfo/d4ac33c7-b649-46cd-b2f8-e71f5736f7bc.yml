@@ -1,0 +1,16 @@
+name: Demonic
+description: ''
+open: false
+pvp: false
+home: ''
+color: '6'
+chests: []
+players:
+- 7a594a15-9c2c-3a06-b3ed-18491783db4e,DEFAULT
+- ff092e38-ebe7-3ddd-9efb-29de5f5ddd93,DEFAULT
+- 7937ba81-533a-3106-a7ea-cfc0748d4c5b,DEFAULT
+- cde7cd2b-a736-3cb7-ac20-d6f3c36bbf88,OWNER
+level: 1
+tag: ''
+score: 0
+money: 10.0

@@ -1,0 +1,111 @@
+open_command: leaderboards
+register_command: true
+size: 27
+menu_title: '&8&lʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ'
+
+items:
+
+  'filler':
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: "&f"
+    data: 1
+    slots: [0-26]
+
+  'balance':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjA5Mjk5YTExN2JlZTg4ZDMyNjJmNmFiOTgyMTFmYmEzNDRlY2FlMzliNDdlYzg0ODEyOTcwNmRlZGM4MWU0ZiJ9fX0=
+    data: 1
+    slot: 10
+    display_name: "&#46FF64&lᴛᴏᴘ ʙᴀʟᴀɴᴄᴇs"
+    lore:
+      - '&r'
+      - '&a#1 → &7%ajlb_lb_vault_eco_balance_1_alltime_name% &a| &a&l → %ajlb_lb_vault_eco_balance_1_alltime_value%'
+      - '&a#2 → &7%ajlb_lb_vault_eco_balance_2_alltime_name% &a| &a&l → %ajlb_lb_vault_eco_balance_2_alltime_value%'
+      - '&a#3 → &7%ajlb_lb_vault_eco_balance_3_alltime_name% &a| &a&l → %ajlb_lb_vault_eco_balance_3_alltime_value%'
+      - '&a#4 → &7%ajlb_lb_vault_eco_balance_4_alltime_name% &a| &a&l → %ajlb_lb_vault_eco_balance_4_alltime_value%'
+      - '&a#5 → &7%ajlb_lb_vault_eco_balance_5_alltime_name% &a| &a&l → %ajlb_lb_vault_eco_balance_5_alltime_value%'
+      - '&a#6 → &7%ajlb_lb_vault_eco_balance_6_alltime_name% &a| &a&l → %ajlb_lb_vault_eco_balance_6_alltime_value%'
+      - '&a#7 → &7%ajlb_lb_vault_eco_balance_7_alltime_name% &a| &a&l → %ajlb_lb_vault_eco_balance_7_alltime_value%'
+      - '&a#8 → &7%ajlb_lb_vault_eco_balance_8_alltime_name% &a| &a&l → %ajlb_lb_vault_eco_balance_8_alltime_value%'
+      - '&a#9 → &7%ajlb_lb_vault_eco_balance_9_alltime_name% &a| &a&l → %ajlb_lb_vault_eco_balance_9_alltime_value%'
+      - '&a#10 → &7%ajlb_lb_vault_eco_balance_10_alltime_name% &a| &a&l → %ajlb_lb_vault_eco_balance_10_alltime_value%'
+      - '&r'
+      - '&a&lʏᴏᴜʀ ᴍᴏɴᴇʏ - %vault_eco_balance_formatted%'     
+    left_click_commands:
+      - '[close]'
+
+  'kills':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTg4MzJjMTQ2NmM4NDFjYzc5ZDVmMTAyOTVkNDY0Mjc5OTY3OTc1YTI0NTFjN2E1MzNjNzk5Njg5NzQwOGJlYSJ9fX0=
+    data: 1
+    slot: 12
+    display_name: "&c&lᴛᴏᴘ ᴋɪʟʟs"
+    lore:
+      - '&r'
+      - '&c#1 → &7%ajlb_lb_statistic_player_kills_1_alltime_name% &c| &c&l → %ajlb_lb_statistic_player_kills_1_alltime_value%'
+      - '&c#2 → &7%ajlb_lb_statistic_player_kills_2_alltime_name% &c| &c&l → %ajlb_lb_statistic_player_kills_2_alltime_value%'
+      - '&c#3 → &7%ajlb_lb_statistic_player_kills_3_alltime_name% &c| &c&l → %ajlb_lb_statistic_player_kills_3_alltime_value%'
+      - '&c#4 → &7%ajlb_lb_statistic_player_kills_4_alltime_name% &c| &c&l → %ajlb_lb_statistic_player_kills_4_alltime_value%'
+      - '&c#5 → &7%ajlb_lb_statistic_player_kills_5_alltime_name% &c| &c&l → %ajlb_lb_statistic_player_kills_5_alltime_value%'
+      - '&c#6 → &7%ajlb_lb_statistic_player_kills_6_alltime_name% &c| &c&l → %ajlb_lb_statistic_player_kills_6_alltime_value%'
+      - '&c#7 → &7%ajlb_lb_statistic_player_kills_7_alltime_name% &c| &c&l → %ajlb_lb_statistic_player_kills_7_alltime_value%'
+      - '&c#8 → &7%ajlb_lb_statistic_player_kills_8_alltime_name% &c| &c&l → %ajlb_lb_statistic_player_kills_8_alltime_value%'
+      - '&c#9 → &7%ajlb_lb_statistic_player_kills_9_alltime_name% &c| &c&l → %ajlb_lb_statistic_player_kills_9_alltime_value%'
+      - '&c#10 → &7%ajlb_lb_statistic_player_kills_10_alltime_name% &c| &c&l → %ajlb_lb_statistic_player_kills_10_alltime_value%'
+      - '&r'
+      - '&c&lʏᴏᴜʀ ᴋɪʟʟѕ - &c&l%statistic_player_kills%'    
+    left_click_commands:
+      - '[close]'
+      
+  'deaths':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjQ4ZDQ0MjY5ZmExNWZjZjFkNDYyMWUwZjdiZTRiOGU2MDI5N2NmY2I3NjVjOGI5ZDkzYWE2ZTE0NGI1Y2Y2YyJ9fX0=
+    data: 1
+    slot: 14
+    display_name: "&b&lᴛᴏᴘ ᴅᴇᴀᴛʜs"
+    lore:
+      - '&r'
+      - '&b#1 → &7%ajlb_lb_statistic_deaths_1_alltime_name% &b| &b&l → %ajlb_lb_statistic_deaths_1_alltime_value%'
+      - '&b#2 → &7%ajlb_lb_statistic_deaths_2_alltime_name% &b| &b&l → %ajlb_lb_statistic_deaths_2_alltime_value%'
+      - '&b#3 → &7%ajlb_lb_statistic_deaths_3_alltime_name% &b| &b&l → %ajlb_lb_statistic_deaths_3_alltime_value%'
+      - '&b#4 → &7%ajlb_lb_statistic_deaths_4_alltime_name% &b| &b&l → %ajlb_lb_statistic_deaths_4_alltime_value%'
+      - '&b#5 → &7%ajlb_lb_statistic_deaths_5_alltime_name% &b| &b&l → %ajlb_lb_statistic_deaths_5_alltime_value%'
+      - '&b#6 → &7%ajlb_lb_statistic_deaths_6_alltime_name% &b| &b&l → %ajlb_lb_statistic_deaths_6_alltime_value%'
+      - '&b#7 → &7%ajlb_lb_statistic_deaths_7_alltime_name% &b| &b&l → %ajlb_lb_statistic_deaths_7_alltime_value%'
+      - '&b#8 → &7%ajlb_lb_statistic_deaths_8_alltime_name% &b| &b&l → %ajlb_lb_statistic_deaths_8_alltime_value%'
+      - '&b#9 → &7%ajlb_lb_statistic_deaths_9_alltime_name% &b| &b&l → %ajlb_lb_statistic_deaths_9_alltime_value%'
+      - '&b#10 → &7%ajlb_lb_statistic_deaths_10_alltime_name% &b| &b&l → %ajlb_lb_statistic_deaths_10_alltime_value%'
+      - '&r'
+      - '&b&lʏᴏᴜʀ ᴅᴇᴀᴛʜѕ - &b&l%statistic_deaths%'    
+    left_click_commands:
+      - '[close]'
+
+  'playtime':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjYxZDljZTdkZTAyZWY4OTcxN2Y4YWIyNTg4NzA2MzY2MDE1YzU5NDZmMDQ3MTdiZGYxODZmMjFjODdlODQ0YyJ9fX0=
+    data: 1
+    slot: 16
+    display_name: "&9&lᴛᴏᴘ ᴘʟᴀʏᴛɪᴍᴇ"
+    lore:
+      - '&r'
+      - '&9#1 → &7%ajlb_lb_statistic_time_played_1_alltime_name% &9| &9&l → %ajlb_lb_statistic_time_played_1_alltime_value%'
+      - '&9#2 → &7%ajlb_lb_statistic_time_played_2_alltime_name% &9| &9&l → %ajlb_lb_statistic_time_played_2_alltime_value%'
+      - '&9#3 → &7%ajlb_lb_statistic_time_played_3_alltime_name% &9| &9&l → %ajlb_lb_statistic_time_played_3_alltime_value%'
+      - '&9#4 → &7%ajlb_lb_statistic_time_played_4_alltime_name% &9| &9&l → %ajlb_lb_statistic_time_played_4_alltime_value%'
+      - '&9#5 → &7%ajlb_lb_statistic_time_played_5_alltime_name% &9| &9&l → %ajlb_lb_statistic_time_played_5_alltime_value%'
+      - '&9#6 → &7%ajlb_lb_statistic_time_played_6_alltime_name% &9| &9&l → %ajlb_lb_statistic_time_played_6_alltime_value%'
+      - '&9#7 → &7%ajlb_lb_statistic_time_played_7_alltime_name% &9| &9&l → %ajlb_lb_statistic_time_played_7_alltime_value%'
+      - '&9#8 → &7%ajlb_lb_statistic_time_played_8_alltime_name% &9| &9&l → %ajlb_lb_statistic_time_played_81_alltime_value%'
+      - '&9#9 → &7%ajlb_lb_statistic_time_played_9_alltime_name% &9| &9&l → %ajlb_lb_statistic_time_played_9_alltime_value%'
+      - '&9#10 → &7%ajlb_lb_statistic_time_played_10_alltime_name% &9| &9&l → %ajlb_lb_statistic_time_played_10_alltime_value%'
+      - '&r'
+      - '&9&lʏᴏᴜʀ ᴘʟᴀʏᴛɪᴍᴇ - %statistic_hours_played%h %statistic_time_played:minutes%m'
+    left_click_commands:
+      - '[close]'
+
+
+
+debug: false
+check_updates: true
+gui_menus:
+  
+  leaderboard:
+    file: leaderboard.yml
+
+

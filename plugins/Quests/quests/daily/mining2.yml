@@ -1,0 +1,40 @@
+tasks:
+  mision:
+    type: "blockbreak"
+    amount: 64
+    block: GRASS_BLOCK
+
+display:
+  name: "&2📖 &f| &aMiner #2 "
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Mine 64 grass blocks"
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a1,500 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{mision:progress}&7/64 mined grass blocks"
+  type: "STONE_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+  
+rewards:
+  - "eco give {player} 1500"
+
+placeholders:
+  description: "&7Mine 64 grass blocks"
+  progress: " &8- &f{mision:progress}&7/64 mined grass blocks"
+
+progress-placeholders:
+  '*': "&f{mision:progress}&7/64 mined grass"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 11

@@ -1,0 +1,779 @@
+    menu_title: '        &8&lᴘʟᴀʏᴛɪᴍᴇ ʟᴇᴠᴇʟѕ'
+    open_command:
+    - levels2
+    - level2
+    size: 53
+    items:
+#############################################################################################
+      'close':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTJkN2E3NTFlYjA3MWUwOGRiYmM5NWJjNWQ5ZDY2ZTVmNTFkYzY3MTI2NDBhZDJkZmEwM2RlZmJiNjhhN2YzYSJ9fX0=
+        slot: 49
+        display_name: '&#93291e&lC&#9e2822&ll&#aa2725&lo&#b52629&ls&#c0252c&le &#cb2430&lM&#d72333&le&#e22237&ln&#ed213a&lu'
+        lore:
+        - ''
+        - '&fClick here to'
+        - '&fclose this menu!'
+        left_click_commands:
+        - '[close]'
+        right_click_commands:
+        - '[close]'
+##############################################################################################
+      '1':
+        material: MAGENTA_CANDLE
+        slot: 10
+        display_name: '&#b24592&lL&#bf4a8d&le&#cb4f88&lv&#d85583&le&#e45a7e&ll &#f15f79&l16'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f160 Hour of playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f1 Additional Hearts'
+        - '&8❖ &f10,000$'
+        - '&8❖ &f30 Coins'
+        - '&8❖ &f2x Common Crate Keys'
+        - '&8❖ &f2x Rare Crate Keys'
+        - ''
+        - '&8➟ &#b24592&lC&#b74790&lL&#bd498e&lI&#c24c8c&lC&#c74e8a&lK &#cc5088&lT&#d25286&lO &#d75483&lR&#dc5681&lA&#e1597f&lN&#e75b7d&lK&#ec5d7b&lU&#f15f79&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '160'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards16"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]' 
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards16 true'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 30'
+        - '[console] eco give %player_name% 10000'
+        - '[console] cc give physical Common 2 %player_name%'
+        - '[console] cc give physical Rare 2 %player_name%'
+###############################################################
+      '2':
+        material: LIGHT_BLUE_CANDLE
+        slot: 11
+        display_name: '&#2193b0&lL&#30a0bc&le&#3fadc8&lv&#4fbbd5&le&#5ec8e1&ll &#6dd5ed&l17'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f172 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f1 Additional Hearts'
+        - '&8❖ &f15,000$'
+        - '&8❖ &f30 Coins'
+        - ''
+        - '&8➟ &#2193b0&lC&#2799b5&lL&#2e9eba&lI&#34a4bf&lC&#3aa9c4&lK &#41afc9&lT&#47b4cf&lO &#4dbad4&lR&#54bfd9&lA&#5ac5de&lN&#60cae3&lK&#67d0e8&lU&#6dd5ed&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '172'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards17"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]' 
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards17 true'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 30'
+        - '[console] eco give %player_name% 15000'
+###############################################################
+      '3':
+        material: LIME_CANDLE
+        slot: 12
+        display_name: '&#56ab2f&lL&#66b639&le&#77c044&lv&#87cb4e&le&#98d559&ll &#a8e063&l18'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f180 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f1 Additional Hearts'
+        - '&8❖ &f20,000$'
+        - '&8❖ &f30 Coins'
+        - ''
+        - '&8➟ &#56ab2f&lC&#5daf33&lL&#64b438&lI&#6bb83c&lC&#71bd40&lK &#78c145&lT&#7fc649&lO &#86ca4d&lR&#8dce52&lA&#94d356&lN&#9ad75a&lK&#a1dc5f&lU&#a8e063&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '180'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards18"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]' 
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards18 true'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 30'
+        - '[console] eco give %player_name% 20000'
+###############################################################
+      '4':
+        material: YELLOW_CANDLE
+        slot: 13
+        display_name: '&#ffe600&lL&#f8eb01&le&#f1f001&lv&#eaf502&le&#e3fa02&ll &#dcff03&l19'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f195 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f1 Additional Hearts'
+        - '&8❖ &f25,000$'
+        - '&8❖ &f30 Coins'
+        - ''
+        - '&8➟ &#ffe600&lC&#fce800&lL&#f9ea01&lI&#f6ec01&lC&#f3ee01&lK &#f0f001&lT&#eef302&lO &#ebf502&lR&#e8f702&lA&#e5f902&lN&#e2fb03&lK&#dffd03&lU&#dcff03&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '195'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards19"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]' 
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards19 true'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 30'
+        - '[console] eco give %player_name% 25000'
+###############################################################
+      '5':
+        material: RED_CANDLE
+        slot: 14
+        display_name: '&#cb2d3e&lL&#d2323d&le&#d9373c&lv&#e13d3c&le&#e8423b&ll &#ef473a&l20'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f200 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f2 Additional Hearts'
+        - '&8❖ &f28,500$'
+        - '&8❖ &f150 Coins'
+        - '&8❖ &f1x Rare Crate Key'
+        - ''
+        - '&8➟ &#cb2d3e&lC&#ce2f3e&lL&#d1313d&lI&#d4343d&lC&#d7363d&lK &#da383c&lT&#dd3a3c&lO &#e03c3c&lR&#e33e3b&lA&#e6413b&lN&#e9433b&lK&#ec453a&lU&#ef473a&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '200'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards20"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]' 
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards20 true'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 150'
+        - '[console] eco give %player_name% 28500'
+        - '[console] cc give physical Rare 1 %player_name%'
+###############################################################
+      '6':
+        material: MAGENTA_CANDLE
+        slot: 19
+        display_name: '&#b24592&lL&#bf4a8d&le&#cb4f88&lv&#d85583&le&#e45a7e&ll &#f15f79&l21'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f210 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f1 Additional Hearts'
+        - '&8❖ &f30,000$'
+        - '&8❖ &f30 Coins'
+        - '&8❖ &f55 EXP Levels'
+        - ''
+        - '&8➟ &#b24592&lC&#b74790&lL&#bd498e&lI&#c24c8c&lC&#c74e8a&lK &#cc5088&lT&#d25286&lO &#d75483&lR&#dc5681&lA&#e1597f&lN&#e75b7d&lK&#ec5d7b&lU&#f15f79&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '210'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards21"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]'
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards21 true'
+        - '[console] exp give %player_name% 5375'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 30'
+        - '[console] eco give %player_name% 30000'
+###############################################################
+      '7':
+        material: LIGHT_BLUE_CANDLE
+        slot: 20
+        display_name: '&#2193b0&lL&#30a0bc&le&#3fadc8&lv&#4fbbd5&le&#5ec8e1&ll &#6dd5ed&l22'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f48 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f1 Additional Hearts'
+        - '&8❖ &f32,500$'
+        - '&8❖ &f30 Coins'
+        - '&8❖ &f60 EXP Levels'
+        - ''
+        - '&8➟ &#2193b0&lC&#2799b5&lL&#2e9eba&lI&#34a4bf&lC&#3aa9c4&lK &#41afc9&lT&#47b4cf&lO &#4dbad4&lR&#54bfd9&lA&#5ac5de&lN&#60cae3&lK&#67d0e8&lU&#6dd5ed&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '220'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards22"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]'
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards22 true'
+        - '[console] exp give %player_name% 7035'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 30'
+        - '[console] eco give %player_name% 32500'
+###############################################################
+      '8':
+        material: LIME_CANDLE
+        slot: 21
+        display_name: '&#56ab2f&lL&#66b639&le&#77c044&lv&#87cb4e&le&#98d559&ll &#a8e063&l23'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f225 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f1 Additional Hearts'        
+        - '&8❖ &f33,000$'
+        - '&8❖ &f30 Coins'
+        - '&8❖ &f65 EXP Levels'
+        - ''
+        - '&8➟ &#56ab2f&lC&#5daf33&lL&#64b438&lI&#6bb83c&lC&#71bd40&lK &#78c145&lT&#7fc649&lO &#86ca4d&lR&#8dce52&lA&#94d356&lN&#9ad75a&lK&#a1dc5f&lU&#a8e063&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '225'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards23"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]'
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards23 true'
+        - '[console] exp give %player_name% 8945'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 30'
+        - '[console] eco give %player_name% 33000'
+###############################################################
+      '9':
+        material: YELLOW_CANDLE
+        slot: 22
+        display_name: '&#ffe600&lL&#f8eb01&le&#f1f001&lv&#eaf502&le&#e3fa02&ll &#dcff03&l24'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f230 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f2 Additional Hearts'
+        - '&8❖ &f35,000$'
+        - '&8❖ &f30 Coins'
+        - '&8❖ &f70 EXP Levels'
+        - ''
+        - '&8➟ &#ffe600&lC&#fce800&lL&#f9ea01&lI&#f6ec01&lC&#f3ee01&lK &#f0f001&lT&#eef302&lO &#ebf502&lR&#e8f702&lA&#e5f902&lN&#e2fb03&lK&#dffd03&lU&#dcff03&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '230'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards24"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]'
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards24 true'
+        - '[console] exp give %player_name% 11105'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 30'
+        - '[console] eco give %player_name% 35000'
+###############################################################
+      '10':
+        material: RED_CANDLE
+        slot: 23
+        display_name: '&#cb2d3e&lL&#d1313d&le&#d7363d&lv&#dd3a3c&le&#e33e3b&ll &#e9433b&l2&#ef473a&l5'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f235 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f1 Additional Hearts'
+        - '&8❖ &f37,500$'
+        - '&8❖ &f100 Coins'
+        - '&8❖ &f75 EXP Levels'
+        - '&8❖ &f2x Rare Crate Keys'
+        - '&8❖ &f1x Legendary Crate Key'
+        - ''
+        - '&8➟ &#cb2d3e&lC&#ce2f3e&lL&#d1313d&lI&#d4343d&lC&#d7363d&lK &#da383c&lT&#dd3a3c&lO &#e03c3c&lR&#e33e3b&lA&#e6413b&lN&#e9433b&lK&#ec453a&lU&#ef473a&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '235'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards25"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]'
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards25 true'
+        - '[console] exp give %player_name% 13515'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 100'
+        - '[console] eco give %player_name% 37500'
+        - '[console] cc give physical Rare 2 %player_name%'
+        - '[console] cc give physical Legendary 1 %player_name%'
+###############################################################
+      '11':
+        material: MAGENTA_CANDLE
+        slot: 28
+        display_name: '&#b24592&lL&#bf4a8d&le&#cb4f88&lv&#d85583&le&#e45a7e&ll &#f15f79&l26'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f240 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f1 Additional Hearts'
+        - '&8❖ &f40,000$'
+        - '&8❖ &f30 Coins'
+        - '&8❖ &f80 EXP Levels'
+        - ''
+        - '&8➟ &#b24592&lC&#b74790&lL&#bd498e&lI&#c24c8c&lC&#c74e8a&lK &#cc5088&lT&#d25286&lO &#d75483&lR&#dc5681&lA&#e1597f&lN&#e75b7d&lK&#ec5d7b&lU&#f15f79&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '240'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards26"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]'
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards26 true'
+        - '[console] exp give %player_name% 16175'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 30'
+        - '[console] eco give %player_name% 40000'
+###############################################################
+      '12':
+        material: LIGHT_BLUE_CANDLE
+        slot: 29
+        display_name: '&#2193b0&lL&#2e9eba&le&#3aa9c4&lv&#47b4cf&le&#54bfd9&ll &#60cae3&l2&#6dd5ed&l7'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f250 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f2 Additional Hearts'
+        - '&8❖ &f42,500$'
+        - '&8❖ &f30 Coins'
+        - '&8❖ &f85 EXP Levels'
+        - ''
+        - '&8➟ &#2193b0&lC&#2799b5&lL&#2e9eba&lI&#34a4bf&lC&#3aa9c4&lK &#41afc9&lT&#47b4cf&lO &#4dbad4&lR&#54bfd9&lA&#5ac5de&lN&#60cae3&lK&#67d0e8&lU&#6dd5ed&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '250'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards27"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]'
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards27 true'
+        - '[console] exp give %player_name% 19085'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 30'
+        - '[console] eco give %player_name% 42500'
+###############################################################
+      '13':
+        material: LIME_CANDLE
+        slot: 30
+        display_name: '&#56ab2f&lL&#64b438&le&#71bd40&lv&#7fc649&le&#8dce52&ll &#9ad75a&l2&#a8e063&l8'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f265 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f1 Additional Hearts'
+        - '&8❖ &f45,000$'
+        - '&8❖ &f30 Coins'
+        - '&8❖ &f90 EXP Levels'
+        - '&8❖ &f2x Rare Crate Key'
+        - '&8❖ &f2x Legendary Crate Key'
+        - ''
+        - '&8➟ &#56ab2f&lC&#5daf33&lL&#64b438&lI&#6bb83c&lC&#71bd40&lK &#78c145&lT&#7fc649&lO &#86ca4d&lR&#8dce52&lA&#94d356&lN&#9ad75a&lK&#a1dc5f&lU&#a8e063&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '265'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards28"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]'
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards28 true'
+        - '[console] exp give %player_name% 22245'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 30'
+        - '[console] eco give %player_name% 45000'
+        - '[console] cc give physical Rare 2 %player_name%'
+        - '[console] cc give physical Legendary 2 %player_name%'
+###############################################################
+      '14':
+        material: YELLOW_CANDLE
+        slot: 31
+        display_name: '&#ffe600&lL&#f9ea01&le&#f3ee01&lv&#eef302&le&#e8f702&ll &#e2fb03&l2&#dcff03&l9'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f275 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f1 Additional Hearts'
+        - '&8❖ &f50,000$'
+        - '&8❖ &f30 Coins'
+        - '&8❖ &f95 EXP Levels'
+        - ''
+        - '&8➟ &#ffe600&lC&#fce800&lL&#f9ea01&lI&#f6ec01&lC&#f3ee01&lK &#f0f001&lT&#eef302&lO &#ebf502&lR&#e8f702&lA&#e5f902&lN&#e2fb03&lK&#dffd03&lU&#dcff03&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '275'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards29"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]'
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards29 true'
+        - '[console] exp give %player_name% 25655'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 30'
+        - '[console] eco give %player_name% 50000'
+###############################################################
+      '15':
+        material: RED_CANDLE
+        slot: 32
+        display_name: '&#cb2d3e&lL&#d1313d&le&#d7363d&lv&#dd3a3c&le&#e33e3b&ll &#e9433b&l3&#ef473a&l0'
+        lore:
+        - ''
+        - '&#f00000&lR&#ee0303&le&#ed0705&lq&#eb0a08&lu&#e90d0a&li&#e8110d&lr&#e6140f&le&#e41712&lm&#e31b14&le&#e11e17&ln&#df2119&lt&#de251c&ls&#dc281e&l:'
+        - '&8❖ &f300 Hours of Playtime'
+        - ''
+        - '&#80ff00&lR&#7dfb03&le&#7bf605&lw&#78f208&la&#75ed0a&lr&#72e90d&ld&#70e40f&ls&#6de012&l:'
+        - '&8❖ &f1 Additional Hearts'
+        - '&8❖ &f100,000$'
+        - '&8❖ &f150 Coins'
+        - '&8❖ &f100 EXP Levels'
+        - '&8❖ &f2x Legendary Crate Keys'
+        - ''
+        - '&8➟ &#cb2d3e&lC&#ce2f3e&lL&#d1313d&lI&#d4343d&lC&#d7363d&lK &#da383c&lT&#dd3a3c&lO &#e03c3c&lR&#e33e3b&lA&#e6413b&lN&#e9433b&lK&#ec453a&lU&#ef473a&lP'
+        click_requirement:
+          minimum_requirements: 2
+          requirements:
+            anything_here:
+              type: '>='
+              input: '%statistic_hours_played%'
+              output: '300'
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou dont have the required playtime!'
+              - '[message]' 
+            already:
+              type: "!has permission"
+              permission: "rewards30"
+              deny_commands:
+              - '[close]'
+              - '[message]'
+              - '[message]&#00b09b&lP&#0cb294&ll&#17b48d&la&#23b685&ly&#2eb87e&lt&#3aba77&li&#45bc70&lm&#51bd68&le &#5cbf61&lL&#68c15a&le&#73c353&lv&#7fc54b&le&#8ac744&ll&#96c93d&ls &8➟ &fYou have already claimed this reward!'
+              - '[message]'
+        click_commands:
+        - '[close]'
+        - '[console] lp user %player_name% permission set rewards30 true'
+        - '[console] exp give %player_name% 29315'
+        - '[console] crate key give %player_name% common 1'
+        - '[console] points give %player_name% 150'
+        - '[console] eco give %player_name% 100000'
+        - '[console] cc give physical Legendary 2 %player_name%'
+###############################################################
+      '16':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWZmNTgxOGQ3MjMwOWE1Y2Q1YWJlOGUzMzA4Mjg3MDIxYjk0Njg1YzJlNTlmOWI2ZmNmNjU1Zjk5YmZhYjEwOSJ9fX0=
+        slot: 16
+        display_name: '&#ff5f6d&lH&#ff656d&le&#ff6b6d&ll&#ff716e&lp&#ff776e&lf&#ff7c6e&lu&#ff826e&ll &#ff886f&lI&#ff8e6f&ln&#ff946f&lf&#ff9a6f&lo&#ffa070&lr&#ffa670&lm&#ffab70&la&#ffb170&lt&#ffb771&li&#ffbd71&lo&#ffc371&ln'
+        lore:
+        - ''
+        - '&fPlaytime levels are achieveable tiers where'
+        - '&fyou can get rewards by playing and voting!'
+        - '&fthe more you play and vote for us, the'
+        - '&fmore in-game rewards you will receive!'
+        - ''
+        - '&#ff0000&lW&#f60000&la&#ed0000&ln&#e40000&lt &#db0000&lt&#d20000&lo &#ca0000&ls&#c10000&lk&#b80000&li&#b00000&lp &#a70000&ll&#9f0000&le&#960000&lv&#8e0000&le&#860000&ll&#7e0000&ls&#760000&l?'
+        - '&fPurchase an in-game rank or coins'
+        - '&fto purchase crate keys & cosmetics!'
+        - ''
+        - '&8➟ &#ff5f6d&lC&#ff676d&lL&#ff706e&lI&#ff786e&lC&#ff806e&lK &#ff896f&lF&#ff916f&lO&#ff996f&lR &#ffa270&lS&#ffaa70&lT&#ffb270&lO&#ffbb71&lR&#ffc371&lE'
+        click_commands:
+        - '[message]'
+        - '[message]&#ff5f6d&lS&#ff6c6e&lt&#ff786e&lo&#ff856f&lr&#ff916f&le &#ff9e70&lL&#ffaa70&li&#ffb771&ln&#ffc371&lk'
+        - '[message]&8❖ &#FFC371ѕᴛᴏʀᴇ.ᴍɪɴᴇᴅᴇᴀᴛʜ.ꜰᴜɴ'
+        - '[message]'
+        - '[close]'
+###############################################################
+      '17':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmNiOGYwNjg4NWQxZGFhZmQyNmNkOTViMzQ4MmNiNTI1ZDg4MWE2N2UwZDI0NzE2MWI5MDhkOTNkNTZkMTE0ZiJ9fX0=
+        slot: 25
+        display_name: '&#c02425&lY&#c43126&lo&#c73e27&lu&#cb4b29&lr &#cf572a&lS&#d2642b&lt&#d6712c&la&#da7e2e&lt&#de8b2f&li&#e19830&ls&#e5a431&lt&#e9b133&li&#ecbe34&lc&#f0cb35&ls'
+        lore:
+        - ''
+        - '&8❖ &fCurrent playtime: &e%statistic_hours_played% &fhours'
+###############################################################      
+      '18':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODI3MWE0NzEwNDQ5NWUzNTdjM2U4ZTgwZjUxMWE5ZjEwMmIwNzAwY2E5Yjg4ZTg4Yjc5NWQzM2ZmMjAxMDVlYiJ9fX0=
+        slot: 50
+        display_name: '&#1ECB02&lNext Page &8[&7→&8]'
+        lore:
+        - ''
+        - '&fHead to the next page to'
+        - '&fobtain more rewards!'
+        click_commands:
+        - '[player] levels3'
+###############################################################
+      '19':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjllYTFkODYyNDdmNGFmMzUxZWQxODY2YmNhNmEzMDQwYTA2YzY4MTc3Yzc4ZTQyMzE2YTEwOThlNjBmYjdkMyJ9fX0=
+        slot: 48
+        display_name: '&#FF3030&lPrevious Page &8[&7←&8]'
+        lore:
+        - ''
+        - '&fHead to the previous page to'
+        - '&fobtain more rewards!'
+        click_commands:
+        - '[player] levels'
+###############################################################                              
+      GLASS-LIGHT-BLUE:
+        material: green_stained_glass_pane
+        display_name: '&f'
+        slots:
+        - 0
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 15
+        - 17
+        - 18
+        - 24
+        - 26
+        - 27
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+        - 47
+        - 51
+        - 52
+        - 53
+
+# 342CJF6NBWLPMOF0GKSRVLL9X8

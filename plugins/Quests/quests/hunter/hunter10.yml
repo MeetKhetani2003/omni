@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 550
+    mob: SPIDER
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter #10"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 550 Spiders "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 150,537.63 ⛃ "
+    - " &#9CDBA6 • 50 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/550 Spiders hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 150,537.63"
+  - "xp give {player} 50l"
+
+placeholders:
+  description: "&7Hunt 550 Spiders."
+  progress: " &8- &f{quest:progress}&7/550 Spiders hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/550 Spiders hunted"
+
+options:
+  category: "hunter"
+  requires:
+    - "hunter9"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 10

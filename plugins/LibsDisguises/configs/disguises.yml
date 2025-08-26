@@ -1,0 +1,70 @@
+# This config file is for saving disguises so that you can reuse them without typing the entire disguise out.
+
+# The best way to use this is with /savedisguise or /saveskin
+# /saveskin MyCustomSkin <SkinName> - Where <SkinName> can be an url, file in LibsDisguises/skins or player name
+# Then use /disguise player MyCustomSkin - To test it
+
+# You can also use /savedisguise MyCustomDisguise player KingKiller setskin <SkinName> - With the same 3 types of skin
+# as above
+
+# It is strongly recommended you use /savedisguise instead of editing this file!
+# You can use that command in console or ingame! This helps eliminate user error!
+
+# Here you can create your own disguises and disguise into them using the normal disguise commands
+# To create them is super simple, you're using it just like you would in a command. The only tricky thing is that it must be valid yaml. TIP: Enclose the strings in '
+# Please note that this is parsed exactly like a command, no spaces in your playername. Bypass by quoting with "!
+
+# You can use /grabskin <Target> <Optional Name> - To get the skin data from a file, another player or website.
+# /savedisguise ingame will save a custom disguise in this config, including skin data.
+# You can also provide a file or url for 'setSkin'! Just as you would for /grabskin.
+# The setSkin argument will be automatically done for all /savedisguise usages, this way the skin never changes.
+# /copydisguise <Optional Target Name/UUID> will give you the disguise in a usable string
+
+# You can also use placeholders in the disguises to create disguises that have the command users skin
+
+# %name% - Replaces %name% with the command user's name.
+# %skin% - Replaces %skin% with the command user's skin for use with player disguises.
+# %displayname% - Replaces %displayname% with the command users displayname
+
+# %target-name% - Finds first viable name from: Player name, entity custom nametag, then entity type (Pig, Horse, Cow)
+# %target-skin% - If target is a player, replaces %target-skin% with their skin for use with player disguises
+# %target-displayname% - Similar as above
+# If target is not a player, will silently fail
+
+# %held-item% - The currently held item in the main item slot
+# %offhand-item% - The offhand item
+# %armor% - The armor in <Item>,<Item>,<Item>,<Item> format
+# %helmet% %chestplate% %leggings% %boots% - Obvious.
+# These are best used in armor slots, or in settings that accept items. Can also be used alongside /copydisguise
+# to get the string format of an item. By /disguise zombie setiteminmainhand %held-item% - Then /copydisguise.
+# But the plugin will attempt to parse to the "simplest" format. So best used with an item that has more custom data
+# than just the amount.
+
+# These can be used again for the 'target' by prepending 'target-' to the above. So %target-armor% %target-held-item%
+# Finally, you can use %libraryaddict-name% to do all this, but fetch it from the ONLINE player libraryaddict! Case sensitive.
+
+#  The below disguise would give a disguised sheep the nametag; Me: libraryaddict, Them: Sheep
+#  Example: 'cow setCustomName "Me: %user-name%, Them: %target-name%"'
+#
+#  This would give the disguised target a player disguise of their own name, but using the skin of the command user
+#  Example2: 'player %target-name% setSkin %user-skin%'
+
+# The following disguises will work if you remove the '#' at the beginning of the line, this creates a disguise which you can use by /disguise libraryaddict
+Disguises:
+  libraryaddict: player libraryaddict setArmor GOLDEN_BOOTS,GOLDEN_LEGGINGS,GOLDEN_CHESTPLATE,GOLDEN_HELMET
+    setItemInMainHand WRITTEN_BOOK setGlowing setSkin {"id":"a149f81bf7844f8987c554afdd4db533","name":"libraryaddict","properties":[{"signature":"afoGOO45t3iGvTyQ732AlugPOvj13/RNjM0/utYlD4PZ4ab4Jopbzr8Px75+ALdkyegoKNcfaH4aXzylMvL6mIwaRdL0af7pfGibMMCMJ8F1RAMl2WqRslKBKXHGS1OXxMweoXW+RRatGgZsUC1BjxHMwd4RuXxrV9ZZ7x1r4xouUXmMzn19wqNO9EeG2q8AgF/hZdrnJPdTTrqJs04r4vCQiFiQsTWiY/B5CBOTh6fw4NpOHeeiJwHOLvN+6xKnAm77nKawaKCSciDwt54EeZoE/Q5ReQUEFgj++jdyHb5PJbhGytr//mazpTVzvlDnO06CZqigbiueV2/ush2gKSXQeimCXeNZzcj/CFgqAmMSEZQW3qHp+DgoqqtBNabJa0FBzpbQQ/jQWzoHfmUC/hTf0A0+hgOe4NqDc+xXYf4A9M/6/0JHz0voWhQJi8QriM699DeeUa31bVdTdKjcyK6Zw6/HIOJt++eFnkf++/zKt0fMiqfdRamSqR/K3w+Kk7cs2D345BNubl5L83YWmLbebUcAPKaza5gi17lUW+h/FitzfKAJZ+xsfSdj27nQLa24xYsyB3Fi5DcFLI2oQt5BYAvViT37sabGOXbDBsrijS4t3++mIbC+pCDiKi0hwZzvy0TPRTle2RMhJ6D66DmpykwqBOxzD73fEsieWX4=","name":"textures","value":"eyJ0aW1lc3RhbXAiOjE0ODA1MjA3NjAxNTksInByb2ZpbGVJZCI6ImExNDlmODFiZjc4NDRmODk4N2M1NTRhZmRkNGRiNTMzIiwicHJvZmlsZU5hbWUiOiJsaWJyYXJ5YWRkaWN0Iiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84ZTQ5NDVkMzZjZjVhNjI1OGZjOGY4ZTM5NmZlZWYzMzY1ZjM2MjgyYjE2MjY0OWI2M2NmZWQzNzNmNzY1OSJ9LCJDQVBFIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWZkNjFjM2M0YWM4OGYxYTM0NjhmYmRlZWY0NWNlYzg5ZTVhZmI4N2I5N2ExYTg0NWJmYjNjNjRmZDBiODgzIn19fQ=="}]}
+  ghost: player <inherit> setSkin {"uuid":"df95face-d574-4092-a15e-99856008f96c","name":"Unknown","textureProperties":[{"name":"textures","value":"ewogICJ0aW1lc3RhbXAiIDogMTY5Mzc4MDAwNjQ1NywKICAicHJvZmlsZUlkIiA6ICI1YzY1MGIwMWIyYWE0MTY2ODIyMDQyNzA3YzMyMmU5YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJQdXJwTEFCIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzM5OWYyYmUzMWNlMTI1ODkxNDU0YWQ1ZTI3ZWZjNGJjNjFmNjQxMTZjZjg0ZGY1YjVkOWFmOWJhNzdiOTYzY2UiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==","signature":"Tg7V8N5X1DYqlzG26kT3/H8UBJ9doHeAGI+Z+TzpX7faHx3w3NaF1YT6zHCac00dxzy97K2D7U5Mkh3M65QcmgCHRRqjnM0e9ez+G5jmDO8mgV3SPyHmyqii2TKMy0TobYBWofBYfjHPU3mHW7AuWiU6Quy5D9phkqmPcgMWok9KfP5mAhU57t5jN0Myr1cwTnSSYrvmA40mJreflIKG81j+xk8rQqVv9f+0KfYCXKYfbZRm8SuvYRRXUJbnuIOEyuty+E3n1tEntdD/btQgnuGEqsSdJ9eC9lGO7PdresXbr7jn0VPhbIO4Gs7Cels/GRC/fvJP7YrdTkdVYM6R2Jzv6tvlEsQfrGLQPaFEowB+6HmF4m57Wtz2SNsKOGMUNmVs+WpDpARf79NxM7g3g5HBWz00oHA+VLY7x52d6odoS/KM/OqOpb8QlSyiq2mUdnyEEFXTCwBO1apixNvNwWisITK4cQRPbqWDivKIV0G44cN+a5rkjTQ6JF/GUeNqxp7ZK2sMeGAWp76BNNoDQ9xSW4A8uCwc2RHNGNyApjuXZD8uPzrjl1/0r6Xf7m3nAR/oN/ri1Bdl/pEe9NVb9RA9XVp43g6aWgmASbdm3N6uk7bFnEx7XXMpRHuGlFIY2I8iCqpuvuDDzWlCQ7iiulMrhb8fzqHHiK2pUgL4JEo="}]}
+    setDynamicName true
+  lava: player <inherit> setSkin {"uuid":"766d1f8a-93d1-44b7-9a89-5af2e0c6494e","name":"Unknown","textureProperties":[{"name":"textures","value":"ewogICJ0aW1lc3RhbXAiIDogMTY2Mjk5OTYzNDQyMiwKICAicHJvZmlsZUlkIiA6ICI1MTY4ZjZlMjIyM2E0Y2FjYjdiN2QyZjYyZWMxZGFhOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJkZWZfbm90X2FzaCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lYzQ5YTQ0MWY2MWFiZjNkYzQzZTM3NTM5ZWYzYTljNDUxNDBiZjM3NDIxMzlmZjUzNjc4ZTkwMmY1NzM3MTQyIgogICAgfQogIH0KfQ==","signature":"eBbyBw9kfW2kkjyS94klNcHqUbDOU7d7FPdgMpYOK+/WDmVxtqhHYnhHAKyMISZmcIvL/wDuofqqD6UwDUdWI0aQVRcu1v7dg4evQsBcu2hjkSiQ2I2kb8baFWmi1xCyIQVhNxQ7ctklY1SV3Y7srQNOgUC+8DtNOnzjc8PyUMva4h7CFJZ5ZyX3ZjsYWJsFkOzvmRQ/LFfz0c2I0MlPHU25Me4j5L+wNsRIezAbG7nwF0DuxNpKJNNxGXfY5ArX/dzvJHkecGRRdBZiMjqEiTHBCAgb4oxW4anoWFK8uXK769tD9JJIafVzBBtX0UfZD5e694It9RqN3cW48K2fwdda6W1vjjl5yu4dCq6w/KPouZmMPqdxNSd8jGjbes0v9ldognV6mar3tQJVqmq2uT6g7p52EIhF8P9O3rcOZC+DChP7AVgeQX+YY28F2aAsiB6v7pnBrT/mVr3AoIk/DQ2YVPBHI1Nmp0D2ez7dl3z89Uu0wKzClDSJJY8Vfh/B2Yj6lyin08xnaZUkeo/ChMt7n4//7uHJUYL5YM3tgoo3SAc4AIV4CLPm1ReqPyWhvFj0IbMSxVdDvdaJL5Xn4jrHtAW6gc7Orndp9unjFo00i/zfw51c4kryTXxhQBmLipJFv/vt92kuzXrziUALkdYVKnnLHpHCOHnv0+q97Wc="}]}
+    setDynamicName true
+  ice: player <inherit> setSkin {"uuid":"4707b1c3-f4d8-41a3-a46f-e5364a37b6d1","name":"Unknown","textureProperties":[{"name":"textures","value":"ewogICJ0aW1lc3RhbXAiIDogMTY5MzIwNzIzNzAxMiwKICAicHJvZmlsZUlkIiA6ICJlMzcxMWU2Y2E0ZmY0NzA4YjY5ZjhiNGZlYzNhZjdhMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNckJ1cnN0IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2I4ZDNkYTY3NzQ3MGNjNWZmM2YxZmYzNWY5YTgyZmVjNjZmMzY2MjM0ODNlM2VmYWIwNjI0ZDhiNGU5NGJkZCIKICAgIH0KICB9Cn0=","signature":"Zq1pcSVU3jI9QohvdLsUdZnNCKgE8Ewju0UkthD0lhFpzRmD8R0qb58+yI2zOoGL8Fz2WacXUsVRnXI/3a6TCtZLDUtVlbfE/gAuNUGws4jsh+wRt53CpsTRmlI2v20VMK6VE5qCSsQQoEwphvqu3IMySW28XJuP5NIWzgEThTnoSZSpYKyZDp2qN8qOqTsV6qlqs6HchFj0qYrMxow4ocYyY1XxyXLZ4ER+uWRywxntzRBKU/k8mEJjlqtShc2nk3VsJwop4W6zuRVndPMnhjYRa+k7DoJMXexw+yNMZm5isK5bxNhFlMmmOIHyziWRCI1oZrtsiyscaByQRR++ifnpsexEPzwaY0f1U1QCHjpkBfXKmuSYjgkQIlab/zJI2p+8iWuwRC+VHe1MDuPvNIbzZMneeAVjqMQmGojVHWZPXw+4zqJXN6/OorBKAeFG1rmwehF3QcduE8gj4B295W1vxHUC6Zjqx5GcOpGhgSNuQ4wPBbDBbVSpzOiZnhgOlqAD8kh3VXAnxSt2wYG0BwJSz+9SPPzOnMX9trs+bNU/lZTCtiugbsQDxsioy26jqjnLck+6iXCQBu6YvsuDB/qkq8u07UyeUXrmdsGjdVUMl94gg0wzj0U1N6ti3UNhQA4NliuVXrMr2+kbfpI4BxmNzi90b5qX2CGugZrpYVs="}]}
+    setDynamicName true
+#  Librarian:
+#    Name: libaddict:librarian # Must be a minecraft:sheep type of name, if invalid will not load
+#    Register: true # This means Lib's Disguises should register the EntityType in nms, not another plugin
+#    Type: LIVING # MISC, LIVING - What type of disguise type, doesn't support custom packets
+#    Mod: LibAttacks # The mod they need installed
+# If exists, will prevent anyone without the mod from joining with this error
+#    Required: 'Install LibAttacks! Download it from our site!'
+#    Channels: librarian:channel|1 # Sometimes a mod needs a channel enabled.. Seperate each channel with a comma.
+#    The channels also want a protocol version, which is normally 1 or 1.0

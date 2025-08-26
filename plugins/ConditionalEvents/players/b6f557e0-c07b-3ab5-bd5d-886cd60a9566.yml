@@ -1,0 +1,5 @@
+name: Itz_Gamer
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

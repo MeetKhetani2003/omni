@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 157.48.213.93
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755514260208
+  login: 1755514119346
+money: '0'
+last-account-name: HighSkyOP
+logoutlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 74.119462707003
+  y: 83.5
+  z: 107.12065732787877
+  yaw: -37.61912536621094
+  pitch: 0.9097828269004822
+lastlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 68.54794837097174
+  y: 83.0
+  z: 107.0566487293886
+  yaw: -80.45296478271484
+  pitch: -9.27707576751709

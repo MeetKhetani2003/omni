@@ -1,0 +1,3349 @@
+# This file is not intended to be manually modified! If you want to manually edit this file anyway, ensure that the server is not running currently and that you have prepared a backup of this file.
+
+data-version: 3|2|4189
+'2':
+  uniqueId: f6be333a-aa97-45e5-866f-c1b8c591d47d
+  world: Spawn
+  x: 140
+  y: 80
+  z: 136
+  yaw: 126.08712
+  type: admin
+  name: '&d&lMONSTER SPAWNERS'
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:jungle
+    villagerLevel: 2
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Blaze ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxj4czPzUpOLEtNKrJJyEqtSQUZyuoIVhCSm41ADEebOzU+KLwaZm1rEwcAB0eSZwsAKNQgATw+mgJ8AAAA=
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWRgTcpJrEplYAAAjwUkuyQAAAA=
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: MAGMA_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☣ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ʙʟᴏᴄᴋ ☣","italic":false,"color":"yellow"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀ ","italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Molten_Core_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Blaze Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "BLAZE"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 6e4e1719-9345-36af-9358-49ea1bd71bce
+            name: b20657e24b56e1b2
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIwNjU3ZTI0YjU2ZTFiMmY4ZmMyMTlkYTFkZTc4OGMwYzI0ZjM2Mzg4YjFhNDA5ZDBjZDJkOGRiYTQ0YWEzYiJ9fX0=
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Enderman ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxiEcjPzUpOLEtNKrFLzUlKLchPzQKZyuoLVhCSm41YGkeHOzU+KLwaZnlrEwcAB0eeZwsCBMA4AC1d4GagAAAA=
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWTgSM1LSS3KTcxjYAAAqP42NCcAAAA=
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: MAGMA_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☣ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ʙʟᴏᴄᴋ ☣","italic":false,"color":"yellow"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀ ","italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Molten_Core_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Enderman Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "ENDERMAN"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: e5dd3b7d-935d-3f2a-bdad-ee2997d5a298
+            name: c09f1de6135f4bea
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzA5ZjFkZTYxMzVmNGJlYTc4MWM1YThlMGQ2MTA5NWY4MzNlZTI2ODVkODE1NGVjZWE4MTRlZTZkMzI4YTVjNiJ9fX0=
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Wither Skeleton ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxgkczPzUpOLEtNKrMozSzJSi+KLs1NzUkvy80CGc7qClYYkphNUDVHAnZufFF8Msiu1iIOBA6LdM4WBH8NwAFEcy6O9AAAA
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWTgL88syUgtii/OTs1JLcnPY2AAAJL6QtsuAAAA
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: MAGMA_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☣ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ʙʟᴏᴄᴋ ☣","italic":false,"color":"yellow"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀ ","italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Molten_Core_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: WITHER_SKELETON_SKULL
+        amount: 64
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Witch ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxj4czPzUpOLEtNKrMozS5IzQEZyuoIVhCSm41ADEebOzU+KLwaZm1rEwcAB0eSZwsAKNQgA7gVcap8AAAA=
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWRgLc8sSc5gYAAA4bTGUyQAAAA=
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: MAGMA_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☣ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ʙʟᴏᴄᴋ ☣","italic":false,"color":"yellow"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀ ","italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Molten_Core_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Witch Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "WITCH"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: ba961387-4511-3ff5-a18b-4a07dc275e98
+            name: 8aa986a6e1c2d88f
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGFhOTg2YTZlMWMyZDg4ZmYxOThhYjJjMzI1OWU4ZDI2NzRjYjgzYTZkMjA2Zjg4M2JhZDJjOGFkYTgxOSJ9fX0=
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Slime ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxj4czPzUpOLEtNKrIpzMnNTQUZyuoIVhCSm41ADEebOzU+KLwaZm1rEwcAB0eSZwsAKNQgAnhQU+p8AAAA=
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWRgLc7JzE1lYAAAErYzhyQAAAA=
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SNOW_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"⛆ ꜰʀᴏᴢᴇɴ ʙʟᴏᴄᴋ ⛆","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Frozen_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Slime Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "SLIME"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 09662993-380f-31ef-ab9d-f56d450ab5f3
+            name: a5acd8b24f7389a4
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTVhY2Q4YjI0ZjczODlhNDA0MDQzNDhmNDM0NGVlYzIyMzVkNGNhNzE4NDUzYmU5ODAzYjYwYjcxYTEyNTg5MSJ9fX0=
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Magma Cube ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxhEcjPzUpOLEtNKrHIT03MT45NLk1JB5nK6glWFJKbjUwiR487NT4ovBtmQWsTBwAHR6ZnCwIVsJAC4oQK4rgAAAA==
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWTgyk1Mz02MTy5NSmVgAAAzUkaQKQAAAA==
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SNOW_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"⛆ ꜰʀᴏᴢᴇɴ ʙʟᴏᴄᴋ ⛆","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Frozen_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Magma Cube Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "MAGMA_CUBE"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 0959ca47-478f-3ffd-8ab2-78686c8803eb
+            name: 38957d5023c937c4
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzg5NTdkNTAyM2M5MzdjNGM0MWFhMjQxMmQ0MzQxMGJkYTIzY2Y3OWE5ZjZhYjM2Yjc2ZmVmMmQ3YzQyOSJ9fX0=
+    '7':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Creeper ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxgEczPzUpOLEtNKrJKLUlMLUotAhnK6gpWEJKbjVAWR4M7NT4ovBpmdWsTBwAHR5pnCwA43DABng0QVpQAAAA==
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWRgTy5KTS1ILWJgAAAXCVUCJgAAAA==
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SNOW_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"⛆ ꜰʀᴏᴢᴇɴ ʙʟᴏᴄᴋ ⛆","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Frozen_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: CREEPER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "CREEPER"
+            }
+    '8':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Zombified Piglin ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxikcjPzUpOLEtNKrKryc5My0zJTU+ILMtNzMvNApnO6gtWGJKYTVg5RwZ2bnxRfDLIttYiDgQOi3zOFQQDTeADCljZuwAAAAA==
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWQQqMrPTcpMy0xNiS/ITM/JzGNgAADEjAnMLwAAAA==
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SNOW_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"⛆ ꜰʀᴏᴢᴇɴ ʙʟᴏᴄᴋ ⛆","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Frozen_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Zombified Piglin Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "ZOMBIFIED_PIGLIN"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: e8306be3-21b3-34d1-9ecd-d7bf6956553c
+            name: 7eabaecc5fae5a8a
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2VhYmFlY2M1ZmFlNWE4YTQ5Yzg4NjNmZjQ4MzFhYWEyODQxOThmMWEyMzk4ODkwYzc2NWUwYThkZTE4ZGE4YyJ9fX0=
+    '9':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Skeleton ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYOBwBXM8Uxg4irNTc1JL8vO4GDiDCxLL81wSSxK5GNggqjkYmDJTGIRyM/NSk4sS00qsYKpB5nJCDAkBGYhLGUSGOzc/Kb4YZHpqERcDP9iegPwSkB2JOcUMDAwAsX7eyKgAAAA=
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWTgKM5OzUktyc9jYAAA5r/fnicAAAA=
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SNOW_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"⛆ ꜰʀᴏᴢᴇɴ ʙʟᴏᴄᴋ ⛆","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Frozen_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SKELETON_SKULL
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "SKELETON"
+            }
+    '10':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Cave Spider ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYOBwBXM8Uxi4kxPLUuOLCzJTUou4GDiDCxLL81wSSxK5GNggGjgYmDJTGERzM/NSk4sS00qskDSATOeEGBUCMhaPSogkd25+ElAEaAfINn6wbQH5JSCbEnOKGRgYAKBC6l2xAAAA
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWTgTk4sS40vLshMSS1iYAAAhB85xCoAAAA=
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PEARLESCENT_FROGLIGHT
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☄ ᴇꜱꜱᴇɴᴄᴇ ʙʟᴏᴄᴋ ☄","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Essence_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Cave Spider Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "CAVE_SPIDER"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: c83d09aa-1578-3c86-a99f-2847a1b035bb
+            name: eccc4a32d45d74e8
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWNjYzRhMzJkNDVkNzRlOGIxNGVmMWZmZDU1Y2Q1ZjM4MWEwNmQ0OTk5MDgxZDUyZWFlYTEyZTEzMjkzZTIwOSJ9fX0=
+    '11':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Zombie ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYOBwBXM8UxjYqvJzkzJTuRg4gwsSy/NcEksSuRjYIGo5GJgyUxgEcjPzUpOLEtNKrCBqQWZyQgwIARmGXRFEnDs3Pym+GGRyahEXAz/YjoD8EpD5iTnFDAwMAKIRdjmiAAAA
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWRgq8rPTcpMZWAAALTzHSslAAAA
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PEARLESCENT_FROGLIGHT
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☄ ᴇꜱꜱᴇɴᴄᴇ ʙʟᴏᴄᴋ ☄","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Essence_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: ZOMBIE_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "ZOMBIE"
+            }
+    '12':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Spider ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYOBwBXM8UxjYigsyU1KLuBg4gwsSy/NcEksSuRjYIGo5GJgyUxgEcjPzUpOLEtNKrCBqQWZyQgwIARmGXRFEnDs3Pym+GGQyyA5+sB0B+SUg8xNzihkYGADqZ1fXogAAAA==
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWRgKy7ITEktYmAAAEO5quIlAAAA
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PEARLESCENT_FROGLIGHT
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☄ ᴇꜱꜱᴇɴᴄᴇ ʙʟᴏᴄᴋ ☄","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Essence_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Spider Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "SPIDER"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: d67470a9-8889-3f4e-95b5-bb688a6f99ff
+            name: cd541541daaff508
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q1NDE1NDFkYWFmZjUwODk2Y2QyNThiZGJkZDRjZjgwYzNiYTgxNjczNTcyNjA3OGJmZTM5MzkyN2U1N2YxIn19fQ==
+  snapshots: []
+'3':
+  uniqueId: d0b2dfd7-a3df-49b7-8b18-f002464b819e
+  world: Spawn
+  x: 131
+  y: 80
+  z: 152
+  yaw: 117.18662
+  type: admin
+  name: '&a&lSELLWANDS'
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:savanna
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"sᴇʟʟᴡᴀɴᴅ ","bold":true,"color":"#FFAF1B"},{"text":"[x1.0]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":"ɪɴғᴏ","italic":false,"color":"#FFAF1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFAF1B"},{"text":"ᴍᴜʟᴛɪᴘʟɪᴇʀ:
+            ","color":"white"},{"text":"1.0x","color":"#FFAF1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFAF1B"},{"text":"ᴜꜱᴇꜱ: ","color":"white"},{"text":"200","color":"green"},{"text":"/200","color":"gray"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"sᴛᴀᴛs","italic":false,"color":"#FFAF1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFAF1B"},{"text":"ꜱᴏʟᴅ ɪᴛᴇᴍꜱ:
+            ","color":"white"},{"text":"0","color":"#FFAF1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFAF1B"},{"text":"ᴍᴏɴᴇʏ ᴍᴀᴅᴇ:
+            ","color":"white"},{"text":"0 ⛃","color":"#FFAF1B"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"green"},{"text":"(","color":"gray"},{"text":"Left
+            Click ","color":"green"},{"text":"to Inspect)","color":"gray"}],"italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"gold"},{"text":"(","color":"gray"},{"text":"Right
+            Click ","color":"gold"},{"text":"to Sell)","color":"gray"}],"italic":false}'
+          enchantment-glint-override: true
+          custom: H4sIAAAAAAAA/+NiYGBlEEusKE7NySlPzEsp1s0tzSnJLMjJTC2yb2Bg4GAQQJYsqSxIZeCC8eMNmRlEUPQmVuiWFqcWMzAwnGBDNbY4PydFt6AoMzmVAQqYUY2G6WNmEMfQl5ibX5pXAtLEjaapNDMFKMri6yTn+07R8f0mJ66lMVd+mLGguisnsbgEaH4KzGoGAPviwLv3AAAA
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PEARLESCENT_FROGLIGHT
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☄ ᴇꜱꜱᴇɴᴄᴇ ʙʟᴏᴄᴋ ☄","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Essence_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡","italic":false,"color":"#B1FF32"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ᴜꜱᴇᴅ ᴛᴏ ᴏʙᴛᴀɪɴ ᴜɴɪǫᴜᴇ ɪᴛᴇᴍꜱ  ","color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/mobcoins
+            ","color":"#B1FF32"}],"color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "super_stick"
+            }
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"sᴇʟʟᴡᴀɴᴅ ","bold":true,"color":"#FFDC1B"},{"text":"[x1.5]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":"ɪɴғᴏ","italic":false,"color":"#FFDC1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFDC1B"},{"text":"ᴍᴜʟᴛɪᴘʟɪᴇʀ:
+            ","color":"white"},{"text":"1.5x","color":"#FFDC1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFDC1B"},{"text":"ᴜꜱᴇꜱ: ","color":"white"},{"text":"150","color":"green"},{"text":"/150","color":"gray"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"sᴛᴀᴛs","italic":false,"color":"#FFDC1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFDC1B"},{"text":"ꜱᴏʟᴅ ɪᴛᴇᴍꜱ:
+            ","color":"white"},{"text":"0","color":"#FFDC1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFDC1B"},{"text":"ᴍᴏɴᴇʏ ᴍᴀᴅᴇ:
+            ","color":"white"},{"text":"0 ⛃","color":"#FFDC1B"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"green"},{"text":"(","color":"gray"},{"text":"Left
+            Click ","color":"green"},{"text":"to Inspect)","color":"gray"}],"italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"gold"},{"text":"(","color":"gray"},{"text":"Right
+            Click ","color":"gold"},{"text":"to Sell)","color":"gray"}],"italic":false}'
+          enchantment-glint-override: true
+          custom: H4sIAAAAAAAA/+NiYGBlEEusKE7NySlPzEsp1s0tzSnJLMjJTC2yP8DAwMEggCxZUlmQysAD48cbxpsyM4ig6E6s0C0tTi1mYGCYxoZqcHF+TopuQVFmcioDFDCjGg7Tx8wgjqEvMTe/NK8EpIkbTVNpZgpQlIX/QPDNpcf9W/oM3WV+vHvmyoLqrpzE4hKg+SkwqxkA25G1u/kAAAA=
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SNOW_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"⛆ ꜰʀᴏᴢᴇɴ ʙʟᴏᴄᴋ ⛆","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Frozen_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"sᴇʟʟᴡᴀɴᴅ ","bold":true,"color":"#FFAF1B"},{"text":"[x1.0]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":"ɪɴғᴏ","italic":false,"color":"#FFAF1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFAF1B"},{"text":"ᴍᴜʟᴛɪᴘʟɪᴇʀ:
+            ","color":"white"},{"text":"1.0x","color":"#FFAF1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFAF1B"},{"text":"ᴜꜱᴇꜱ: ","color":"white"},{"text":"200","color":"green"},{"text":"/200","color":"gray"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"sᴛᴀᴛs","italic":false,"color":"#FFAF1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFAF1B"},{"text":"ꜱᴏʟᴅ ɪᴛᴇᴍꜱ:
+            ","color":"white"},{"text":"0","color":"#FFAF1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFAF1B"},{"text":"ᴍᴏɴᴇʏ ᴍᴀᴅᴇ:
+            ","color":"white"},{"text":"0 ⛃","color":"#FFAF1B"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"green"},{"text":"(","color":"gray"},{"text":"Left
+            Click ","color":"green"},{"text":"to Inspect)","color":"gray"}],"italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"gold"},{"text":"(","color":"gray"},{"text":"Right
+            Click ","color":"gold"},{"text":"to Sell)","color":"gray"}],"italic":false}'
+          enchantment-glint-override: true
+          custom: H4sIAAAAAAAA/+NiYGBlEEusKE7NySlPzEsp1s0tzSnJLMjJTC2yb2Bg4GAQQJYsqSxIZeCC8eMNmRlEUPQmVuiWFqcWMzAwnGBDNbY4PydFt6AoMzmVAQqYUY2G6WNmEMfQl5ibX5pXAtLEjaapNDMFKMri6yTn+07R8f0mJ66lMVd+mLGguisnsbgEaH4KzGoGAPviwLv3AAAA
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"sᴇʟʟᴡᴀɴᴅ ","bold":true,"color":"#D2FF1B"},{"text":"[x2]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":"ɪɴғᴏ","italic":false,"color":"#D2FF1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#D2FF1B"},{"text":"ᴍᴜʟᴛɪᴘʟɪᴇʀ:
+            ","color":"white"},{"text":"2.0x","color":"#D2FF1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#D2FF1B"},{"text":"ᴜꜱᴇꜱ: ","color":"white"},{"text":"100","color":"green"},{"text":"/100","color":"gray"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"sᴛᴀᴛs","italic":false,"color":"#D2FF1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#D2FF1B"},{"text":"ꜱᴏʟᴅ ɪᴛᴇᴍꜱ:
+            ","color":"white"},{"text":"0","color":"#D2FF1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#D2FF1B"},{"text":"ᴍᴏɴᴇʏ ᴍᴀᴅᴇ:
+            ","color":"white"},{"text":"0 ⛃","color":"#D2FF1B"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"green"},{"text":"(","color":"gray"},{"text":"Left
+            Click ","color":"green"},{"text":"to Inspect)","color":"gray"}],"italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"gold"},{"text":"(","color":"gray"},{"text":"Right
+            Click ","color":"gold"},{"text":"to Sell)","color":"gray"}],"italic":false}'
+          enchantment-glint-override: true
+          custom: H4sIAAAAAAAA/+NiYGBlEEusKE7NySlPzEsp1s0tzSnJLMjJTC1yYGBg4GAQQJYsqSxIZeCC8eONmBlEUPQmVuiWFqcWAzWmsKEaW5yfk6JbUJSZnMoABcyoRsP0MTOIY+hLzM0vzSsBaeJG01SamQIUZXlYy9R38aabwG712lmbjr2fyILqrpzE4hKg+SkwqxkAUvKsu/cAAAA=
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡","italic":false,"color":"#B1FF32"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ᴜꜱᴇᴅ ᴛᴏ ᴏʙᴛᴀɪɴ ᴜɴɪǫᴜᴇ ɪᴛᴇᴍꜱ  ","color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/mobcoins
+            ","color":"#B1FF32"}],"color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "super_stick"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"sᴇʟʟᴡᴀɴᴅ ","bold":true,"color":"#FFDC1B"},{"text":"[x1.5]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":"ɪɴғᴏ","italic":false,"color":"#FFDC1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFDC1B"},{"text":"ᴍᴜʟᴛɪᴘʟɪᴇʀ:
+            ","color":"white"},{"text":"1.5x","color":"#FFDC1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFDC1B"},{"text":"ᴜꜱᴇꜱ: ","color":"white"},{"text":"150","color":"green"},{"text":"/150","color":"gray"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"sᴛᴀᴛs","italic":false,"color":"#FFDC1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFDC1B"},{"text":"ꜱᴏʟᴅ ɪᴛᴇᴍꜱ:
+            ","color":"white"},{"text":"0","color":"#FFDC1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFDC1B"},{"text":"ᴍᴏɴᴇʏ ᴍᴀᴅᴇ:
+            ","color":"white"},{"text":"0 ⛃","color":"#FFDC1B"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"green"},{"text":"(","color":"gray"},{"text":"Left
+            Click ","color":"green"},{"text":"to Inspect)","color":"gray"}],"italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"gold"},{"text":"(","color":"gray"},{"text":"Right
+            Click ","color":"gold"},{"text":"to Sell)","color":"gray"}],"italic":false}'
+          enchantment-glint-override: true
+          custom: H4sIAAAAAAAA/+NiYGBlEEusKE7NySlPzEsp1s0tzSnJLMjJTC2yP8DAwMEggCxZUlmQysAD48cbxpsyM4ig6E6s0C0tTi1mYGCYxoZqcHF+TopuQVFmcioDFDCjGg7Tx8wgjqEvMTe/NK8EpIkbTVNpZgpQlIX/QPDNpcf9W/oM3WV+vHvmyoLqrpzE4hKg+SkwqxkA25G1u/kAAAA=
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BLAZE_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"[ᴜɴʟɪᴍɪᴛᴇᴅ] ","color":"#78FF1B"},{"text":"sᴇʟʟᴡᴀɴᴅ
+            ","bold":true,"color":"#1BFFD9"},{"text":"[x1.0] ","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":"ɪɴғᴏ","italic":false,"color":"#1BFFD9"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BFFD9"},{"text":"ᴍᴜʟᴛɪᴘʟɪᴇʀ:
+            ","color":"white"},{"text":"1.0x","color":"#1BFFD9"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BFFD9"},{"text":"ᴜꜱᴇꜱ: ","color":"white"},{"text":"∞","color":"green"},{"text":"/∞","color":"gray"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"sᴛᴀᴛs","italic":false,"color":"#1BFFD9"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BFFD9"},{"text":"ꜱᴏʟᴅ ɪᴛᴇᴍꜱ:
+            ","color":"white"},{"text":"0","color":"#1BFFD9"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BFFD9"},{"text":"ᴍᴏɴᴇʏ ᴍᴀᴅᴇ:
+            ","color":"white"},{"text":"0 ⛃","color":"#1BFFD9"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"green"},{"text":"(","color":"gray"},{"text":"Left
+            Click ","color":"green"},{"text":"to Inspect)","color":"gray"}],"italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"gold"},{"text":"(","color":"gray"},{"text":"Right
+            Click ","color":"gold"},{"text":"to Sell)","color":"gray"}],"italic":false}'
+          enchantment-glint-override: true
+          custom: H4sIAAAAAAAA/+NiYGBlEEusKE7NySlPzEsp1s0tzSnJLMjJTC2yb2Bg4GAQQJYsqSxIZRApzcvJzM0sSU3RhcnEGzIziKCYklihW1qcWvwfCNhQLSjOz0nRLSjKTE5lgAJmVEtg+pgZxDH0Jebml+aVgDRxo2kqzUwBirLMVJ4Rv8jGqWVtxOqYBhZrVhZUd+UkFpcAzU+BWc0AAFU47hsBAQAA
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: MAGMA_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☣ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ʙʟᴏᴄᴋ ☣","italic":false,"color":"yellow"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀ ","italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Molten_Core_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"sᴇʟʟᴡᴀɴᴅ ","bold":true,"color":"#D2FF1B"},{"text":"[x2]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":"ɪɴғᴏ","italic":false,"color":"#D2FF1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#D2FF1B"},{"text":"ᴍᴜʟᴛɪᴘʟɪᴇʀ:
+            ","color":"white"},{"text":"2.0x","color":"#D2FF1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#D2FF1B"},{"text":"ᴜꜱᴇꜱ: ","color":"white"},{"text":"100","color":"green"},{"text":"/100","color":"gray"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"sᴛᴀᴛs","italic":false,"color":"#D2FF1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#D2FF1B"},{"text":"ꜱᴏʟᴅ ɪᴛᴇᴍꜱ:
+            ","color":"white"},{"text":"0","color":"#D2FF1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#D2FF1B"},{"text":"ᴍᴏɴᴇʏ ᴍᴀᴅᴇ:
+            ","color":"white"},{"text":"0 ⛃","color":"#D2FF1B"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"green"},{"text":"(","color":"gray"},{"text":"Left
+            Click ","color":"green"},{"text":"to Inspect)","color":"gray"}],"italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"gold"},{"text":"(","color":"gray"},{"text":"Right
+            Click ","color":"gold"},{"text":"to Sell)","color":"gray"}],"italic":false}'
+          enchantment-glint-override: true
+          custom: H4sIAAAAAAAA/+NiYGBlEEusKE7NySlPzEsp1s0tzSnJLMjJTC1yYGBg4GAQQJYsqSxIZeCC8eONmBlEUPQmVuiWFqcWAzWmsKEaW5yfk6JbUJSZnMoABcyoRsP0MTOIY+hLzM0vzSsBaeJG01SamQIUZXlYy9R38aabwG712lmbjr2fyILqrpzE4hKg+SkwqxkAUvKsu/cAAAA=
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BLAZE_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"[ᴜɴʟɪᴍɪᴛᴇᴅ] ","color":"#78FF1B"},{"text":"sᴇʟʟᴡᴀɴᴅ
+            ","bold":true,"color":"#1BBAFF"},{"text":"[x1.5] ","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":"ɪɴғᴏ","italic":false,"color":"#1BBAFF"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BBAFF"},{"text":"ᴍᴜʟᴛɪᴘʟɪᴇʀ:
+            ","color":"white"},{"text":"1.5x","color":"#1BBAFF"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BBAFF"},{"text":"ᴜꜱᴇꜱ: ","color":"white"},{"text":"∞","color":"green"},{"text":"/∞","color":"gray"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"sᴛᴀᴛs","italic":false,"color":"#1BBAFF"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BBAFF"},{"text":"ꜱᴏʟᴅ ɪᴛᴇᴍꜱ:
+            ","color":"white"},{"text":"0","color":"#1BBAFF"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BBAFF"},{"text":"ᴍᴏɴᴇʏ ᴍᴀᴅᴇ:
+            ","color":"white"},{"text":"0 ⛃","color":"#1BBAFF"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"green"},{"text":"(","color":"gray"},{"text":"Left
+            Click ","color":"green"},{"text":"to Inspect)","color":"gray"}],"italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"gold"},{"text":"(","color":"gray"},{"text":"Right
+            Click ","color":"gold"},{"text":"to Sell)","color":"gray"}],"italic":false}'
+          enchantment-glint-override: true
+          custom: H4sIAAAAAAAA/+NiYGBlEEusKE7NySlPzEsp1s0tzSnJLMjJTC2yP8DAwMEggCxZUlmQyiBWmpeTmZtZkpqiC5OJN4w3ZWYQR1ZanJ+TopuYm1+aV8IABGyotoBlC4oyk1MZoIAZ1abS4tTi/0DAzCCC4rrECrgUN5qO0swUoDksVVbZ8d1FLqyt77KuRRsZBbOgmpCTWFwCNCEFZi8DAIaDjzcDAQAA
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Blaze Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "BLAZE"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 6e4e1719-9345-36af-9358-49ea1bd71bce
+            name: b20657e24b56e1b2
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIwNjU3ZTI0YjU2ZTFiMmY4ZmMyMTlkYTFkZTc4OGMwYzI0ZjM2Mzg4YjFhNDA5ZDBjZDJkOGRiYTQ0YWEzYiJ9fX0=
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BLAZE_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"[ᴜɴʟɪᴍɪᴛᴇᴅ] ","color":"#78FF1B"},{"text":"sᴇʟʟᴡᴀɴᴅ
+            ","bold":true,"color":"#1BFFD9"},{"text":"[x1.0] ","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":"ɪɴғᴏ","italic":false,"color":"#1BFFD9"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BFFD9"},{"text":"ᴍᴜʟᴛɪᴘʟɪᴇʀ:
+            ","color":"white"},{"text":"1.0x","color":"#1BFFD9"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BFFD9"},{"text":"ᴜꜱᴇꜱ: ","color":"white"},{"text":"∞","color":"green"},{"text":"/∞","color":"gray"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"sᴛᴀᴛs","italic":false,"color":"#1BFFD9"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BFFD9"},{"text":"ꜱᴏʟᴅ ɪᴛᴇᴍꜱ:
+            ","color":"white"},{"text":"0","color":"#1BFFD9"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BFFD9"},{"text":"ᴍᴏɴᴇʏ ᴍᴀᴅᴇ:
+            ","color":"white"},{"text":"0 ⛃","color":"#1BFFD9"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"green"},{"text":"(","color":"gray"},{"text":"Left
+            Click ","color":"green"},{"text":"to Inspect)","color":"gray"}],"italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"gold"},{"text":"(","color":"gray"},{"text":"Right
+            Click ","color":"gold"},{"text":"to Sell)","color":"gray"}],"italic":false}'
+          enchantment-glint-override: true
+          custom: H4sIAAAAAAAA/+NiYGBlEEusKE7NySlPzEsp1s0tzSnJLMjJTC2yb2Bg4GAQQJYsqSxIZRApzcvJzM0sSU3RhcnEGzIziKCYklihW1qcWvwfCNhQLSjOz0nRLSjKTE5lgAJmVEtg+pgZxDH0Jebml+aVgDRxo2kqzUwBirK8LNt35cZrd5ldzsV68babNrGguisnsbgEaH4KzGoGAFQBhekBAQAA
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BLAZE_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"[ᴜɴʟɪᴍɪᴛᴇᴅ] ","color":"#78FF1B"},{"text":"sᴇʟʟᴡᴀɴᴅ
+            ","bold":true,"color":"#FF1B1B"},{"text":"[x2] ","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":"ɪɴғᴏ","italic":false,"color":"#FF1B1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FF1B1B"},{"text":"ᴍᴜʟᴛɪᴘʟɪᴇʀ:
+            ","color":"white"},{"text":"2.0x","color":"#FF1B1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FF1B1B"},{"text":"ᴜꜱᴇꜱ: ","color":"white"},{"text":"∞","color":"green"},{"text":"/∞","color":"gray"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"sᴛᴀᴛs","italic":false,"color":"#FF1B1B"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FF1B1B"},{"text":"ꜱᴏʟᴅ ɪᴛᴇᴍꜱ:
+            ","color":"white"},{"text":"0","color":"#FF1B1B"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FF1B1B"},{"text":"ᴍᴏɴᴇʏ ᴍᴀᴅᴇ:
+            ","color":"white"},{"text":"0 ⛃","color":"#FF1B1B"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"green"},{"text":"(","color":"gray"},{"text":"Left
+            Click ","color":"green"},{"text":"to Inspect)","color":"gray"}],"italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"gold"},{"text":"(","color":"gray"},{"text":"Right
+            Click ","color":"gold"},{"text":"to Sell)","color":"gray"}],"italic":false}'
+          enchantment-glint-override: true
+          custom: H4sIAAAAAAAA/+NiYGBlEEusKE7NySlPzEsp1s0tzSnJLMjJTC1yYGBg4GAQQJYsqSxIZRApzcvJzM0sSU3RhcnEGzEziCMrLM7PSdFNzM0vzSsBmsLAhmoHWLagKDM5lQEKmFHtKS1OLf4PBMwMIihuS6yAS3Gj6SjNTAGawyK4+fH1KZyOp6Z3sG576HxiEwuqCTmJxSVAE1Jg9jIAAA7UaGUBAQAA
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Blaze Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "BLAZE"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 6e4e1719-9345-36af-9358-49ea1bd71bce
+            name: b20657e24b56e1b2
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIwNjU3ZTI0YjU2ZTFiMmY4ZmMyMTlkYTFkZTc4OGMwYzI0ZjM2Mzg4YjFhNDA5ZDBjZDJkOGRiYTQ0YWEzYiJ9fX0=
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BLAZE_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"[ᴜɴʟɪᴍɪᴛᴇᴅ] ","color":"#78FF1B"},{"text":"sᴇʟʟᴡᴀɴᴅ
+            ","bold":true,"color":"#1BBAFF"},{"text":"[x1.5] ","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":"ɪɴғᴏ","italic":false,"color":"#1BBAFF"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BBAFF"},{"text":"ᴍᴜʟᴛɪᴘʟɪᴇʀ:
+            ","color":"white"},{"text":"1.5x","color":"#1BBAFF"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BBAFF"},{"text":"ᴜꜱᴇꜱ: ","color":"white"},{"text":"∞","color":"green"},{"text":"/∞","color":"gray"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"sᴛᴀᴛs","italic":false,"color":"#1BBAFF"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BBAFF"},{"text":"ꜱᴏʟᴅ ɪᴛᴇᴍꜱ:
+            ","color":"white"},{"text":"0","color":"#1BBAFF"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#1BBAFF"},{"text":"ᴍᴏɴᴇʏ ᴍᴀᴅᴇ:
+            ","color":"white"},{"text":"0 ⛃","color":"#1BBAFF"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"green"},{"text":"(","color":"gray"},{"text":"Left
+            Click ","color":"green"},{"text":"to Inspect)","color":"gray"}],"italic":false}'
+          - '{"text":"","extra":[{"text":"→ ","color":"gold"},{"text":"(","color":"gray"},{"text":"Right
+            Click ","color":"gold"},{"text":"to Sell)","color":"gray"}],"italic":false}'
+          enchantment-glint-override: true
+          custom: H4sIAAAAAAAA/+NiYGBlEEusKE7NySlPzEsp1s0tzSnJLMjJTC2yP8DAwMEggCxZUlmQyiBWmpeTmZtZkpqiC5OJN4w3ZWYQR1ZanJ+TopuYm1+aV8IABGyotoBlC4oyk1MZoIAZ1abS4tTi/0DAzCCC4rrECrgUN5qO0swUoDksVVbZ8d1FLqyt77KuRRsZBbOgmpCTWFwCNCEFZi8DAIaDjzcDAQAA
+  snapshots: []
+'4':
+  uniqueId: c68455a6-bcf2-4960-a736-08ac5b4af443
+  world: Spawn
+  x: 144
+  y: 80
+  z: 135
+  yaw: 133.91307
+  type: admin
+  name: '&3&lANIMAL SPAWNERS'
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:desert
+    villagerLevel: 4
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Sheep ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxj4czPzUpOLEtNKrIozUlMLQEZyuoIVhCSm41ADEebOzU+KLwaZm1rEwcAB0eSZwsAKNQgA9M2CJJ8AAAA=
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWRgLc5ITS1gYAAAcVALBiQAAAA=
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: MAGMA_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☣ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ʙʟᴏᴄᴋ ☣","italic":false,"color":"yellow"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀ ","italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Molten_Core_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Sheep Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "SHEEP"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 4dae1d61-01a9-3c10-a960-21c0864f930b
+            name: a723893df4cfb9c7
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTcyMzg5M2RmNGNmYjljNzI0MGZjNDdiNTYwY2NmNmRkZWIxOWRhOTE4M2QzMzA4M2YyYzcxZjQ2ZGFkMjkwYSJ9fX0=
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Pig ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxh4czPzUpOLEtNKrAoy00EGcrqCpUMS07GqgAhy5+YnxReDzEwt4mDggGjxTGFgBhsCAI5CqZSZAAAA
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWRgLshMZ2AAAIf/MV8iAAAA
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: MAGMA_BLOCK
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☣ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ʙʟᴏᴄᴋ ☣","italic":false,"color":"yellow"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀ ","italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Molten_Core_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Pig Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "PIG"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: f02745fe-1a34-397a-a54e-22932949bc05
+            name: fa305e321e87ec91
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmEzMDVlMzIxZTg3ZWM5MTQyMWVjY2NmN2NmZWYxMDcwM2ZiNzdmNjI2NThkNmI5OThmMTE3ZmNmMzRjZDBiMiJ9fX0=
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Ocelot ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxgEcjPzUpOLEtNKrPKTU3PyS0BmcrqCVYQkpuNSBBHnzs1Pii8GmZxaxMHAAdHlmcLABjMKANreSMaiAAAA
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWRgy09OzckvYWAAABgMCrMlAAAA
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SNOW_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"⛆ ꜰʀᴏᴢᴇɴ ʙʟᴏᴄᴋ ⛆","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Frozen_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Ocelot Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "OCELOT"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 5c1f0541-16c9-347b-88b9-f25927b30106
+            name: 5657cd5c2989ff97
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTY1N2NkNWMyOTg5ZmY5NzU3MGZlYzRkZGNkYzY5MjZhNjhhMzM5MzI1MGMxYmUxZjBiMTE0YTFkYjEifX19
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Chicken ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxgEczPzUpOLEtNKrJIzMpOzU/NAhnK6gpWEJKbjVAWR4M7NT4ovBpmdWsTBwAHR5pnCwA43DADZ7v8DpQAAAA==
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWRgT87ITM5OzWNgAAAaUdv8JgAAAA==
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PEARLESCENT_FROGLIGHT
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☄ ᴇꜱꜱᴇɴᴄᴇ ʙʟᴏᴄᴋ ☄","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Essence_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Chicken Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "CHICKEN"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 3f1847dd-2b7d-351f-8dd2-f30f074dfdbb
+            name: 1638469a599ceef7
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTYzODQ2OWE1OTljZWVmNzIwNzUzNzYwMzI0OGE5YWIxMWZmNTkxZmQzNzhiZWE0NzM1YjM0NmE3ZmFlODkzIn19fQ==
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SPAWNER
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"text":"","extra":[{"text":"Cow ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"[ꜱᴘᴀᴡɴᴇʀ]","italic":false,"color":"gold"}]}'
+          internal: H4sIAAAAAAAA/+NiYOBiEEjKyU/O1k3NK8ksqdQtSUznYuAPLkgszwvILwEJJuYUA1VxgoVcEksSuRjYIGo5GJgyUxh4czPzUpOLEtNKrJLzy0EGcrqCpUMS07GqgAhy5+YnxReDzEwt4mDggGjxTGFgBhsCAOHy/H2ZAAAA
+          custom: H4sIAAAAAAAA/+NiYOBi4AnOzMkOLkgsz0stKuZgYEvNK8ksqWRgTs4vZ2AAAHnuPEEiAAAA
+          blockMaterial: SPAWNER
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PEARLESCENT_FROGLIGHT
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☄ ᴇꜱꜱᴇɴᴄᴇ ʙʟᴏᴄᴋ ☄","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Essence_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Cow Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "COW"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: dcef9456-46a5-3917-a5f4-43371d687b5d
+            name: b667c0e107be79d7
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjY2N2MwZTEwN2JlNzlkNzY3OWJmZTg5YmJjNTdjNmJmMTk4ZWNiNTI5YTMyOTVmY2ZkZmQyZjI0NDA4ZGNhMyJ9fX0=
+  snapshots: []
+'5':
+  uniqueId: ce0e919c-1e08-4dd7-8f16-c088ce8a9a64
+  world: Spawn
+  x: 126
+  y: 80
+  z: 157
+  yaw: 152.13538
+  type: admin
+  name: '&e&lMAGIC RODS'
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:swamp
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☄ ꜱᴘᴇᴇᴅ ʀᴏᴅ ☄","italic":false,"color":"#FFB200"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ʜᴏʟᴅ ᴛʜᴇ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ  ","color":"white"}],"italic":false,"color":"gold"}'
+          - '{"text":"   ᴏꜰꜰʜᴀɴᴅ ᴀɴᴅ ɢᴀɪɴ ꜱᴘᴇᴇᴅ ","extra":[{"text":"+70%","color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/warp
+            trade ","color":"gold"}],"color":"white"}],"italic":false,"color":"gold"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          attribute-modifiers:
+            minecraft:movement_speed:
+            - ==: org.bukkit.attribute.AttributeModifier
+              amount: 0.07
+              slot: offhand
+              operation: 0
+              key: minecraft:b2375a4d-501a-4b13-9059-0a195ad3b56d
+          ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          max-stack-size: 1
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "speed_rod"
+            }
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡","italic":false,"color":"#B1FF32"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ᴜꜱᴇᴅ ᴛᴏ ᴏʙᴛᴀɪɴ ᴜɴɪǫᴜᴇ ɪᴛᴇᴍꜱ  ","color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/mobcoins
+            ","color":"#B1FF32"}],"color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "super_stick"
+            }
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BLAZE_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☄ ꜱᴘᴇᴇᴅ ʀᴏᴅ ☄ II","italic":false,"color":"#FFB200"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ʜᴏʟᴅ ᴛʜᴇ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ  ","color":"white"}],"italic":false,"color":"gold"}'
+          - '{"text":"   ᴏꜰꜰʜᴀɴᴅ ᴀɴᴅ ɢᴀɪɴ ꜱᴘᴇᴇᴅ ","extra":[{"text":"+100%","color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/warp
+            trade ","color":"gold"}],"color":"white"}],"italic":false,"color":"gold"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          attribute-modifiers:
+            minecraft:movement_speed:
+            - ==: org.bukkit.attribute.AttributeModifier
+              amount: 0.1
+              slot: offhand
+              operation: 0
+              key: minecraft:0ce2eccd-1ff0-4295-a36b-c68d12b82e3b
+          ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          max-stack-size: 1
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "speed_rod_2"
+            }
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡","italic":false,"color":"#B1FF32"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ᴜꜱᴇᴅ ᴛᴏ ᴏʙᴛᴀɪɴ ᴜɴɪǫᴜᴇ ɪᴛᴇᴍꜱ  ","color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/mobcoins
+            ","color":"#B1FF32"}],"color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "super_stick"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☄ ꜱᴘᴇᴇᴅ ʀᴏᴅ ☄","italic":false,"color":"#FFB200"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ʜᴏʟᴅ ᴛʜᴇ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ  ","color":"white"}],"italic":false,"color":"gold"}'
+          - '{"text":"   ᴏꜰꜰʜᴀɴᴅ ᴀɴᴅ ɢᴀɪɴ ꜱᴘᴇᴇᴅ ","extra":[{"text":"+70%","color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/warp
+            trade ","color":"gold"}],"color":"white"}],"italic":false,"color":"gold"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          attribute-modifiers:
+            minecraft:movement_speed:
+            - ==: org.bukkit.attribute.AttributeModifier
+              amount: 0.07
+              slot: offhand
+              operation: 0
+              key: minecraft:b2375a4d-501a-4b13-9059-0a195ad3b56d
+          ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          max-stack-size: 1
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "speed_rod"
+            }
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"❤ ʜᴇᴀʀᴛ ʀᴏᴅ ❤","italic":false,"color":"#FF0000"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ʜᴏʟᴅ ᴛʜᴇ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ  ","color":"white"}],"italic":false,"color":"#FF0000"}'
+          - '{"text":"   ᴏꜰꜰʜᴀɴᴅ ᴀɴᴅ ɢᴀɪɴ ʜᴇᴀʟᴛʜ ","extra":[{"text":"+2","color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/warp
+            trade ","color":"#FF0000"}],"color":"white"}],"italic":false,"color":"#FF0000"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          attribute-modifiers:
+            minecraft:max_health:
+            - ==: org.bukkit.attribute.AttributeModifier
+              amount: 2.0
+              slot: offhand
+              operation: 0
+              key: minecraft:30dce056-35b0-4581-a442-bbb9ece81671
+          ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          max-stack-size: 1
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "heart_rod"
+            }
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡","italic":false,"color":"#B1FF32"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ᴜꜱᴇᴅ ᴛᴏ ᴏʙᴛᴀɪɴ ᴜɴɪǫᴜᴇ ɪᴛᴇᴍꜱ  ","color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/mobcoins
+            ","color":"#B1FF32"}],"color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "super_stick"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: MAGMA_BLOCK
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☣ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ʙʟᴏᴄᴋ ☣","italic":false,"color":"yellow"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀ ","italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Molten_Core_Block"
+            }
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BLAZE_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"❤ ʜᴇᴀʀᴛ ʀᴏᴅ ❤ II","italic":false,"color":"#FF0000"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ʜᴏʟᴅ ᴛʜᴇ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ  ","color":"white"}],"italic":false,"color":"#FF0000"}'
+          - '{"text":"   ᴏꜰꜰʜᴀɴᴅ ᴀɴᴅ ɢᴀɪɴ ʜᴇᴀʟᴛʜ ","extra":[{"text":"+4.5","color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/warp
+            trade ","color":"#FF0000"}],"color":"white"}],"italic":false,"color":"#FF0000"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          attribute-modifiers:
+            minecraft:max_health:
+            - ==: org.bukkit.attribute.AttributeModifier
+              amount: 4.5
+              slot: offhand
+              operation: 0
+              key: minecraft:14703968-d716-47a2-9851-299f05d28b7b
+          ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          max-stack-size: 1
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "heart_rod_2"
+            }
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡","italic":false,"color":"#B1FF32"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ᴜꜱᴇᴅ ᴛᴏ ᴏʙᴛᴀɪɴ ᴜɴɪǫᴜᴇ ɪᴛᴇᴍꜱ  ","color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/mobcoins
+            ","color":"#B1FF32"}],"color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "super_stick"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"❤ ʜᴇᴀʀᴛ ʀᴏᴅ ❤","italic":false,"color":"#FF0000"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ʜᴏʟᴅ ᴛʜᴇ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ  ","color":"white"}],"italic":false,"color":"#FF0000"}'
+          - '{"text":"   ᴏꜰꜰʜᴀɴᴅ ᴀɴᴅ ɢᴀɪɴ ʜᴇᴀʟᴛʜ ","extra":[{"text":"+2","color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/warp
+            trade ","color":"#FF0000"}],"color":"white"}],"italic":false,"color":"#FF0000"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          attribute-modifiers:
+            minecraft:max_health:
+            - ==: org.bukkit.attribute.AttributeModifier
+              amount: 2.0
+              slot: offhand
+              operation: 0
+              key: minecraft:30dce056-35b0-4581-a442-bbb9ece81671
+          ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          max-stack-size: 1
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "heart_rod"
+            }
+  snapshots: []
+'6':
+  uniqueId: b9ed4bdf-e268-4d8f-bf31-a0d375abf004
+  world: Spawn
+  x: 127
+  y: 80
+  z: 154
+  yaw: 125.011246
+  type: admin
+  name: '&e&lMINIONS'
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:snow
+    villagerLevel: 4
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"ꜱᴇʟʟᴇʀ ","color":"#CC00FF"},{"text":"[ᴍɪɴɪᴏɴ]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":" ","extra":[{"text":"- ","color":"gray"},{"text":"Sells all
+            items from it''s container.","color":"white"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"• ꜱᴛᴀᴛɪꜱᴛɪᴄꜱ","italic":false,"color":"#CC00FF"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#CC00FF"},{"text":"ʟᴇᴠᴇʟ:
+            ","color":"white"},{"text":"1","color":"#FFEEAA"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#CC00FF"},{"text":"ɪᴛᴇᴍꜱ ꜱᴏʟᴅ:
+            ","color":"white"},{"text":"0","color":"#FFEEAA"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"[!]","bold":true,"color":"#CC00FF"},{"text":"
+            Place the minion and give it a bow!","color":"#CC00FF"}],"italic":false}'
+          PublicBukkitValues: |-
+            {
+                "axminions:charge": 0L,
+                "axminions:level": 1,
+                "axminions:minion_type": "seller",
+                "axminions:statistics": 0L
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 00000000-0000-0000-0000-000000000000
+            name: axapi
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDI0YmE3NjBhNjFkZDI1NmM1MmIzMjUxMjlmNDYwMTZhZTg5MjIzMmEwZGVhMTcxNWY5OTdmN2M0ZDYyMmJlZiJ9fX0=
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: MAGMA_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☣ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ʙʟᴏᴄᴋ ☣","italic":false,"color":"yellow"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀ ","italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Molten_Core_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Enderman Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "ENDERMAN"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: e5dd3b7d-935d-3f2a-bdad-ee2997d5a298
+            name: c09f1de6135f4bea
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzA5ZjFkZTYxMzVmNGJlYTc4MWM1YThlMGQ2MTA5NWY4MzNlZTI2ODVkODE1NGVjZWE4MTRlZTZkMzI4YTVjNiJ9fX0=
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"ꜱʟᴀʏᴇʀ ","color":"#FF3333"},{"text":"[ᴍɪɴɪᴏɴ]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":" ","extra":[{"text":"- ","color":"gray"},{"text":"Kills mobs
+            around itself.","color":"white"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"• ꜱᴛᴀᴛɪꜱᴛɪᴄꜱ","italic":false,"color":"#FF3333"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FF3333"},{"text":"ʟᴇᴠᴇʟ:
+            ","color":"white"},{"text":"1","color":"#FFEEAA"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FF3333"},{"text":"ᴍᴏʙꜱ ᴋɪʟʟᴇᴅ:
+            ","color":"white"},{"text":"0","color":"#FFEEAA"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"[!]","bold":true,"color":"#FF3333"},{"text":"
+            Place the minion and give it a sword!","color":"#FF3333"}],"italic":false}'
+          PublicBukkitValues: |-
+            {
+                "axminions:charge": 0L,
+                "axminions:level": 1,
+                "axminions:minion_type": "slayer",
+                "axminions:statistics": 0L
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 00000000-0000-0000-0000-000000000000
+            name: axapi
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTc1MzJlOTBjNTczYTM5NGM3ODAyYWE0MTU4MzA1ODAyYjU5ZTY3ZjJhMmI3ZTNmZDAzNjNhYTZlYTQyYjg0MSJ9fX0=
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: MAGMA_BLOCK
+        amount: 48
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☣ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ʙʟᴏᴄᴋ ☣","italic":false,"color":"yellow"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀ ","italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Molten_Core_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: WITHER_SKELETON_SKULL
+        amount: 10
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"ꜰᴀʀᴍᴇʀ ","color":"#33FF33"},{"text":"[ᴍɪɴɪᴏɴ]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":" ","extra":[{"text":"- ","color":"gray"},{"text":"Harvests and
+            replants nearby crops.","color":"white"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"• ꜱᴛᴀᴛɪꜱᴛɪᴄꜱ","italic":false,"color":"#33FF33"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#33FF33"},{"text":"ʟᴇᴠᴇʟ:
+            ","color":"white"},{"text":"1","color":"#AAFFAA"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#33FF33"},{"text":"ᴄʀᴏᴘꜱ ʜᴀʀᴠᴇꜱᴛᴇᴅ:
+            ","color":"white"},{"text":"0","color":"#AAFFAA"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"[!]","bold":true,"color":"#33FF33"},{"text":"
+            Place the minion and give it a hoe!","color":"#33FF33"}],"italic":false}'
+          PublicBukkitValues: |-
+            {
+                "axminions:charge": 0L,
+                "axminions:level": 1,
+                "axminions:minion_type": "farmer",
+                "axminions:statistics": 0L
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 00000000-0000-0000-0000-000000000000
+            name: axapi
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDAxZTAzNWEzZDhkNjEyNjA3MmJjYmU1MmE5NzkxM2FjZTkzNTUyYTk5OTk1YjVkNDA3MGQ2NzgzYTMxZTkwOSJ9fX0=
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SNOW_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"⛆ ꜰʀᴏᴢᴇɴ ʙʟᴏᴄᴋ ⛆","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Frozen_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Blaze Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "BLAZE"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 6e4e1719-9345-36af-9358-49ea1bd71bce
+            name: b20657e24b56e1b2
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIwNjU3ZTI0YjU2ZTFiMmY4ZmMyMTlkYTFkZTc4OGMwYzI0ZjM2Mzg4YjFhNDA5ZDBjZDJkOGRiYTQ0YWEzYiJ9fX0=
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"ꜰɪꜱʜᴇʀ ","color":"#00EEFF"},{"text":"[ᴍɪɴɪᴏɴ]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":" ","extra":[{"text":"- ","color":"gray"},{"text":"It catches
+            fish.","color":"white"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"• ꜱᴛᴀᴛɪꜱᴛɪᴄꜱ","italic":false,"color":"#00EEFF"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#00EEFF"},{"text":"ʟᴇᴠᴇʟ:
+            ","color":"white"},{"text":"1","color":"#FFEEAA"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#00EEFF"},{"text":"ꜰɪꜱʜ ᴄᴀᴜɢʜᴛ:
+            ","color":"white"},{"text":"0","color":"#FFEEAA"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"[!]","bold":true,"color":"#00EEFF"},{"text":"
+            Place the minion and give it a fishing rod!","color":"#00EEFF"}],"italic":false}'
+          PublicBukkitValues: |-
+            {
+                "axminions:charge": 0L,
+                "axminions:level": 1,
+                "axminions:minion_type": "fisher",
+                "axminions:statistics": 0L
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 00000000-0000-0000-0000-000000000000
+            name: axapi
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNWU1ZmI1NmZhMTZiMDc0N2IxYmNiMDUzMzVmNTVkMWZhMzE1NjFjMDgyYjVlMzY0M2RiNTU2NTQxMDg1MiJ9fX0=
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SNOW_BLOCK
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"⛆ ꜰʀᴏᴢᴇɴ ʙʟᴏᴄᴋ ⛆","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Frozen_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Zombified Piglin Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "ZOMBIFIED_PIGLIN"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: e8306be3-21b3-34d1-9ecd-d7bf6956553c
+            name: 7eabaecc5fae5a8a
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2VhYmFlY2M1ZmFlNWE4YTQ5Yzg4NjNmZjQ4MzFhYWEyODQxOThmMWEyMzk4ODkwYzc2NWUwYThkZTE4ZGE4YyJ9fX0=
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"ᴄᴏʟʟᴇᴄᴛᴏʀ ","color":"#FFEE00"},{"text":"[ᴍɪɴɪᴏɴ]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":" ","extra":[{"text":"- ","color":"gray"},{"text":"Collects all
+            items around itself.","color":"white"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"• ꜱᴛᴀᴛɪꜱᴛɪᴄꜱ","italic":false,"color":"#FFEE00"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFEE00"},{"text":"ʟᴇᴠᴇʟ:
+            ","color":"white"},{"text":"1","color":"#FFEEAA"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFEE00"},{"text":"ɪᴛᴇᴍꜱ ᴄᴏʟʟᴇᴄᴛᴇᴅ:
+            ","color":"white"},{"text":"0","color":"#FFEEAA"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"[!]","bold":true,"color":"#FFEE00"},{"text":"
+            Place the minion and give it a shovel!","color":"#FFEE00"}],"italic":false}'
+          PublicBukkitValues: |-
+            {
+                "axminions:charge": 0L,
+                "axminions:level": 1,
+                "axminions:minion_type": "collector",
+                "axminions:statistics": 0L
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 00000000-0000-0000-0000-000000000000
+            name: axapi
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2UzZDM2MzVjZTQxMWFiZjFlNGYzNzNkMTYxZDA3YjhjNDdlMzU5YjZjNTZmNzRiNDEzY2I0OTRhYzc0NmUyZCJ9fX0=
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SNOW_BLOCK
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"⛆ ꜰʀᴏᴢᴇɴ ʙʟᴏᴄᴋ ⛆","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Frozen_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Magma Cube Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "MAGMA_CUBE"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 0959ca47-478f-3ffd-8ab2-78686c8803eb
+            name: 38957d5023c937c4
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzg5NTdkNTAyM2M5MzdjNGM0MWFhMjQxMmQ0MzQxMGJkYTIzY2Y3OWE5ZjZhYjM2Yjc2ZmVmMmQ3YzQyOSJ9fX0=
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"ʟᴜᴍʙᴇʀᴊᴀᴄᴋ ","color":"#00AAFF"},{"text":"[ᴍɪɴɪᴏɴ]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":" ","extra":[{"text":"- ","color":"gray"},{"text":"Chop down
+            logs and replant the sapling.","color":"white"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"• ꜱᴛᴀᴛɪꜱᴛɪᴄꜱ","italic":false,"color":"#00AAFF"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#00AAFF"},{"text":"ʟᴇᴠᴇʟ:
+            ","color":"white"},{"text":"1","color":"#FFEEAA"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#00AAFF"},{"text":"ʙʀᴏᴋᴇɴ
+            ʙʟᴏᴄᴋꜱ: ","color":"white"},{"text":"0","color":"#FFEEAA"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"[!]","bold":true,"color":"#00AAFF"},{"text":"
+            Place the minion and give it an axe!","color":"#00AAFF"}],"italic":false}'
+          PublicBukkitValues: |-
+            {
+                "axminions:charge": 0L,
+                "axminions:level": 1,
+                "axminions:minion_type": "lumber",
+                "axminions:statistics": 0L
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 00000000-0000-0000-0000-000000000000
+            name: axapi
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmNjMGE5MTk5MGU3NmM2ZDY1ODA1MGI3YWM3ZTQ4MmJjNTgyYjI0NTg5YmI3ZjE0NmJkMWMwM2I5Yzg0Y2RkOSJ9fX0=
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PEARLESCENT_FROGLIGHT
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☄ ᴇꜱꜱᴇɴᴄᴇ ʙʟᴏᴄᴋ ☄","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Essence_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Witch Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "WITCH"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: ba961387-4511-3ff5-a18b-4a07dc275e98
+            name: 8aa986a6e1c2d88f
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGFhOTg2YTZlMWMyZDg4ZmYxOThhYjJjMzI1OWU4ZDI2NzRjYjgzYTZkMjA2Zjg4M2JhZDJjOGFkYTgxOSJ9fX0=
+    '7':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"ᴄʀᴀꜰᴛᴇʀ ","color":"#FFEE00"},{"text":"[ᴍɪɴɪᴏɴ]","color":"white"}],"italic":false}'
+          lore:
+          - '{"text":"","italic":false}'
+          - '{"text":" ","extra":[{"text":"- ","color":"gray"},{"text":"Crafts in
+            it''s container.","color":"white"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"• ꜱᴛᴀᴛɪꜱᴛɪᴄꜱ","italic":false,"color":"#FFEE00"}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFEE00"},{"text":"ʟᴇᴠᴇʟ:
+            ","color":"white"},{"text":"1","color":"#FFEEAA"}],"italic":false}'
+          - '{"text":" ","extra":[{"text":"❙ ","color":"#FFEE00"},{"text":"ᴄʀᴀꜰᴛᴇᴅ
+            ɪᴛᴇᴍꜱ: ","color":"white"},{"text":"0","color":"#FFEEAA"}],"italic":false}'
+          - '{"text":"","italic":false}'
+          - '{"text":"","extra":[{"text":"[!]","bold":true,"color":"#FFEE00"},{"text":"
+            Place the minion and give it an item to craft!","color":"#FFEE00"}],"italic":false}'
+          PublicBukkitValues: |-
+            {
+                "axminions:charge": 0L,
+                "axminions:level": 1,
+                "axminions:minion_type": "crafter",
+                "axminions:statistics": 0L
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 00000000-0000-0000-0000-000000000000
+            name: axapi
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmNkYzBmZWI3MDAxZTJjMTBmZDUwNjZlNTAxYjg3ZTNkNjQ3OTMwOTJiODVhNTBjODU2ZDk2MmY4YmU5MmM3OCJ9fX0=
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PEARLESCENT_FROGLIGHT
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☄ ᴇꜱꜱᴇɴᴄᴇ ʙʟᴏᴄᴋ ☄","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Essence_Block"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Slime Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "SLIME"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 09662993-380f-31ef-ab9d-f56d450ab5f3
+            name: a5acd8b24f7389a4
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTVhY2Q4YjI0ZjczODlhNDA0MDQzNDhmNDM0NGVlYzIyMzVkNGNhNzE4NDUzYmU5ODAzYjYwYjcxYTEyNTg5MSJ9fX0=
+  snapshots: []
+'9':
+  uniqueId: 1f223ca2-556d-48b7-bddb-22327f2e9e78
+  world: Spawn
+  x: 133
+  y: 80
+  z: 142
+  yaw: 112.92204
+  type: admin
+  name: '&b&lARMOR P5'
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:savanna
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_HELMET
+        meta:
+          ==: ItemMeta
+          meta-type: ARMOR
+          enchants:
+            minecraft:protection: 5
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_HELMET
+        meta:
+          ==: ItemMeta
+          meta-type: ARMOR
+          enchants:
+            minecraft:protection: 4
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_HELMET
+        meta:
+          ==: ItemMeta
+          meta-type: ARMOR
+          enchants:
+            minecraft:protection: 4
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_CHESTPLATE
+        meta:
+          ==: ItemMeta
+          meta-type: ARMOR
+          enchants:
+            minecraft:protection: 5
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_CHESTPLATE
+        meta:
+          ==: ItemMeta
+          meta-type: ARMOR
+          enchants:
+            minecraft:protection: 4
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_CHESTPLATE
+        meta:
+          ==: ItemMeta
+          meta-type: ARMOR
+          enchants:
+            minecraft:protection: 4
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_LEGGINGS
+        meta:
+          ==: ItemMeta
+          meta-type: ARMOR
+          enchants:
+            minecraft:protection: 5
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_LEGGINGS
+        meta:
+          ==: ItemMeta
+          meta-type: ARMOR
+          enchants:
+            minecraft:protection: 4
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_LEGGINGS
+        meta:
+          ==: ItemMeta
+          meta-type: ARMOR
+          enchants:
+            minecraft:protection: 4
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_BOOTS
+        meta:
+          ==: ItemMeta
+          meta-type: ARMOR
+          enchants:
+            minecraft:protection: 5
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_BOOTS
+        meta:
+          ==: ItemMeta
+          meta-type: ARMOR
+          enchants:
+            minecraft:protection: 4
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_BOOTS
+        meta:
+          ==: ItemMeta
+          meta-type: ARMOR
+          enchants:
+            minecraft:protection: 4
+  snapshots: []
+'10':
+  uniqueId: d50672ec-2020-4c84-a295-c679bac1b82c
+  world: Spawn
+  x: 134
+  y: 80
+  z: 147
+  yaw: 124.0831
+  type: admin
+  name: '&b&lBOW'
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:snow
+    villagerLevel: 3
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BOW
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⚡ ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"yellow"},{"text":"B","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FB2D2D"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FC3F3F"},{"text":"M","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FC5151"},{"text":"B","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FC6464"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FC7676"},{"text":"R
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FD8888"},{"text":"⚡","bold":true,"italic":false,"color":"yellow"}]}'
+          enchants:
+            minecraft:bomber: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: TNT
+        amount: 64
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BOW
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BOW
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"🎭 ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#BE29FB"},{"text":"N","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#C43AFC"},{"text":"D","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CA4AFC"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#D05BFC"},{"text":"R
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#D56BFC"},{"text":"🎭","bold":false,"italic":false,"color":"yellow"}]}'
+          enchants:
+            minecraft:ender_bow: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: ENDER_PEARL
+        amount: 16
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BOW
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BOW
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"🎯 ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#FB4308"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FC6112"},{"text":"N","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FC7116"},{"text":"I","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FC801B"},{"text":"P","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FD8F20"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FD9E25"},{"text":"R
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FEAD2A"},{"text":"🎯","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#FECC33"}]}'
+          enchants:
+            minecraft:sniper: 5
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: FEATHER
+        amount: 64
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BOW
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BOW
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"🌩 ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"aqua"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#2DB6FF"},{"text":"L","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#29AFFF"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#26A8FF"},{"text":"C","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#23A0FF"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#2099FF"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#1D91FF"},{"text":"I","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#1A8AFF"},{"text":"F","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#1683FF"},{"text":"I","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#137BFF"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#1074FF"},{"text":"D
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#0D6DFF"},{"text":"🌩","bold":false,"italic":false,"color":"aqua"}]}'
+          enchants:
+            minecraft:electrified_arrows: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SUGAR
+        amount: 64
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BOW
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BOW
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⚡ ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FF9F33"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FF852B"},{"text":"X","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FF7726"},{"text":"P","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FF6A22"},{"text":"L","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FF5D1E"},{"text":"O","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FF501A"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FF4215"},{"text":"I","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FF3511"},{"text":"V","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FF280D"},{"text":"E
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FF1B09"},{"text":"⌖","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#FF0000"}]}'
+          enchants:
+            minecraft:explosive_arrows: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: GUNPOWDER
+        amount: 64
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BOW
+  snapshots: []
+'11':
+  uniqueId: 94ce59a4-59a8-4222-b694-865a629fee16
+  world: Spawn
+  x: 122
+  y: 80
+  z: 160
+  yaw: 130.93875
+  type: admin
+  name: '&b&lPICKAXE'
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:swamp
+    villagerLevel: 5
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛏ ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#BAE76F"},{"text":"H","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#A7E25D"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#9DE054"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#93DD4B"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#8ADB42"},{"text":"E
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#80D938"},{"text":"I
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#6CD426"},{"text":"⛏","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#59CF14"}]}'
+          enchants:
+            minecraft:haste: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND
+        amount: 3
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡","italic":false,"color":"#B1FF32"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ᴜꜱᴇᴅ ᴛᴏ ᴏʙᴛᴀɪɴ ᴜɴɪǫᴜᴇ ɪᴛᴇᴍꜱ  ","color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/mobcoins
+            ","color":"#B1FF32"}],"color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "super_stick"
+            }
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛏ ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#BAE76F"},{"text":"H","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#A7E25D"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#9DE054"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#93DD4B"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#8ADB42"},{"text":"E
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#80D938"},{"text":"II
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#6CD426"},{"text":"⛏","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#59CF14"}]}'
+          enchants:
+            minecraft:haste: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛏ ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#BAE76F"},{"text":"H","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#A7E25D"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#9DE054"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#93DD4B"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#8ADB42"},{"text":"E
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#80D938"},{"text":"I
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#6CD426"},{"text":"⛏","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#59CF14"}]}'
+          enchants:
+            minecraft:haste: 1
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛏ ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#BAE76F"},{"text":"H","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#A7E25D"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#9DE054"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#93DD4B"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#8ADB42"},{"text":"E
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#80D938"},{"text":"I
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#6CD426"},{"text":"⛏","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#59CF14"}]}'
+          enchants:
+            minecraft:haste: 1
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛏ ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#BAE76F"},{"text":"H","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#A7E25D"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#9DE054"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#93DD4B"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#8ADB42"},{"text":"E
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#80D938"},{"text":"III
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#6CD426"},{"text":"⛏","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#59CF14"}]}'
+          enchants:
+            minecraft:haste: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛏ ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#BAE76F"},{"text":"H","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#A7E25D"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#9DE054"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#93DD4B"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#8ADB42"},{"text":"E
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#80D938"},{"text":"II
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#6CD426"},{"text":"⛏","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#59CF14"}]}'
+          enchants:
+            minecraft:haste: 2
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛏ ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#BAE76F"},{"text":"H","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#A7E25D"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#9DE054"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#93DD4B"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#8ADB42"},{"text":"E
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#80D938"},{"text":"II
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#6CD426"},{"text":"⛏","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#59CF14"}]}'
+          enchants:
+            minecraft:haste: 2
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_HOE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"☘ ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#E2EB3C"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#E6D936"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#E8CF33"},{"text":"P","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#EAC630"},{"text":"L","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#ECBD2D"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#EEB42A"},{"text":"N","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#EFAA28"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#F1A125"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#F39822"},{"text":"R
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#F58F1F"},{"text":"🌽","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#F97C19"}]}'
+          enchants:
+            minecraft:replanter: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: STICK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡","italic":false,"color":"#B1FF32"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  ","extra":[{"text":"ᴜꜱᴇᴅ ᴛᴏ ᴏʙᴛᴀɪɴ ᴜɴɪǫᴜᴇ ɪᴛᴇᴍꜱ  ","color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/mobcoins
+            ","color":"#B1FF32"}],"color":"white"}],"italic":false,"color":"#B1FF32"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "super_stick"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_HOE
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"☘ ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#3CEB3E"},{"text":"L","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#37ED4B"},{"text":"U","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#34EE52"},{"text":"C","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#31F058"},{"text":"K","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#2EF15F"},{"text":"Y
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#2CF265"},{"text":"M","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#26F472"},{"text":"I","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#24F579"},{"text":"N","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#21F67F"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#1EF886"},{"text":"R
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#1BF98C"},{"text":"⛏","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#16FB99"}]}'
+          enchants:
+            minecraft:lucky_miner: 5
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: EMERALD
+        amount: 64
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_PICKAXE
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_PICKAXE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛏ ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"#3CD6EB"},{"text":"S","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#34BFEF"},{"text":"M","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#2FB4F0"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#2BA9F2"},{"text":"L","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#279DF4"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#2392F6"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#1E87F7"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#1A7BF9"}]}'
+          enchants:
+            minecraft:smelter: 5
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BLAZE_POWDER
+        amount: 64
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_PICKAXE
+  snapshots: []
+'12':
+  uniqueId: e47371e5-0121-497a-9d49-9b24081fc586
+  world: Spawn
+  x: 129
+  y: 80
+  z: 148
+  yaw: 91.95152
+  type: admin
+  name: '&b&lFISHING ROD'
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:jungle
+    villagerLevel: 2
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: FISHING_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛓ ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#0EDFB2"},{"text":"A","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#34DA9A"},{"text":"U","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#47D88E"},{"text":"T","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#59D582"},{"text":"O
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#6CD376"},{"text":"R","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#92CE5D"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#A5CB51"},{"text":"E","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#B8C945"},{"text":"L
+            ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#CAC639"},{"text":"⛓","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"#F0C121"}]}'
+          enchants:
+            minecraft:auto_reel: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Magma Cube Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "MAGMA_CUBE"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 0959ca47-478f-3ffd-8ab2-78686c8803eb
+            name: 38957d5023c937c4
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzg5NTdkNTAyM2M5MzdjNGM0MWFhMjQxMmQ0MzQxMGJkYTIzY2Y3OWE5ZjZhYjM2Yjc2ZmVmMmQ3YzQyOSJ9fX0=
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: FISHING_ROD
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: FISHING_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛓ DOUBLE CATCH ⛓","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"yellow"}]}'
+          enchants:
+            minecraft:double_catch: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Cave Spider Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "CAVE_SPIDER"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: c83d09aa-1578-3c86-a99f-2847a1b035bb
+            name: eccc4a32d45d74e8
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWNjYzRhMzJkNDVkNzRlOGIxNGVmMWZmZDU1Y2Q1ZjM4MWEwNmQ0OTk5MDgxZDUyZWFlYTEyZTEzMjkzZTIwOSJ9fX0=
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: FISHING_ROD
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: FISHING_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛓ SEASONED ANGLER ⛓","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"aqua"}]}'
+          enchants:
+            minecraft:seasoned_angler: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SKELETON_SKULL
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "SKELETON"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: FISHING_ROD
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: FISHING_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛓ SURVIVALIST ⛓","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"aqua"}]}'
+          enchants:
+            minecraft:survivalist: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: ZOMBIE_HEAD
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "ZOMBIE"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: FISHING_ROD
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: FISHING_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"","extra":[{"text":"⛓ RIVER MASTER ⛓","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"green"}]}'
+          enchants:
+            minecraft:river_master: 5
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: CREEPER_HEAD
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "CREEPER"
+            }
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: FISHING_ROD
+  snapshots: []
+'13':
+  uniqueId: d2325920-c342-4e9a-9bf4-7c248ce838aa
+  world: Spawn
+  x: 118
+  y: 80
+  z: 159
+  yaw: 200.49307
+  type: admin
+  name: '&b&lSWORD'
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:jungle
+    villagerLevel: 3
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_SWORD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          enchants:
+            minecraft:nimble: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Slime Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "SLIME"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: 09662993-380f-31ef-ab9d-f56d450ab5f3
+            name: a5acd8b24f7389a4
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTVhY2Q4YjI0ZjczODlhNDA0MDQzNDhmNDM0NGVlYzIyMzVkNGNhNzE4NDUzYmU5ODAzYjYwYjcxYTEyNTg5MSJ9fX0=
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_SWORD
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_SWORD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          enchants:
+            minecraft:decapitator: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: WITHER_SKELETON_SKULL
+        amount: 4
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_SWORD
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_SWORD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          enchants:
+            minecraft:looting: 3
+            minecraft:scavenger: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PLAYER_HEAD
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"text":"","extra":[{"text":"Spider Head","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+          PublicBukkitValues: |-
+            {
+                "excellentenchants:decapitator.entity_type": "SPIDER"
+            }
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: d67470a9-8889-3f4e-95b5-bb688a6f99ff
+            name: cd541541daaff508
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q1NDE1NDFkYWFmZjUwODk2Y2QyNThiZGJkZDRjZjgwYzNiYTgxNjczNTcyNjA3OGJmZTM5MzkyN2U1N2YxIn19fQ==
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: DIAMOND_SWORD
+  snapshots: []
+'15':
+  uniqueId: 40b6c2ec-50db-40ef-a4ec-3665db85a3fa
+  world: Spawn
+  x: 105
+  y: 80
+  z: 162
+  yaw: 209.3001
+  type: admin
+  name: '&a&lDUNGEON'
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:snow
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PEARLESCENT_FROGLIGHT
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☄ ᴇꜱꜱᴇɴᴄᴇ ʙʟᴏᴄᴋ ☄","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Essence_Block"
+            }
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: PHANTOM_MEMBRANE
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get this drop when killing: ","italic":false,"color":"white"}'
+          - '{"text":"","extra":[{"text":" ","extra":[{"text":"༺ ","bold":true}],"color":"gold"},{"text":"✩
+            ","extra":[{"text":"| ","extra":[{"text":"ꜱʜᴀᴅᴏᴡ ᴡʀᴀɪᴛʜ ","color":"aqua"}],"color":"white"}],"color":"yellow"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/warp
+            dungeon ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Wraith_Essence"
+            }
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: SNOW_BLOCK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"⛆ ꜰʀᴏᴢᴇɴ ʙʟᴏᴄᴋ ⛆","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆ ","italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Frozen_Block"
+            }
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BONE_MEAL
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆","italic":false,"color":"aqua"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get this drop when killing: ","italic":false,"color":"white"}'
+          - '{"text":"","extra":[{"text":" ༺ ","color":"white"},{"text":"✩ ","color":"aqua"},{"text":"|
+            ","color":"white"},{"text":"ɪᴄᴇ ꜱᴇʀᴘᴇɴᴛ ","color":"aqua"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/warp
+            dungeon ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Frozen_Fang"
+            }
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: MAGMA_BLOCK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☣ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ʙʟᴏᴄᴋ ☣","italic":false,"color":"yellow"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get it by trading with: ","italic":false,"color":"white"}'
+          - '{"text":"     ☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀ ","italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Molten_Core_Block"
+            }
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 4189
+        type: BLAZE_POWDER
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"text":"☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀","italic":false,"color":"yellow"}'
+          lore:
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" →  Get this drop when killing: ","italic":false,"color":"white"}'
+          - '{"text":"","extra":[{"text":" ","extra":[{"text":"༺ ","bold":true}],"color":"gold"},{"text":"✩
+            ","extra":[{"text":"| ","extra":[{"text":"ʟᴀᴠᴀ ɢᴜᴀʀᴅɪᴀɴ ","color":"gold"}],"color":"white"}],"color":"yellow"}],"italic":false,"color":"white"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/warp
+            dungeon ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+            trade ","color":"yellow"}],"color":"white"}],"italic":false,"color":"yellow"}'
+          - '{"text":"","italic":false,"color":"white"}'
+          enchants:
+            minecraft:smite: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          PublicBukkitValues: |-
+            {
+                "mythicmobs:type": "Molten_Core"
+            }
+  snapshots: []

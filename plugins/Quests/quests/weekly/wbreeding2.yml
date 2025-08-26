@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "breeding"
+    amount: 64
+    mob: 'COW'
+display:
+  name: "&6📖 &f| &eBreeder #2"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Breed 64 cows "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 20,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/64 cows raised"
+  type: "LEAD"
+
+rewards:
+  - "eco give {player} 20000"
+
+placeholders:
+  description: "&7Breed 64 cows."
+  progress: " &8- &f{quest:progress}&7/64 cows raised"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 cows raised"
+
+options:
+  category: "weekly"
+  requires:
+    - "wbreeding"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 8

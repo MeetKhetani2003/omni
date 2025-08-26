@@ -1,0 +1,503 @@
+Name: '#11E1FE&lʀ#20DFFE&lᴀ#2FDEFE&lʀ#3EDCFD&lᴇ #5BD9FD&lᴄ#6AD8FD&lʀ#79D6FC&lᴀ#88D5FC&lᴛ#97D3FC&lᴇ &b🎁'
+Preview_Config: default
+Permission_Required: false
+Opening:
+  Cooldown: 0
+Key:
+  # Sets whether or not keys are required to open this crate.
+  Required: true
+  Ids:
+  - rare
+Block:
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: true
+    Template: default
+    Y_Offset: 0.0
+  Effect:
+    Model: HELIX
+    Particle:
+      Name: 'null'
+  Positions:
+  - 29,13,-23,Spawn
+  - 105,83,123,Spawn
+Milestones:
+  Repeatable: false
+Rewards:
+  List:
+    ✘_bad_luck_✘:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    libro_encantado:
+      Name: Enchanted Book
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 50000a00566rrde1nmspbeehpgk00tdlkmspb3e9gmct1qedq6usj5chfmarj3d1gmst3dcln78soa0036opbmclm760o031mmirj5cdp62pjk79hnasjjclfmupivchim2t38000000g0004005bdd5n6aoric5j78ej3elpn8rrdbtn62rb50177m8j5f1q74o9279dnm8j3dtm6ush278h7eq39ehii4b12d5q62r39cch3kpj1dhpmab12ehingt1278h4arj3d1gmst35cgg44rrfdch7qn9c49q6au3k48t248jt001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Commands: []
+      Items:
+      - 180002g019hmurbgdtn6arjkec5007bdd5n6aoric5j78ejjehnn4pb4btimsor8c5n78rb5dpq762g00pm6atj5dhpg600odlkmspb3e9gmct1qcdqn4sr5btnmcnr4clgn8q0000004000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    libro_encantado1:
+      Name: Enchanted Book
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0005002j3dtmn0rrecln78soa00emqqbeclhn4ob6egt76t3fe9im8nr5dphmgobeehmmarjkec5001jcclr6ar3j0c01arb9dpim6sj1cpq3kp35cdgn0qbkc5q6usg000004000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Commands: []
+      Items:
+      - 2g0005002j3dtmn0rrecln78soa00emqqbeclhn4ob6egt76t3fe9im8nr5dphmgobeehmmarjkec5001jcclr6ar3j0c01arb9dpim6sj1cpq3kp35cdgn0qbkc5q6usg000004000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    ✘_bad_luck_✘1:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    libro_encantado2:
+      Name: Enchanted Book
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 180002g019hmurbgdtn6arjkec5007bdd5n6aoric5j78ejjehnn4pb4btimsor8c5n78rb5dpq762g00pm6atj5dhpg600edlkmspb3e9gmct1qe9gmep8000002000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Commands: []
+      Items:
+      - 180002g019hmurbgdtn6arjkec5007bdd5n6aoric5j78ejjehnn4pb4btimsor8c5n78rb5dpq762g00pm6atj5dhpg600edlkmspb3e9gmct1qe9gmep8000002000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    libro_encantado3:
+      Name: Enchanted Book
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 180002g019hmurbgdtn6arjkec5007bdd5n6aoric5j78ejjehnn4pb4btimsor8c5n78rb5dpq762g00pm6atj5dhpg600edlkmspb3e9gmct1qcdqn4p8000008000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Commands: []
+      Items:
+      - 180002g019hmurbgdtn6arjkec5007bdd5n6aoric5j78ejjehnn4pb4btimsor8c5n78rb5dpq762g00pm6atj5dhpg600edlkmspb3e9gmct1qcdqn4p8000008000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    ✘_bad_luck_✘2:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    libro_encantado4:
+      Name: Enchanted Book
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 180002g019hmurbgdtn6arjkec5007bdd5n6aoric5j78ejjehnn4pb4btimsor8c5n78rb5dpq762g00pm6atj5dhpg600jdlkmspb3e9gmct1qepimirjdd5n6asg000002000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Commands: []
+      Items:
+      - 180002g019hmurbgdtn6arjkec5007bdd5n6aoric5j78ejjehnn4pb4btimsor8c5n78rb5dpq762g00pm6atj5dhpg600jdlkmspb3e9gmct1qepimirjdd5n6asg000002000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    libro_encantado5:
+      Name: Enchanted Book
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000k00acdnmqs3fdpimst3j1801qrb9dpim6sj1cpq3ksrkdtp6ap2vcln66q31dpq6qpbeehpgk006dhincpbcec1g053dd5n6aoric5j78ejjc5q7asj1ehkmurg000004000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Commands: []
+      Items:
+      - a0000k00acdnmqs3fdpimst3j1801qrb9dpim6sj1cpq3ksrkdtp6ap2vcln66q31dpq6qpbeehpgk006dhincpbcec1g053dd5n6aoric5j78ejjc5q7asj1ehkmurg000004000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    ✘_bad_luck_✘3:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    espada_de_netherita:
+      Name: Netherite Sword
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 180002g019hmurbgdtn6arjkec5005jdd5n6aoric5j78ej5dphmgobeehmmarjkec5001jcclr6ar3j0c016rb9dpim6sj1cpq3ksr8c5p70rj5edpg00000g1g07bdd5n6aoric5j78ej2c5n6anrfcpfmspbkd1in4srgc5rms000002000000c00aorfeln78000000gg002d5i006bdd5n6aoric5j78ejeclq6gpbid5q6anrjetnn4p00
+      Commands: []
+      Items:
+      - 180002g019hmurbgdtn6arjkec5005jdd5n6aoric5j78ej5dphmgobeehmmarjkec5001jcclr6ar3j0c016rb9dpim6sj1cpq3ksr8c5p70rj5edpg00000g1g07bdd5n6aoric5j78ej2c5n6anrfcpfmspbkd1in4srgc5rms000002000000c00aorfeln78000000gg002d5i006bdd5n6aoric5j78ejeclq6gpbid5q6anrjetnn4p00
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    hacha_de_netherita:
+      Name: Netherite Axe
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 50000a00566rrde1nmspbeehpgk00mdlkmspb3e9gmct1qcln66q31dpq6qpbeehpgk006dhincpbcec1g04bdd5n6aoric5j78ejjdlimot35e80000040c018rb9dpim6sj1cpq3ktbec9p6aobbd5n6e000001g600kdlkmspb3e9gmct1qclj6cqb3d5imsorp0000010000006005cdnnarjk000000880016ip002tmmirj5cdp62pjk79n6at38clp6it35btgngp80
+      Commands: []
+      Items:
+      - 50000a00566rrde1nmspbeehpgk00mdlkmspb3e9gmct1qcln66q31dpq6qpbeehpgk006dhincpbcec1g04bdd5n6aoric5j78ejjdlimot35e80000040c018rb9dpim6sj1cpq3ktbec9p6aobbd5n6e000001g600kdlkmspb3e9gmct1qclj6cqb3d5imsorp0000010000006005cdnnarjk000000880016ip002tmmirj5cdp62pjk79n6at38clp6it35btgngp80
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    azada_de_netherita:
+      Name: Netherite Hoe
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0005002j3dtmn0rrecln78soa00b6qqbeclhn4ob6egt6arj3d1gmst3dcln78soa0036opbmclm760o025mmirj5cdp62pjk79j6usjkeln6a000001g600kdlkmspb3e9gmct1qclj6cqb3d5imsorp0000010000006005cdnnarjk000000880016ip002tmmirj5cdp62pjk79n6at38clp6it35btk6up80
+      Commands: []
+      Items:
+      - 2g0005002j3dtmn0rrecln78soa00b6qqbeclhn4ob6egt6arj3d1gmst3dcln78soa0036opbmclm760o025mmirj5cdp62pjk79j6usjkeln6a000001g600kdlkmspb3e9gmct1qclj6cqb3d5imsorp0000010000006005cdnnarjk000000880016ip002tmmirj5cdp62pjk79n6at38clp6it35btk6up80
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    ✘_bad_luck_✘4:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    pico_de_netherita:
+      Name: Netherite Pickaxe
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0005002j3dtmn0rrecln78soa00b6qqbeclhn4ob6egt6arj3d1gmst3dcln78soa0036opbmclm760o02lmmirj5cdp62pjk79m7aorbf5fmqqbeclp000000g1g03rdd5n6aoric5j78ej8c5pn8p80000060o02hmmirj5cdp62pjk79imcpj9cdkmarj3f4000004000000o00lhmutbeeg00000110004qb400dmqqbeclhn4ob6egt6spbkd1in4qbkclfn0qb3ddgngp80
+      Commands: []
+      Items:
+      - 2g0005002j3dtmn0rrecln78soa00b6qqbeclhn4ob6egt6arj3d1gmst3dcln78soa0036opbmclm760o02lmmirj5cdp62pjk79m7aorbf5fmqqbeclp000000g1g03rdd5n6aoric5j78ej8c5pn8p80000060o02hmmirj5cdp62pjk79imcpj9cdkmarj3f4000004000000o00lhmutbeeg00000110004qb400dmqqbeclhn4ob6egt6spbkd1in4qbkclfn0qb3ddgngp80
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    pala_de_netherita:
+      Name: Netherite Shovel
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k0001800korfdlo6urj5dpq762g02pmmirj5cdp62pjk79imsor8c5n78rb5dpq762g00pm6atj5dhpg600kdlkmspb3e9gmct1qeln64sj5c5lmirj7000000o300a6qqbeclhn4ob6egt6apj6d5hmipbecdsg00000g000003002m6rrldpq00000044000j9cg01krb9dpim6sj1cpq3krj5ehk6asj9ehilusr8dtr6ar00
+      Commands: []
+      Items:
+      - k0001800korfdlo6urj5dpq762g02pmmirj5cdp62pjk79imsor8c5n78rb5dpq762g00pm6atj5dhpg600kdlkmspb3e9gmct1qeln64sj5c5lmirj7000000o300a6qqbeclhn4ob6egt6apj6d5hmipbecdsg00000g000003002m6rrldpq00000044000j9cg01krb9dpim6sj1cpq3krj5ehk6asj9ehilusr8dtr6ar00
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    ☄_ꜱᴘᴇᴇᴅ_ʀᴏᴅ_☄:
+      Name: '#FFB200☄ ꜱᴘᴇᴇᴅ ʀᴏᴅ ☄'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i003rdd5n6aoric5j78ejjehkm6qoa001n8ob71800ep39edo6oobp10008jj1dlig0j3r49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8h38p344chg60h2o8jkcls788hq4bh9h110taeb3odkj3gr91v1mi3u3d4543581odkhvgr9190sac888jt14008j3fe9igg00000300ajr49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8jnd1kn8p925gh78pboegh3k8h2fk088up2d5q62r39cch3kpj1dhpmab12cdnmorri48t24prfdhi24b12cls78sj148t5mup2cdnmorri48t24tr8d5q6a8hc49q6au3k48t25ikss6q8vikvs6q8a871midsl771mi3i1idas6q9nodkgvgr9390p6lcjd10s6q9nikss6q8e81049ulqb12ehingt1278h21ok6i8g208jt0277m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h7eq39ehii4b12cls78sj148t5mup2cdnmorri48t24priclims8hc49q6au3k48t24apn60ii4vat5gh78pboegh3k8h040ge3d4ftaeb1qksm359podkg34r9odkgkge3d40p6qe3d45434q5odkg34qlidk43l9pcf1mice3d47s6q8fodkgkg24v8059ti4qbkc5m6iop279j62r3jckm24orfdhnn48hq49rmgqbkckh2o8jkcls788hq48h7q04ofch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh2ctnmop125gh6au3ke9gi4eirfch66rrcdtp24eh2etk6it3548m24pboehp628hqbdti4orfdhnn48hq49jmur3448m24t35f1q24eh25trm2sjg41q74ob4ckg24vat5gh78pboegh3k8i9egg66obe41h6a836dtqmsp10d5n208jtbkm24t35f1q24eh243h818h049ug0ajr49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8jnd1kn8p925gh78pboegh3k8h2fk00i00c8ln66q31dpq6qpbeehpgk000000gg002d5i003rdd5n6aoric5j78ejjdlkn8p82001motjc000g0280290n8t3id5h7at359lnm8qb6d5in4soa000000880024sobdck028p9m75gmacb268mm2ob6ccmj8or6comjgcj4ckmmac9pckqm4pj16srj0c08006k2t3ke9km4tbkcl762rb500g6qqbeclhn4ob6egt6epbeclp6iopedlnncpbdcln78nrje1imap03004kus35e9gn8qbfdo0000001c008lal952000000jj9lodilbu4pvs2rrgpsmvqes00g004adm6ut000tnmcpj8c5n681g00p0mqrrldpq3vcfbgkfbgkfc005g012lal4k80000028vm2hvik14gs7gkk37qparm11s0o01546ip358pm62prj00001vo8005kqmak914k6nqkb584a009edo6apb4btp6up000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i003rdd5n6aoric5j78ejjehkm6qoa001n8ob71800ep39edo6oobp10008jj1dlig0j3r49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8h38p344chg60h2o8jkcls788hq4bh9h110taeb3odkj3gr91v1mi3u3d4543581odkhvgr9190sac888jt14008j3fe9igg00000300ajr49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8jnd1kn8p925gh78pboegh3k8h2fk088up2d5q62r39cch3kpj1dhpmab12cdnmorri48t24prfdhi24b12cls78sj148t5mup2cdnmorri48t24tr8d5q6a8hc49q6au3k48t25ikss6q8vikvs6q8a871midsl771mi3i1idas6q9nodkgvgr9390p6lcjd10s6q9nikss6q8e81049ulqb12ehingt1278h21ok6i8g208jt0277m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h7eq39ehii4b12cls78sj148t5mup2cdnmorri48t24priclims8hc49q6au3k48t24apn60ii4vat5gh78pboegh3k8h040ge3d4ftaeb1qksm359podkg34r9odkgkge3d40p6qe3d45434q5odkg34qlidk43l9pcf1mice3d47s6q8fodkgkg24v8059ti4qbkc5m6iop279j62r3jckm24orfdhnn48hq49rmgqbkckh2o8jkcls788hq48h7q04ofch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh2ctnmop125gh6au3ke9gi4eirfch66rrcdtp24eh2etk6it3548m24pboehp628hqbdti4orfdhnn48hq49jmur3448m24t35f1q24eh25trm2sjg41q74ob4ckg24vat5gh78pboegh3k8i9egg66obe41h6a836dtqmsp10d5n208jtbkm24t35f1q24eh243h818h049ug0ajr49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8jnd1kn8p925gh78pboegh3k8h2fk00i00c8ln66q31dpq6qpbeehpgk000000gg002d5i003rdd5n6aoric5j78ejjdlkn8p82001motjc000g0280290n8t3id5h7at359lnm8qb6d5in4soa000000880024sobdck028p9m75gmacb268mm2ob6ccmj8or6comjgcj4ckmmac9pckqm4pj16srj0c08006k2t3ke9km4tbkcl762rb500g6qqbeclhn4ob6egt6epbeclp6iopedlnncpbdcln78nrje1imap03004kus35e9gn8qbfdo0000001c008lal952000000jj9lodilbu4pvs2rrgpsmvqes00g004adm6ut000tnmcpj8c5n681g00p0mqrrldpq3vcfbgkfbgkfc005g012lal4k80000028vm2hvik14gs7gkk37qparm11s0o01546ip358pm62prj00001vo8005kqmak914k6nqkb584a009edo6apb4btp6up000400agrfeln78080
+      Ignored_For_Permissions: []
+    ❤_ʜᴇᴀʀᴛ_ʀᴏᴅ_❤:
+      Name: '#FF0000❤ ʜᴇᴀʀᴛ ʀᴏᴅ ❤'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0004000j9cg00urb9dpim6sj1cpq3ksrkd5hmm2g00dq62poa003m8qbje1m62u880024sobdck04kup2d5q62r39cch3kpj1dhpmab12cdnmorri48t248q68oo30c1g48m24t35f1q24eh2saeq886ajjgr91v1mi0cl071midi1ik0s6q8vodkgkge57d449ugi0049hnn4p88000001g059ti4qbkc5m6iop279j62r3jckm24orfdhnn48hq49rmgqbkckh2o8jkcls788hq48h7q047fch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh24d34cc1g60o24b12cls78sj148t5mup2cdnmorri48t24tr8d5q6a8hc49q6au3k48t25ikss6q8vikvs6q8a871midsl771mi3i1idas6q9nodkgvgr9390p6lcjd10s6q9nikss6q8e81049ulqb12ehingt1278h21ok6i8g208jt0267m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h7eq39ehii4b12cls78sj148t5mup2cdnmorri48t24priclims8hc49q6au3k48t24api49ulqb12ehingt1278h20810s6q8vqksm3l9pc6ajjgr9069mjgr9190s6q81idks6q8a869kbgr9069lb4r886ajjgr91v1mi0cl7v1midsl71049ug0ajr49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8jnd1kn8p925gh78pboegh3k8h2fk09sup2d5q62r39cch3kpj1dhpmab12cdnmorri48t248q68oo30c1g48m24pboehp628hqbdti4orfdhnn48hq49rmgqbkckh2o8j5f1q74o9279dnm8j3dtm6ush278h26hi660o30c125gh78pboegh3k8hfetgn4s10ehp62p3540h7qn9c49q6au3k48t24ibk41hm2rh0c9ii0pjfeln68839dog24vat5gh78pboegh3k8h0sa0a4812fk02kup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24tr8d5q6a8hc49q6au3k48t248jt004g0325dphmgobeehmmarjkec500000044000j9cg00urb9dpim6sj1cpq3ksrdd5q6a0g00dm7cr000400i00i85q78sj9c9qn8paddti6ipj9clp762g0000022000h762rb500i34oj66grjap1h5kr36e9k5kq3ac9h5ks30ohm5kojecj6cksjao9i6hh3c2001l0n8t3id5h7at359pgmqp803hmmirj5cdp62pjk79jmarj5e9km6bjdc5s5uq35c5m78q03004kus35e9gn8qbfdo0000001c008lal952000000glv8tehcea4a4c0mobivqaq4ir0g004adm6ut000tnmcpj8c5n681g00p0mqrrldpq4000000000000005g012lal4k800000218clh585p0gelne24hfv4svn6g0o01546ip358pm62prj00001vo8005kqmak914k6nqkb584a009d1im2sjkbtp6up000400agrfeln78080
+      Commands: []
+      Items:
+      - 2g0004000j9cg00urb9dpim6sj1cpq3ksrkd5hmm2g00dq62poa003m8qbje1m62u880024sobdck04kup2d5q62r39cch3kpj1dhpmab12cdnmorri48t248q68oo30c1g48m24t35f1q24eh2saeq886ajjgr91v1mi0cl071midi1ik0s6q8vodkgkge57d449ugi0049hnn4p88000001g059ti4qbkc5m6iop279j62r3jckm24orfdhnn48hq49rmgqbkckh2o8jkcls788hq48h7q047fch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh24d34cc1g60o24b12cls78sj148t5mup2cdnmorri48t24tr8d5q6a8hc49q6au3k48t25ikss6q8vikvs6q8a871midsl771mi3i1idas6q9nodkgvgr9390p6lcjd10s6q9nikss6q8e81049ulqb12ehingt1278h21ok6i8g208jt0267m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h7eq39ehii4b12cls78sj148t5mup2cdnmorri48t24priclims8hc49q6au3k48t24api49ulqb12ehingt1278h20810s6q8vqksm3l9pc6ajjgr9069mjgr9190s6q81idks6q8a869kbgr9069lb4r886ajjgr91v1mi0cl7v1midsl71049ug0ajr49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8jnd1kn8p925gh78pboegh3k8h2fk09sup2d5q62r39cch3kpj1dhpmab12cdnmorri48t248q68oo30c1g48m24pboehp628hqbdti4orfdhnn48hq49rmgqbkckh2o8j5f1q74o9279dnm8j3dtm6ush278h26hi660o30c125gh78pboegh3k8hfetgn4s10ehp62p3540h7qn9c49q6au3k48t24ibk41hm2rh0c9ii0pjfeln68839dog24vat5gh78pboegh3k8h0sa0a4812fk02kup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24tr8d5q6a8hc49q6au3k48t248jt004g0325dphmgobeehmmarjkec500000044000j9cg00urb9dpim6sj1cpq3ksrdd5q6a0g00dm7cr000400i00i85q78sj9c9qn8paddti6ipj9clp762g0000022000h762rb500i34oj66grjap1h5kr36e9k5kq3ac9h5ks30ohm5kojecj6cksjao9i6hh3c2001l0n8t3id5h7at359pgmqp803hmmirj5cdp62pjk79jmarj5e9km6bjdc5s5uq35c5m78q03004kus35e9gn8qbfdo0000001c008lal952000000glv8tehcea4a4c0mobivqaq4ir0g004adm6ut000tnmcpj8c5n681g00p0mqrrldpq4000000000000005g012lal4k800000218clh585p0gelne24hfv4svn6g0o01546ip358pm62prj00001vo8005kqmak914k6nqkb584a009d1im2sjkbtp6up000400agrfeln78080
+      Ignored_For_Permissions: []
+    ☘_ʟᴜᴄᴋʏ_ʀᴏᴅ_☘_:
+      Name: '#C1FF00☘ ʟᴜᴄᴋʏ ʀᴏᴅ ☘ '
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004rdd5n6aoric5j78ej2dhgnkpave9nm82g00dq62poa003m8qbje1m62u880024sobdck04mup2d5q62r39cch3kpj1dhpmab12cdnmorri48t248q36534cc1g48m24t35f1q24eh2sac9g86ajvgr9771mi2e3d4bpa7i1ik0s6q8vodkgkge564o40h7q2800h66usj51000000600l7m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h7eq39ehii4b12ehingt1278h24v80klti4qbkc5m6iop279j62r3jckm24orfdhnn48hq48hk6ca68oo308hc49ingt3ic4h3kmrr49hmur3fe8h3k8jnd1kn8p925gh78pboegh3k8majjgr93uajvgr9190s6q9nikss6q8e869lbgr96v1mi3u3d4d434qlidk43gr96uajjgr91p0s6q8vqksm3l9pc6ajjgr9069mjgr9190s6q81idks6q8a812fleio8jkcls788hq48ge51ki40g20812fk0auup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24tr8d5q6a8hc49ingt3ic4h3kmrr49hmur3fe8h3k8h38cokchhg60h2o8jkcls788hq48k2md9554h7qn9c49q6au3k48t24810434q5odkgvgr96p0s6q8rodkhv581odkgsgcl7v1mi7u3d4fs6q9m87ajiocl071mi7u3d4d43gr96uajjgr91p0s6q8bodkjj4r9id2s6q8fodkhv4r8871mi6u3d4fpacul75h40h7q01afch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh2etk6it3548m24t35f1q24eh249ug17jr49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8h38cokchhg60h2o8j5f1q74o9279dnm8j3dtm6ush278h7eq39ehii4b12cls78sj148t5mup2cdnmorri48t248q36534cc1g48m24t35f1q24eh25trm2sjg41q74ob4ckg24vat5gh78pboegh3k8i9egg66obe41h6a836dtqmsp10d5n208jtbkm24t35f1q24eh243h818h049ug0ajr49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8jnd1kn8p925gh78pboegh3k8h2fk00i00c8ln66q31dpq6qpbeehpgk000000gg002d5i003rdd5n6aoric5j78ejjdlkn8p82001motjc000g0280290n8t3id5h7at359lnm8qb6d5in4soa000000880024sobdck028opjc4s3gohk68mj8dhj60mj8oppccmjic9g6omjgohl71h66e1h60o34co8006k2t3ke9km4tbkcl762rb500b6qqbeclhn4ob6egt6epbeclp6iopedhqm6qo3004kus35e9gn8qbfdo0000001c008lal952000000j1qh2q28oo4p74h0q5lhf4100hgg004adm6ut000tnmcpj8c5n681g00p0mqrrldpq4050000000000005g012lal4k800000202dunebcc8hdch5f7lihv684860o01546ip358pm62prj00001vo8005kqmak914k6nqkb584a009dhqm6qrpbtp6up000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004rdd5n6aoric5j78ej2dhgnkpave9nm82g00dq62poa003m8qbje1m62u880024sobdck04mup2d5q62r39cch3kpj1dhpmab12cdnmorri48t248q36534cc1g48m24t35f1q24eh2sac9g86ajvgr9771mi2e3d4bpa7i1ik0s6q8vodkgkge564o40h7q2800h66usj51000000600l7m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h7eq39ehii4b12ehingt1278h24v80klti4qbkc5m6iop279j62r3jckm24orfdhnn48hq48hk6ca68oo308hc49ingt3ic4h3kmrr49hmur3fe8h3k8jnd1kn8p925gh78pboegh3k8majjgr93uajvgr9190s6q9nikss6q8e869lbgr96v1mi3u3d4d434qlidk43gr96uajjgr91p0s6q8vqksm3l9pc6ajjgr9069mjgr9190s6q81idks6q8a812fleio8jkcls788hq48ge51ki40g20812fk0auup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24tr8d5q6a8hc49ingt3ic4h3kmrr49hmur3fe8h3k8h38cokchhg60h2o8jkcls788hq48k2md9554h7qn9c49q6au3k48t24810434q5odkgvgr96p0s6q8rodkhv581odkgsgcl7v1mi7u3d4fs6q9m87ajiocl071mi7u3d4d43gr96uajjgr91p0s6q8bodkjj4r9id2s6q8fodkhv4r8871mi6u3d4fpacul75h40h7q01afch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh2etk6it3548m24t35f1q24eh249ug17jr49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8h38cokchhg60h2o8j5f1q74o9279dnm8j3dtm6ush278h7eq39ehii4b12cls78sj148t5mup2cdnmorri48t248q36534cc1g48m24t35f1q24eh25trm2sjg41q74ob4ckg24vat5gh78pboegh3k8i9egg66obe41h6a836dtqmsp10d5n208jtbkm24t35f1q24eh243h818h049ug0ajr49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8jnd1kn8p925gh78pboegh3k8h2fk00i00c8ln66q31dpq6qpbeehpgk000000gg002d5i003rdd5n6aoric5j78ejjdlkn8p82001motjc000g0280290n8t3id5h7at359lnm8qb6d5in4soa000000880024sobdck028opjc4s3gohk68mj8dhj60mj8oppccmjic9g6omjgohl71h66e1h60o34co8006k2t3ke9km4tbkcl762rb500b6qqbeclhn4ob6egt6epbeclp6iopedhqm6qo3004kus35e9gn8qbfdo0000001c008lal952000000j1qh2q28oo4p74h0q5lhf4100hgg004adm6ut000tnmcpj8c5n681g00p0mqrrldpq4050000000000005g012lal4k800000202dunebcc8hdch5f7lihv684860o01546ip358pm62prj00001vo8005kqmak914k6nqkb584a009dhqm6qrpbtp6up000400agrfeln78080
+      Ignored_For_Permissions: []
+    ❆_ꜰʀᴏᴢᴇɴ_ꜰᴀɴɢ_❆:
+      Name: '&b❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0004000j9cg016rb9dpim6sj1cpq3kojfdpilurb5c5m0k003ehgme2801h2msor8c5n78rb5dpq762g00000220009km800fdlkmspb3e9gmct1qedmmit3508006r3mdg00200a003m8qbje1m62u880024sobdck04oup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24obhelgi4b12ehingt1278he57c643l9pc6ag3gr93v1mihe3d47p6q21qksm3gr9069mj4q4872jm324v890024orrick4000001402kup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24tr8d5q6a8hc49q6au3k48t248jt01v7m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h7eq39ehii4b12cls78sj148t5mup2eln68pbidhkmspb448t78sjlckm24orfdhnn48hq49jn4pb5doh2o8jkcls788hq4b4qlidkp6hcl071mi3u3d45p6le3d47p6qe3d4rtaeb28jtbkm24t35f1q24eh240h7q01afch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh2etk6it3548m24t35f1q24eh249ug0j3r49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8jnd1kn8p925gh78pboegh3k8h0sa3948108tin883kd1kn6834e9nn083nd1ims83bd5m6oqbecst208jt0357m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h7eq39ehii4b12cls78sj148t5mup2cdnmorri48t24tr8d5q6a8hc49q6au3k48t24870nit208jt5hti4orfdhnn48hq49gn2tb148m24t35f1q24eh2saeai812fkm7m8j3dtm6ush278h7eq39ehii4b12ehingt1278h7o812fkm7m8j3dtm6ush278h62sblc4h2o8jkcls788hq4b4qlodkgjgr91p0taeb3odkgv581odkj3gr91u9mjgr96p049ulqb12ehingt1278h24v8059ti4qbkc5m6iop279j62r3jckm24orfdhnn48hq49rmgqbkckh2o8jkcls788hq48h7q04qfch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh2c5onao925gh6au3ke9gi4eirfch66rrcdtp24eh2etk6it3548m24pboehp628hqbdti4orfdhnn48hq49gn2tb148m24t35f1q24eh25trm2sjg41i7arj7clnms812fleio8jkcls788hq494n8833c5n20oj541j6utbecgg6irh049ulqb12ehingt1278h21ok0k8g24v80jdti4qbkc5m6iop279j62r3jckm24orfdhnn48hq49gn2tb148m24pboehp628hqbdti4orfdhnn48hq49rmgqbkckh2o8j5f1q74o9279dnm8j3dtm6ush278h62sblc4h2o8jkcls788hq48nneobie0g78sj1chii08jtbkm24t35f1q24eh2b5nna833c5n20t3ic5i6a83kd1kn6839dog24vat5gh78pboegh3k8h0sa0a4812fk02kup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24tr8d5q6a8hc49q6au3k48t248jt001g02a8d5i6ahjcc5jn600003vgg00b9lcl8i298dfl8mag8k00mhjidtt6ariv8pgmspo00400agrfeln78800
+      Commands:
+      - mm i give %player_name% Frozen_Fang 32
+      Items: []
+      Ignored_For_Permissions: []
+    ⚜_ᴡʀᴀɪᴛʜꜱ_ᴇꜱꜱᴇɴᴄᴇ_⚜:
+      Name: '&b⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800qdlkmspb3e9gmct1qe1k62rjkdtmlurb5dlh74obeck5000rkc5jgi00c8ln66q31dpq6qpbeehpgk000000gg002d5i003rdd5n6aoric5j78ejjdlkn8p82001motjc000g02g00ti6isrgdhgni2000h762rb501cnm8j9ehgmoqb348t6cobcediio8j3dtm6ush278h62sblc4h2o8jkcls788hq4bh9l710s6qa3ik0s6q81idas6q9niks4vl9pc90s6q8fqksm7l9pcf1mi3sjd71mi2e3d4743h9l712fk4g012cdtp6a2000000i01afch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh2etk6it3548m24t35f1q24eh249ug0vjr49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8jnd1kn8p925gh6au3ke9gi4eirfch7arj4clp6oqbecli24ejke9qmab12cdnmorri48t24priclims8hc49q6au3k48t25idap6qcj8mag3gr91v1mi2sjan1mi3sjd71midul75h49ulqb12ehingt1278h208jt00l7m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h7eq39ehii4b12ehingt1278h24v809hti4qbkc5m6iop279j62r3jckm24orfdhnn48hq49rmgqbkckh2o8jkcls788hq48ge51ki40g4epbk41q6gqbj41i74rrg41rmgpbe41lmir3cd5n6eeh049ug21jr49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8jnd1kn8p925gh6au3ke9gi4eirfch66rrcdtp24eh2ctnmop125gh6au3ke9gi4eirfch64rrccgh3kt3ieliio8jkcls788hq4bgbpeh049ulqb12ehingt1278h208jt5hti4orfdhnn48hq49smar3cdtri4b12cls78sj148t5mup2cdnmorri48t24tr8d5q6a8hc49ingt3ic4h3kmrr49hmur3fe8h3k8j1e5qm28hc49q6au3k48t25qksm759podkg3gr91f1mi7u3d5143gr98eag3gr9069lbgr96uajgg24vat5gh78pboegh3k8js40h7qn9c49q6au3k48t25oksl4g24vat5gh78pboegh3k8h2fk02kup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24tr8d5q6a8hc49q6au3k48t248jt02d7m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h62sblc4h2o8j5f1q74o9279dnm8j3dtm6ush278h7eq39ehii4b12cls78sj148t5mup2cdnmorri48t24obhelgi4b12ehingt1278h2utr1e9o20p3ldpjmarre40h7qn9c49q6au3k48t24ibk41hm2rh0c9ii0pjfeln68839dog24vat5gh78pboegh3k8h0sa0a4812fk09mup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24obhelgi4b12cls78sj148t5mup2cdnmorri48t24tr8d5q6a8hc49ingt3ic4h3kmrr49hmur3fe8h3k8j1e5qm28hc49q6au3k48t24brnc5p7083ke9gm8p9049ulqb12ehingt1278h5irrl41hm2rh0ehp62p3541q6gqbj41kms812fleio8jkcls788hq48ge505240h7q01afch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh2etk6it3548m24t35f1q24eh249ug00o01546ip358pm62prj00001vo8005kqmak914k6nqkb584a00eatp62qbkd1fkasrjcln66p800400agrfeln78800
+      Commands:
+      - mm i give %player_name% Wraith_Essence 32
+      Items: []
+      Ignored_For_Permissions: []
+    ☀_ᴍᴏʟᴛᴇɴ_ᴄᴏʀᴇ_☀:
+      Name: '&e☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800mdlkmspb3e9gmct1qc9m62uj5bto6utr4clp0k003ehgme2801h2msor8c5n78rb5dpq762g00000220009km800fdlkmspb3e9gmct1qedmmit3508006r3mdg00200a003m8qbje1m62u880024sobdck04uup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24ub5dhm6utp25gh78pboegh3k8n2j2021odkhngr93uajvgr96v1mi3sjd10s6q89odkhv581odkgsge564049ugi0049hnn4p880000028059ti4qbkc5m6iop279j62r3jckm24orfdhnn48hq49rmgqbkckh2o8jkcls788hq48h7q03ufch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh2etk6it3548m24pboehp628hqbdti4tbechin4r39dpim88hqehp7ap9c49hmur3fe8h3k8j7e9imarh25gh78pboegh3k8m9lb4r9id2pa0e3d47s6q8bidas6q8fidks6q9nqksm4h7qn9c49q6au3k48t24812fk02kup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24tr8d5q6a8hc49q6au3k48t248jt0167m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h7eq39ehii4b12ehingt1278h21ok6i8g20hr5egg78q39ecg68sjfe0g7eq35dog6mqbcdhkmsppq40h7q085fch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh2etk6it3548m24pboehp628hqbdti4orfdhnn48hq49jmur3448m24pboehp628hqbdti4ojfdhi24ejke9qmab12ehingt1278he1f5q40h7qn9c49q6au3k48t24812fkm7m8j3dtm6ush278h7ipbcdhnne8hc49ingt3ic4h3kmrr49hmur3fe8h3k8jnd1kn8p925gh6au3ke9gi4eirfch66rrcdtp24eh2ctnmop125gh78pboegh3k8majvgr9071mige3d40434q5odkjjgr906ag3gr91e9lbgr9069mgg24vat5gh78pboegh3k8js40h7qn9c49q6au3k48t25oksl4g24vat5gh78pboegh3k8h2fk02kup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24tr8d5q6a8hc49q6au3k48t248jt02f7m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h7ipbcdhnne8hc49ingt3ic4h3kmrr49hmur3fe8h3k8jnd1kn8p925gh6au3ke9gi4eirfch66rrcdtp24eh2f5imor3fesh2o8jkcls788hq48nneobie0g68tbectimurh049ulqb12ehingt1278h4it10cdgms832ckg6crrldpi20qbe40h7qn9c49q6au3k48t24872g2h208jt02fnm8j9ehgmoqb348t6cobcediio8j3dtm6ush278h7ipbcdhnne8hc49ingt3ic4h3kmrr49hmur3fe8h3k8jnd1kn8p925gh6au3ke9gi4eirfch66rrcdtp24eh2f5imor3fesh2o8jkcls788hq48nneobie0g78sj1chii08jtbkm24t35f1q24eh2b5nna833c5n20t3ic5i6a83kd1kn6839dog24vat5gh78pboegh3k8h0sa0a4812fk02kup2d5q62r39cch3kpj1dhpmab12cdnmorri48t24tr8d5q6a8hc49q6au3k48t248jt001g02a8d5i6ahjcc5jn600003vgg00b9lcl8i298dfl8mag8k00mjbfdhq6ariv8dnn4p800400agrfeln78800
+      Commands:
+      - mm i give %player_name% Molten_Core 32
+      Items: []
+      Ignored_For_Permissions: []
+Last_Opener: notfifteen
+Last_Reward: Libro encantado
+Animation_Config: enclosing
+Item:
+  Material: PLAYER_HEAD
+  SkinURL: 7a3c8c6d3aaa96363d4bef2578f1024781ea14e9d85a9dcfc0935847a6fb5c8d
+  Name: '&fRare Crate'

@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 800
+    block: STONE_BRICKS
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #3"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 800 stone bricks "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 19,354.84 ⛃ "
+    - " &#A0DEFF • 30 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/800 stone bricks placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 19,354.84"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Place 500 stone bricks."
+  progress: " &8- &f{quest:progress}&7/800 stone bricks placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/800 stone bricks placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder2"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 3

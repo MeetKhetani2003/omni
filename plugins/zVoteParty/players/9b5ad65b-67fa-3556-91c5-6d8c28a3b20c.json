@@ -1,0 +1,6 @@
+{
+  "uniqueId": "9b5ad65b-67fa-3556-91c5-6d8c28a3b20c",
+  "votes": [
+    "{\n  \"reward\": {\n    \"percent\": 100.0,\n    \"commands\": [\n      \"eco give %player% 500\",\n      \"crates key give %player% vote 1\"\n    ],\n    \"needToBeOnline\": false,\n    \"messages\": [\n      \"§f\",\n      \"§e %player% §fhas voted and §ewon rewards§f! §a(Vote with /vote)\",\n      \"§e → §a%zvoteparty_votes_required_party% §fvotes left to start the §evoteparty.\",\n      \"§f\",\n      \"§f\"\n    ]\n  },\n  \"is_give\": true,\n  \"created_at\": 1755517398797,\n  \"servicename\": \"MinecraftServers.org\"\n}"
+  ]
+}

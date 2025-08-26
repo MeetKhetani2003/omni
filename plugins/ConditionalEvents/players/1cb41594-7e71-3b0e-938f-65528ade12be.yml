@@ -1,0 +1,5 @@
+name: Love_Yadav6286
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

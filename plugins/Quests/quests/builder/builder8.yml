@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 1000
+    block: SMOOTH_STONE
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #8"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 1000 smooth stone "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 51,612.90 ⛃ "
+    - " &#A0DEFF • 30 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/1000 smooth stone placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 51,612.90"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Place 1000 smooth stone."
+  progress: " &8- &f{quest:progress}&7/1000 smooth stone placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/1000 smooth stone placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder7"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 8

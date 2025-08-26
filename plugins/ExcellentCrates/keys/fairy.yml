@@ -1,0 +1,8 @@
+Name: Fairy Key
+Virtual: true
+ItemData:
+  Type: VANILLA
+  Tag:
+    Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"fairy_key",namespace:"fairyset"}},"minecraft:custom_model_data":{floats:[10017.0f]},"minecraft:custom_name":''{"color":"white","italic":false,"text":"Fairy Key"}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Fairy Key"}''},count:1,id:"minecraft:paper"}'
+    DataVersion: 4189
+ItemStackable: true

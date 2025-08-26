@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 500
+    block: GRAY_WOOL
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #9"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 500 gray wool "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 58,064.52 ⛃ "
+    - " &#A0DEFF • 15 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/500 gray wool placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 58,064.52"
+  - "xp give {player} 15l"
+
+placeholders:
+  description: "&7Place 500 gray wool."
+  progress: " &8- &f{quest:progress}&7/500 gray wool placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/500 gray wool placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder8"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 9

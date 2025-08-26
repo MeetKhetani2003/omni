@@ -1,0 +1,32 @@
+id: mobcoins_shop
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 644f730a-f16c-492b-9266-d3cb1f8d75d5
+world: Spawn
+location:
+  x: 46.439460732751435
+  y: 84.0
+  z: 94.51997893256403
+  yaw: -91.237305
+  pitch: 2.2935376
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTc0MTAzMjA3NzM1MywKICAicHJvZmlsZUlkIiA6ICI5OTRmZDZjOTIwYjU0ZDJmYmI1OWRkNDc5YmMxNzk0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJlekxpbnBhciIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83ODdjNmVmMWU0YmI5NzRhNjFjOTljZDdkNDYyZTBlNjRhOTM1ZjRjMDE0NmFmOWRjOTI1YmI4ZDk0OTY2NjJlIgogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81NmMzNTYyOGZlMWM0ZDU5ZGQ1MjU2MWEzZDAzYmZhNGUxYTc2ZDM5N2M4YjljNDc2YzJmNzdjYjZhZWJiMWRmIgogICAgfQogIH0KfQ==;Z6/XQNTa/ZeU9bqVT7NanOJFH0WcWsFouY/gt0eAa8o/ei38US9skdi3y+8n2FTPpw5qIxrbIc7MsTMrst4k0mBM6zBAZjvThsuQ8Qle7ooHlF+ieKlD4m5KB6HUv8Dx3lLTrPrUseiT3EUSafcwdNfa/h5UJHIcd5WWbh8lJ3CkKkXXEqAl/D5QjhYXRVbZ0bsshj5kBLrRQppQq0iHFnZNaezIKB9ype5m0enl8w8gwNowJhQfgFo1YCiR8pUaQYUbeT84VRjKgH4gVDNyGKJo/+QCnyss3KKHcXrZcsL/0Eybk+YW93iOdzyozNiC0u/8lpnU7UqfWg0mhfVYBnw+wfDq3hBJS0NX9nzxNTV4gNI6PqYIR+ZsNyHmV/z3PVD1t5ohIzN7dwV/YBeBekbWlfc5yNvJrBDUJ/OE5RbgTvpSblg3ghEPwfi4J1wFggdCxuDk4ogc+1Qcq8JF2+GNtwqEZ3iCbV9ZwjRybJ6unlnGSB+bP711c7OPfjRKZDVVK8RQiy7J5NLPJnxPl2aeFmNE29+sbaYHqrFvKOTIGZjNO3TeofS5I3ux/tWT+rBHS39OSNdRIZu32h2PGBAUSlvp/qgtBtAXEvJUl+qBIjHKsnx88XbmK3kp0VOCbDrv8H94O5pZjLy+gj4pBnCyOEdAWNj5Q8kKEEa/GSk=;
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines:
+  - '&6🏷 &f| &e&lᴍᴏʙᴄᴏɪɴꜱ &f| &6🏷'
+  - '&#cdcdcd(/mobcoins)'
+  - '&fɢᴇᴛ &eᴍᴏʙᴄᴏɪɴꜱ &fʙʏ &eᴋɪʟʟɪɴɢ ᴍᴏʙꜱ &fᴀɴᴅ'
+  - '&eʀᴇᴅᴇᴇᴍ &fᴛʜᴇᴍ ꜰᴏʀ &eᴇxᴄʟᴜꜱɪᴠᴇ ɪᴛᴇᴍꜱ'
+  - ''
+  - '&e↓ ᴄʟɪᴄᴋ ʜᴇʀᴇ ↓'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;bWM=;0;ANY_CLICK;0

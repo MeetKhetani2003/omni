@@ -1,0 +1,366 @@
+title: '&0☀ | ᴄʟᴀɪᴍ ʏᴏᴜʀ ʀᴇᴡᴀʀᴅ'
+# a gui can only have 1-6 rows
+rows: 3
+# valid values: CHEST, WORKBENCH, HOPPER, DISPENSER, BREWING
+type: CHEST
+
+# ----- ITEMS -----
+
+
+default:
+  slot: 11
+  cooldown: 86400
+  permission: axrewards.default
+  claim-commands:
+  - xp give %player% 5l
+  - eco give %player% 5000
+  claimable:
+    material: CHEST_MINECART
+    name: '&7✎ &f| &#828fa8Claim now! &f| &a✔ '
+    lore:
+    - ''
+    - ' &7• &#828fa8Content: '
+    - ' &7- &fx5 XP'
+    - ' &7- &fx5,000 ⛁'
+    - ''
+    - ' &7• &#828fa8Information:'
+    - ' &7- &fStatus: &#40FF26Unlocked 🔓 '
+    - ' &7- &fRequires: &#828fa8&lᴜꜱᴇʀ '
+    - ''
+    - ' &#828fa8→ Click to claim ←'
+    - ''
+  unclaimable:
+    material: MINECART
+    name: '&c✘ &#F1776CYou have already claimed! &f| &c🔒'
+    lore:
+    - ' '
+    - ' &#FFDFCAWoops! It looks like you cannot'
+    - ' &#FFDFCAclaim this reward yet. '
+    - ' '
+    - ' &e[!] &#EE9B1CClaim again in: &#FF965E%time%'
+  no-permission:
+    material: BARRIER
+    name: '&7✎ &f| &#828fa8Daily reward! &f| &c✘ '
+    lore:
+    - ''
+    - ' &7• &#828fa8Information:'
+    - ''
+    - ' &7- &fStatus: &#FF2626Locked 🔒 '
+    - ' &7- &fRequires: &#828fa8&lᴜꜱᴇʀ '
+    - ''
+
+vip:
+  slot: 12
+  cooldown: 86400
+  permission: axrewards.vip
+  claim-commands:
+  - xp give %player% 10l
+  - eco give %player% 10000
+  claimable:
+    material: CHEST_MINECART
+    name: '&#6bae0b✎ &f| &#7ecd0eClaim now! &f| &a✔ '
+    lore:
+    - ''
+    - ' &#6bae0b• &#7ecd0eContent: '
+    - ' &#6bae0b- &fx10 XP'
+    - ' &#6bae0b- &fx10,000 ⛁'
+    - ''
+    - ' &#6bae0b• &#7ecd0eInformation:'
+    - ' &#6bae0b- &fStatus: &#40FF26Unlocked 🔓 '
+    - ' &#6bae0b- &fRequires: &#7ecd0e&lᴠɪᴘ '
+    - ''
+    - ' &#7ecd0e→ Click to claim ←'
+    - ''
+  unclaimable:
+    material: MINECART
+    name: '&c✘ &#F1776CYou have already claimed! &f| &c🔒'
+    lore:
+    - ' '
+    - ' &#FFDFCAWoops! It looks like you cannot'
+    - ' &#FFDFCAclaim this reward yet. '
+    - ' '
+    - ' &e[!] &#EE9B1CClaim again in: &#FF965E%time%'
+  no-permission:
+    material: BARRIER
+    name: '&#6bae0b✎ &f| &#7ecd0eDaily reward! &f| &c✘ '
+    lore:
+    - ''
+    - ' &#6bae0b• &#7ecd0eInformation:'
+    - ''
+    - ' &#6bae0b- &fStatus: &#FF2626Locked 🔒 '
+    - ' &#6bae0b- &fRequires: &#7ecd0e&lᴠɪᴘ '
+    - ''
+
+elite:
+  slot: 13
+  cooldown: 86400
+  permission: axrewards.elite
+  claim-commands:
+  - xp give %player% 15l
+  - eco give %player% 15000
+  claimable:
+    material: CHEST_MINECART
+    name: '&#bb8008✎ &f| &#ffb70cClaim now! &f| &a✔ '
+    lore:
+    - ''
+    - ' &#bb8008• &#ffb70cContent: '
+    - ' &#bb8008- &fx15 XP'
+    - ' &#bb8008- &fx15,000 ⛁'
+    - ''
+    - ' &#bb8008• &#ffb70cInformation:'
+    - ' &#bb8008- &fStatus: &#40FF26Unlocked 🔓 '
+    - ' &#bb8008- &fRequires: &#ffb70c&lᴇʟɪᴛᴇ '
+    - ''
+    - ' &#ffb70c→ Click to claim ←'
+    - ''
+  unclaimable:
+    material: MINECART
+    name: '&c✘ &#F1776CYou have already claimed! &f| &c🔒'
+    lore:
+    - ' '
+    - ' &#FFDFCAWoops! It looks like you cannot'
+    - ' &#FFDFCAclaim this reward yet. '
+    - ' '
+    - ' &e[!] &#EE9B1CClaim again in: &#FF965E%time%'
+  no-permission:
+    material: BARRIER
+    name: '&#bb8008✎ &f| &#ffb70cDaily reward! &f| &c✘ '
+    lore:
+    - ''
+    - ' &#bb8008• &#ffb70cInformation:'
+    - ''
+    - ' &#bb8008- &fStatus: &#FF2626Locked 🔒 '
+    - ' &#bb8008- &fRequires: &#ffb70c&lᴇʟɪᴛᴇ '
+    - ''
+
+
+ultra:
+  slot: 14
+  cooldown: 86400
+  permission: axrewards.ultra
+  claim-commands:
+  - xp give %player% 20l
+  - eco give %player% 20000
+  claimable:
+    material: CHEST_MINECART
+    name: '&#ae3b02✎ &f| &#fa5603Claim now! &f| &a✔ '
+    lore:
+    - ''
+    - ' &#ae3b02• &#fa5603Content: '
+    - ' &#ae3b02- &fx20 XP'
+    - ' &#ae3b02- &fx20,000 ⛁'
+    - ''
+    - ' &#ae3b02• &#fa5603Information:'
+    - ' &#ae3b02- &fStatus: &#40FF26Unlocked 🔓 '
+    - ' &#ae3b02- &fRequires: &#fa5603&lᴜʟᴛʀᴀ '
+    - ''
+    - ' &#fa5603→ Click to claim ←'
+    - ''
+  unclaimable:
+    material: MINECART
+    name: '&c✘ &#F1776CYou have already claimed! &f| &c🔒'
+    lore:
+    - ' '
+    - ' &#FFDFCAWoops! It looks like you cannot'
+    - ' &#FFDFCAclaim this reward yet. '
+    - ' '
+    - ' &e[!] &#EE9B1CClaim again in: &#FF965E%time%'
+  no-permission:
+    material: BARRIER
+    name: '&#ae3b02✎ &f| &#fa5603Daily reward! &f| &c✘ '
+    lore:
+    - ''
+    - ' &#ae3b02• &#fa5603Information:'
+    - ''
+    - ' &#ae3b02- &fStatus: &#FF2626Locked 🔒 '
+    - ' &#ae3b02- &fRequires: &#fa5603&lᴜʟᴛʀᴀ '
+    - ''
+
+
+media:
+  slot: 15
+  cooldown: 86400
+  permission: axrewards.media
+  claim-commands:
+  - xp give %player% 10l
+  - eco give %player% 10000
+  claimable:
+    material: CHEST_MINECART
+    name: '&#a223a4✎ &f| &#e832eaClaim now! &f| &a✔ '
+    lore:
+    - ''
+    - ' &#a223a4• &#e832eaContent: '
+    - ' &#a223a4- &fx10 XP'
+    - ' &#a223a4- &fx10,000 ⛁'
+    - ''
+    - ' &#a223a4• &#e832eaInformation:'
+    - ' &#a223a4- &fStatus: &#40FF26Unlocked 🔓 '
+    - ' &#a223a4- &fRequires: &#e832ea&lᴍᴇᴅɪᴀ '
+    - ''
+    - ' &#e832ea→ Click to claim ←'
+    - ''
+  unclaimable:
+    material: MINECART
+    name: '&c✘ &#F1776CYou have already claimed! &f| &c🔒'
+    lore:
+    - ' '
+    - ' &#FFDFCAWoops! It looks like you cannot'
+    - ' &#FFDFCAclaim this reward yet. '
+    - ' '
+    - ' &e[!] &#EE9B1CClaim again in: &#FF965E%time%'
+  no-permission:
+    material: BARRIER
+    name: '&#a223a4✎ &f| &#e832eaDaily reward! &f| &c✘ '
+    lore:
+    - ''
+    - ' &#a223a4• &#e832eaInformation:'
+    - ''
+    - ' &#a223a4- &fStatus: &#FF2626Locked 🔒 '
+    - ' &#a223a4- &fRequires: &#e832ea&lᴍᴇᴅɪᴀ '
+    - ''
+
+
+famous:
+  slot: 22
+  cooldown: 86400
+  permission: axrewards.famous
+  claim-commands:
+  - xp give %player% 20l
+  - eco give %player% 20000
+  claimable:
+    material: CHEST_MINECART
+    name: '&#208aa5✎ &f| &#2fc6ecClaim now! &f| &a✔ '
+    lore:
+    - ''
+    - ' &#208aa5• &#2fc6ecContent: '
+    - ' &#208aa5- &fx20 XP'
+    - ' &#208aa5- &fx20,000 ⛁'
+    - ''
+    - ' &#208aa5• &#2fc6ecInformation:'
+    - ' &#208aa5- &fStatus: &#40FF26Unlocked 🔓 '
+    - ' &#208aa5- &fRequires: &#2fc6ec&lꜰᴀᴍᴏᴜꜱ '
+    - ''
+    - ' &#2fc6ec→ Click to claim ←'
+    - ''
+  unclaimable:
+    material: MINECART
+    name: '&c✘ &#F1776CYou have already claimed! &f| &c🔒'
+    lore:
+    - ' '
+    - ' &#FFDFCAWoops! It looks like you cannot'
+    - ' &#FFDFCAclaim this reward yet. '
+    - ' '
+    - ' &e[!] &#EE9B1CClaim again in: &#FF965E%time%'
+  no-permission:
+    material: BARRIER
+    name: '&#208aa5✎ &f| &#2fc6ecDaily reward! &f| &c✘ '
+    lore:
+    - ''
+    - ' &#208aa5• &#2fc6ecInformation:'
+    - ''
+    - ' &#208aa5- &fStatus: &#FF2626Locked 🔒 '
+    - ' &#208aa5- &fRequires: &#2fc6ec&lꜰᴀᴍᴏᴜꜱ '
+    - ''
+# FILL ITEMS
+
+fill0:
+  slot: 0
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill1:
+  slot: 1
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-2:
+  slot: 2
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-3:
+  slot: 3
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-4:
+  slot: 4
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-5:
+  slot: 5
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-6:
+  slot: 6
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-7:
+  slot: 7
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+fill-8:
+  slot: 8
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-9:
+  slot: 9
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+fill-10:
+  slot: 10
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-16:
+  slot: 16
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+fill-17:
+  slot: 17
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-18:
+  slot: 18
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-19:
+  slot: 19
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-20:
+  slot: 20
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+fill-21:
+  slot: 21
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-23:
+  slot: 23
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+fill-24:
+  slot: 24
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+
+fill-25:
+  slot: 25
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+fill-26:
+  slot: 26
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0*'
+open-commands:
+- reward
+- rewards

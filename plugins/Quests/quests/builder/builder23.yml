@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 800
+    block: GLASS
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #23"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 800 glass "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 148,387.10 ⛃ "
+    - " &#A0DEFF • 20 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/800 glasses placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 148,387.10"
+  - "xp give {player} 20l"
+
+placeholders:
+  description: "&7Place 800 glass."
+  progress: " &8- &f{quest:progress}&7/800 glasses placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/800 glasses placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder22"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 23

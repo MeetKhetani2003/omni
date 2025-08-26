@@ -1,0 +1,301 @@
+menu_title: '&8&l        ѕᴇʀᴠᴇʀ ʀᴀɴᴋѕ'
+open_command:
+  - perks
+  - ranks
+size: 27
+items:
+  'Decoration':
+    material: STAINED_GLASS_PANE
+    data: 7
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 17
+      - 18
+      - 19
+      - 20
+      - 21
+      - 23
+      - 24
+      - 25
+      - 26
+    display_name: '&f '
+  'iron':
+    update: true
+    priority: 2
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWQzMjNjNzkwODYwODQ1MTRhMzFhODg1MzAwOTJkYzBhNzNjZGJmZDQxZWZhYTE0YmQ3ZjBkZTA1NTc0N2M1NyJ9fX0='
+    slot: 16
+    hide_attributes: true
+    display_name: '&d&l🚀 ʙᴏᴏѕᴛᴇʀ'
+    lore:
+      - ''
+      - '&f✣ &bPerk Commands'
+      - '&f₪ &dAccess to &b/nick &dCommand'
+      - '&f₪ &dAccess to &b/back &dCommand'
+      - '&f₪ &dAccess to &b/disposal &dCommand'
+      - '&f₪ &dAccess to &b/feed &dCommand'
+      - '&f₪ &dAccess to &b/recipe &dCommand'
+      - '&f₪ &dAccess to &b/pwarp &dCommand'
+      - '&f₪ &dAccess to &b/cosmetics &dCommand'
+      - ''
+      - '&f✣ &dPerk Rewards'
+      - '&f₪ &dSet Up to &b5x Homes'
+      - '&f₪ &d5x &bDungeon Keys'
+      - '&f₪ &d3x &bFarming Minions'
+      - ''
+      - '&f✣ &bPerks Stuff'
+      - '&f₪ &dBooster &bKit Access'
+      - '&f₪ &d&l🚀 ʙᴏᴏѕᴛᴇʀ &n%player_name% &fPrefix'
+      - ''
+      - '&fღ &b&lCLICK TO BUY &fღ'
+    left_click_commands:
+      - '[refresh]'
+    right_click_commands:
+      - '[refresh]'
+  'Rank2':
+    update: true
+    priority: 2
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDBhZjYwYzc5ZDFhM2U3MmQ0ZmE5NDM4NDhmYjRhZDlkYzM0NjgzZmJiNTM0MTVjNGQxMTAwMGI5MmU2M2Y2MiJ9fX0='
+    slot: 11
+    hide_attributes: true
+    display_name: '&e&l♔ ᴏᴍɴɪ ᴋɴɪɢʜᴛ'
+    lore:
+      - ''
+      - '&e✣ &6Perk Commands'
+      - '&e₪ &6Access to &e/nick &6Command'
+      - '&e₪ &6Access to &e/back &6Command'
+      - '&e₪ &6Access to &e/craft &6Command'
+      - '&e₪ &6Access to &e/ptime &6Command'
+      - '&e₪ &6Access to &e/smithingtable &6Command'
+      - '&e₪ &6Access to &e/disposal &6Command'
+      - ''
+      - '&e✣ &6Perk Rewards'
+      - '&e₪ &6Set Up to &e5x Homes'
+      - '&e₪ &6Set Up to &e20k IGN MONEY'
+      - '&e₪ &6Set Up to &e2k Mob Coins'
+      - '&e₪ &6Set Up to &e2x 16x16 ProtectionStone'
+      - '&e₪ &61.4x &e1x Legendary Crate Keys'
+      - '&e₪ &61.4x &e1x Rare Crate Keys'
+      - '&e₪ &61.4x &e1x Farming Minions'
+      - '&e₪ &61.4x &e1x Lumberjack Minions'
+      - '&e₪ &61.4x &e1x Crafter Minions'
+      - ''
+      - '&e✣ &6Perks Stuff'
+      - '&e₪ &6Elite &eKit Access'
+      - '&e₪ &e&l♔ ᴏᴍɴɪ ᴋɴɪɢʜᴛ &n%player_name% &fPrefix'
+      - ''
+      - '&eღ &6&lCLICK TO BUY &fღ'
+    left_click_commands:
+      - '[refresh]'
+    right_click_commands:
+      - '[refresh]'
+  'Rank3':
+    update: true
+    priority: 2
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY5MTUzNzFlOTM3NjEwNGNjYWFkYjE0YWQ4NGUyYzc1YTQyN2M3Y2E1NmNmNDRkMzk2YWIwYTdlYjE0M2JkMiJ9fX0='
+    slot: 12
+    hide_attributes: true
+    display_name: '&a&l🏆 ᴏᴍɴɪ ᴄʜᴀᴍᴘɪᴏɴ'
+    lore:
+      - ''
+      - '&b✣ &3Perk Commands'
+      - '&b₪ &3Access to &b/back &3Command'
+      - '&b₪ &3Access to &b/nick &3Command'
+      - '&b₪ &3Access to &b/disposal &3Command'
+      - '&b₪ &3Access to &b/craft &3Command'
+      - '&b₪ &3Access to &b/ptime &3Command'
+      - '&b₪ &3Access to &b/smithingtable &3Command'
+      - '&b₪ &3Access to &b/anvil &3Command'
+      - ''
+      - '&b✣ &3Perk Rewards'
+      - '&b₪ &3Set Up to &b10x Homes'
+      - '&b₪ &3Set Up to &b30k IGN MONEY'
+      - '&b₪ &3Set Up to &b3k Mob Coins'
+      - '&b₪ &3Set Up to &b3x 16x16 ProtectionStone'
+      - '&b₪ &32x &bLegendary Crate Keys'
+      - '&b₪ &31x &bRare Crate Key'
+      - '&b₪ &31x &bFarming Minions'
+      - '&b₪ &31x &bLumberjack Minions'
+      - '&b₪ &31x &bCrafter Minions'
+      - '&b₪ &31x &bFisher Minions'
+      - ''
+      - '&b✣ &3Perks Stuff'
+      - '&b₪ &3Omni Champion &bKit Access'
+      - '&b₪ &a&l🏆 ᴏᴍɴɪ ᴄʜᴀᴍᴘɪᴏɴ &n%player_name% &3Prefix'
+      - ''
+      - '&bღ &3&lCLICK TO BUY &fღ'
+    left_click_commands:
+      - '[refresh]'
+    right_click_commands:
+      - '[refresh]'
+  'Rank4':
+    update: true
+    priority: 2
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ2MWNmMmJlZTdjNDMzOTVhNjUxYjJiYTQwNzQxMmViMDIzZDlkZmU3MzFjNDI0Y2NiYmQwYmM0Mjc5YjEzMiJ9fX0='
+    slot: 13
+    hide_attributes: true
+    display_name: '&6&l⚔ ᴏᴍɴɪ ᴡᴀʀʀɪᴏʀ'
+    lore:
+      - ''
+      - '&a✣ &2Perk Commands'
+      - '&a₪ &2Access to &a/hat &2Command'
+      - '&a₪ &2Access to &a/craft &2Command'
+      - '&a₪ &2Access to &a/recipe &2Command'
+      - '&a₪ &2Access to &a/anvil &2Command'
+      - '&a₪ &2Access to &a/back &2Command'
+      - '&a₪ &2Access to &a/enderchest &2Command'
+      - '&a₪ &2Access to &a/feed &2Command'
+      - '&a₪ &2Access to &a/smithingtable &2Command'
+      - '&a₪ &2Access to &a/disposal &2Command'
+      - ''
+      - '&a✣ &2Perk Rewards'
+      - '&a₪ &2Set Up to &a12x Homes'
+      - '&a₪ &2Set Up to &a70k IGN MONEY'
+      - '&a₪ &2Set Up to &a5k Mob Coins'
+      - '&a₪ &2Set Up to &a2x 16x16 ProtectionStone'
+      - '&a₪ &2Set Up to &a1x 32x32 ProtectionStone'
+      - '&a₪ &2Set Up to &a2x Legendary Crate Keys'
+      - '&a₪ &2Set Up to &a4x Rare Crate Keys'
+      - '&a₪ &2Set Up to &a1x Crafter Minions'
+      - '&a₪ &2Set Up to &a1x Fisher Minions'
+      - '&a₪ &2Set Up to &a1x Farming Minions'
+      - '&a₪ &2Set Up to &a1x Slayer Minions'
+      - '&a₪ &2Set Up to &a1x Lumberjack Minions'
+      - ''
+      - '&a✣ &2Perks Stuff'
+      - '&a₪ &2Omni Warrior &aKit Access'
+      - '&a₪ &6&l⚔ ᴏᴍɴɪ ᴡᴀʀʀɪᴏʀ &n%player_name% &2Prefix'
+      - ''
+      - '&aღ &2&lCLICK TO BUY &fღ'
+    left_click_commands:
+      - '[refresh]'
+    right_click_commands:
+      - '[refresh]'
+  'Rank5':
+    update: true
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWQ3OThhNDM1NDY5Y2ViMjIyNWMzZDA5MDY3YzFlODYyNTVkMjM3NTMzZTU4ZGViZjRjZThiOGY5NWQyZWIxYyJ9fX0='
+    slot: 14
+    priority: 2
+    hide_attributes: true
+    display_name: '&9&l⚜ ᴏᴍɴɪ ɢᴏᴅ'
+    lore:
+      - ''
+      - '&b✣ &3Perk Commands'
+      - '&b₪ &3Access to &b/back &3Command'
+      - '&b₪ &3Access to &b/nick &3Command'
+      - '&b₪ &3Access to &b/recipe &3Command'
+      - '&b₪ &3Access to &b/feed &3Command'
+      - '&b₪ &3Access to &b/disposal &3Command'
+      - '&b₪ &3Access to &b/near &3Command'
+      - '&b₪ &3Access to &b/craft &3Command'
+      - '&b₪ &3Access to &b/enderchest &3Command'
+      - '&b₪ &3Access to &b/ptime &3Command'
+      - '&b₪ &3Access to &b/heal &3Command'
+      - '&b₪ &3Access to &b/anvil &3Command'
+      - '&b₪ &3Access to &b/smithingtable &3Command'
+      - ''
+      - '&b✣ &3Perk Rewards'
+      - '&b₪ &3Set Up to &b15x Homes'
+      - '&b₪ &3Set Up to &b100k IGN MONEY'
+      - '&b₪ &3Set Up to &b10k Mob Coins'
+      - '&b₪ &3Set Up to &b2x 32x32 ProtectionStone'
+      - '&b₪ &3Set Up to &b1x 64x64 ProtectionStone'
+      - '&b₪ &32x &b1x Omni Crate Key'
+      - '&b₪ &32x &b1x Legendary Crate Key'
+      - '&b₪ &32x &b1x Rare Crate Key'
+      - '&b₪ &32x &b1x Money Crate Key'
+      - '&b₪ &32x &b3x Farming Minions'
+      - '&b₪ &32x &b3x Lumberjack Minions'
+      - '&b₪ &32x &b3x Fisher Minions'
+      - ''
+      - '&b✣ &3Perks Stuff'
+      - '&b₪ &3Omni God &bKit Access'
+      - '&b₪ &9&l⚜ ᴏᴍɴɪ ɢᴏᴅ &n%player_name% &3Prefix'
+      - ''
+      - '&bღ &3&lCLICK TO BUY &fღ'
+    left_click_commands:
+      - '[refresh]'
+    right_click_commands:
+      - '[refresh]'
+  'Rank6':
+    update: true
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWQ3OThhNDM1NDY5Y2ViMjIyNWMzZDA5MDY3YzFlODYyNTVkMjM3NTMzZTU4ZGViZjRjZThiOGY5NWQyZWIxYyJ9fX0='
+    slot: 10
+    priority: 2
+    hide_attributes: true
+    display_name: '&b&l♜ ᴏᴍɴɪ ꜱᴏʟᴅɪᴇʀ'
+    lore:
+      - ''
+      - '&e✣ &6Perk Commands'
+      - '&e₪ &6Access to &e/nick &6Command'
+      - '&e₪ &6Access to &e/back &6Command'
+      - '&e₪ &6Access to &e/craft &6Command'
+      - '&e₪ &6Access to &e/ptime &6Command'
+      - ''
+      - '&e✣ &6Perk Rewards'
+      - '&e₪ &6Set Up to &e10k IGN MONEY'
+      - '&e₪ &6Set Up to &e1k Mob Coins'
+      - '&e₪ &6Set Up to &e1x 16x16 ProtectionStone'
+      - '&e₪ &6Set Up to &e2x Homes'
+      - '&e₪ &61.4x &e1x Rare Crate Keys'
+      - '&e₪ &61.4x &e1x Farming Minion'
+      - '&e₪ &61.4x &e1x Lumberjack Minion'
+      - ''
+      - '&e✣ &6Perks Stuff'
+      - '&e₪ &6Elite &eKit Access'
+      - '&e₪ &b&l♜ ᴏᴍɴɪ ꜱᴏʟᴅɪᴇʀ &n%player_name% &fPrefix'
+      - ''
+      - '&eღ &6&lCLICK TO BUY &fღ'
+    left_click_commands:
+      - '[refresh]'
+    right_click_commands:
+      - '[refresh]'
+  'Rank7':
+    update: true
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWQ3OThhNDM1NDY5Y2ViMjIyNWMzZDA5MDY3YzFlODYyNTVkMjM3NTMzZTU4ZGViZjRjZThiOGY5NWQyZWIxYyJ9fX0='
+    slot: 15
+    priority: 2
+    hide_attributes: true
+    display_name: '&#941CFF&l☠ &#821ABB&lᴏ&#8A1BBE&lᴍ&#931DC2&lɴ&#9B1EC5&lɪ &#A320C9&lᴄ&#AC21CC&lᴇ&#B423D0&lʟ&#BC24D3&lᴇ&#C525D6&lꜱ&#CD27DA&lᴛ&#D528DD&lɪ&#DE2AE1&lᴀ&#E62BE4&lʟ'
+    lore:
+      - ''
+      - '&#941CFF&l✣ &#821ABB&lPerk Commands'
+      - '&#8A1BBE&l₪ &#931DC2&lAccess to &#9B1EC5&l/nick &#A320C9&lCommand'
+      - '&#AC21CC&l₪ &#B423D0&lAccess to &#BC24D3&l/back &#C525D6&lCommand'
+      - '&#CD27DA&l₪ &#D528DD&lAccess to &#DE2AE1&l/craft &#E62BE4&lCommand'
+      - '&#941CFF&l₪ &#821ABB&lAccess to &#8A1BBE&l/enderchest &#931DC2&lCommand'
+      - '&#9B1EC5&l₪ &#A320C9&lAccess to &#AC21CC&l/anvil &#B423D0&lCommand'
+      - '&#BC24D3&l₪ &#C525D6&lAccess to &#CD27DA&l/heal &#D528DD&lCommand'
+      - '&#DE2AE1&l₪ &#E62BE4&lAccess to &#941CFF&l/ptime &#821ABB&lCommand'
+      - '&#8A1BBE&l₪ &#931DC2&lAccess to &#9B1EC5&l/feed &#A320C9&lCommand'
+      - '&#AC21CC&l₪ &#B423D0&lAccess to &#BC24D3&l/nearby &#C525D6&lCommand'
+      - ''
+      - '&#CD27DA&l✣ &#D528DD&lPerk Rewards'
+      - '&#DE2AE1&l₪ &#E62BE4&lSet Up to &#941CFF&l10k IGN MONEY'
+      - '&#821ABB&l₪ &#8A1BBE&lSet Up to &#931DC2&l1k Mob Coins'
+      - '&#9B1EC5&l₪ &#A320C9&lSet Up to &#AC21CC&l3x 64x64 ProtectionStone'
+      - '&#B423D0&l₪ &#BC24D3&lSet Up to &#C525D6&l30x Homes'
+      - '&#CD27DA&l₪ &#D528DD&l1.4x &#DE2AE1&l1x Omni Crate Keys'
+      - '&#E62BE4&l₪ &#941CFF&l1.4x &#821ABB&l2x Legendary Crate Keys'
+      - '&#8A1BBE&l₪ &#931DC2&l1.4x &#9B1EC5&l5x Rare Crate Keys'
+      - '&#A320C9&l₪ &#AC21CC&l1.4x &#B423D0&l2x Money Crate Keys'
+      - '&#BC24D3&l₪ &#C525D6&l1.4x &#CD27DA&l2x Spawner Crate Keys'
+      - '&#D528DD&l₪ &#DE2AE1&l1.4x &#E62BE4&l1x every minion'
+      - ''
+      - '&#941CFF&l✣ &#821ABB&lPerks Stuff'
+      - '&#8A1BBE&l₪ &#931DC2&lElite &#9B1EC5&lKit Access'
+      - '&#A320C9&l₪ &#941CFF&l☠ &#821ABB&lᴏ&#8A1BBE&lᴍ&#931DC2&lɴ&#9B1EC5&lɪ &#A320C9&lᴄ&#AC21CC&lᴇ&#B423D0&lʟ&#BC24D3&lᴇ&#C525D6&lꜱ&#CD27DA&lᴛ&#D528DD&lɪ&#DE2AE1&lᴀ&#E62BE4&lʟ &n%player_name% &fPrefix'
+      - ''
+      - '&#CD27DA&lღ &#D528DD&lCLICK TO BUY &#DE2AE1&lღ'
+    left_click_commands:
+      - '[refresh]'
+    right_click_commands:
+      - '[refresh]'

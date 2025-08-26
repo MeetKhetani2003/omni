@@ -1,0 +1,34 @@
+default:
+  expression: multiplier * ((sqrt(level)*500)+80)*(1.28^(sqrt(level))) + base
+  multiplier: 4.0
+  base: 700.0
+
+skills:
+  archery:
+    expression: multiplier * ((sqrt(level)*500)+80)*(1.28^(sqrt(level))) + base
+    multiplier: 5.5
+    base: 700.0
+
+  fighting:
+    expression: multiplier * ((sqrt(level)*500)+80)*(1.28^(sqrt(level))) + base
+    multiplier: 5.5
+    base: 700.0
+
+  mining:
+    expression: multiplier * ((sqrt(level)*500)+80)*(1.28^(sqrt(level))) + base
+    multiplier: 5.0
+    base: 700.0
+
+  excavation:
+    expression: multiplier * ((sqrt(level)*500)+80)*(1.28^(sqrt(level))) + base
+    multiplier: 4.5
+    base: 700.0
+
+  alchemy:
+    expression: multiplier * ((sqrt(level)*500)+80)*(1.28^(sqrt(level))) + base
+    multiplier: 5.0
+    base: 700.0
+  enchanting:
+    expression: multiplier * ((sqrt(level)*500)+80)*(1.28^(sqrt(level))) + base
+    multiplier: 5.2
+    base: 700.0

@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 5000
+    block: NETHER_BRICKS
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #17"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 5,000 Nether bricks "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 109,677.42 ⛃ "
+    - " &#FFEEA9 • 30 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/5,000 Nether bricks mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 109,677.42"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Mine 5,000 Nether bricks."
+  progress: " &8- &f{quest:progress}&7/5,000 Nether bricks mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/5,000 Nether bricks mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner16"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 17

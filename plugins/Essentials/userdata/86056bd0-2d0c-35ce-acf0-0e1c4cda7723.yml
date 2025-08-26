@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 171.61.15.136
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755357859081
+  login: 1755357800876
+money: '0'
+last-account-name: ttrtndfmnygn
+lastlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: -9.220410843185162
+  y: 70.0
+  z: -38.8319375000711
+  yaw: -25.11248779296875
+  pitch: 80.77568817138672
+logoutlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 81.38782802617811
+  y: 83.5
+  z: 92.18825702621548
+  yaw: -28.28057861328125
+  pitch: 1.4973104000091553

@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 110.235.239.222
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755356819780
+  login: 1755356000626
+money: '0'
+last-account-name: SenpaiSpider
+logoutlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 67.0434368889708
+  y: 83.0
+  z: 96.45405012390128
+  yaw: 90.09707641601562
+  pitch: -5.67707633972168

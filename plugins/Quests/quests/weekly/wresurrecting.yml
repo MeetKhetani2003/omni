@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "resurrecting"
+    amount: 6
+
+display:
+  name: "&6📖 &f| &eResurrected"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Resurrect 6 times(by totem of undying usage) "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 30,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/6 times resurrected."
+  type: "TOTEM_OF_UNDYING"
+
+rewards:
+  - "eco give {player} 30000"
+
+placeholders:
+  description: "&7Resurrect 6 times(by totem of undying usage)"
+  progress: " &8- &f{quest:progress}&7/6 times resurrected"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/6 times resurrected"
+
+options:
+  category: "weekly"
+  requires:
+    - "wcuring3"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 28

@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "crafting"
+    amount: 250
+    item: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+display:
+  name: "&#CAD315📖 &f| &#E4E978Blacksmith #22"
+  lore-normal:
+    - ""
+    - " &#CAD315📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#E4E978 • &7Craft 250 netherite upgrade "
+    - ""
+    - " &#CAD315🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#E4E978 • 94,623.66 ⛃ "
+    - " &#E4E978 • 30 EXP "
+  lore-started:
+    - ""
+    - " &#CAD315📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#E4E978 • &a{quest:progress}&7/250 crafted netherite upgrade"
+  type: "SMITHING_TABLE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 94,623.66"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Craft 250 netherite upgrade."
+  progress: " &8- &f{quest:progress}&7/250 crafted netherite upgrade"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/250 crafted netherite upgrade"
+
+options:
+  category: "blacksmith"
+  requires:
+    - "blacksmith21"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 22

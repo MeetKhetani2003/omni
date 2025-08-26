@@ -1,0 +1,5 @@
+name: kaaf___gamer
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

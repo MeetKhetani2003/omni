@@ -1,0 +1,9 @@
+[24-01-2025 13:18:56] Plugin Loaded!
+[24-01-2025 13:18:56] Plugin disabling.
+[24-01-2025 16:56:10] Plugin Loaded!
+[24-01-2025 16:56:10] Plugin disabling.
+[24-01-2025 18:12:28] Plugin Loaded!
+[24-01-2025 18:12:28] Plugin disabling.
+[24-01-2025 18:30:31] Plugin Loaded!
+[24-01-2025 18:30:31] notfifteen completed requirement '%vault_eco_balance_fixed% >= 100000' for &e⭐ ʟᴇᴠᴇʟ 1.
+[24-01-2025 18:30:31] Plugin disabling.

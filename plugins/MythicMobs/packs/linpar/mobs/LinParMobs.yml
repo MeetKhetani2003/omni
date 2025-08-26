@@ -1,0 +1,74 @@
+Shadow_Wraith:
+  Type: ZOMBIE
+  Display: '&6༺ &r&e✩ &f| &bꜱʜᴀᴅᴏᴡ ᴡʀᴀɪᴛʜ'
+  Health: 200
+  Damage: 10
+  AIGoalSelectors:
+  - 0 clear
+  - 1 meleeattack
+  - 2 randomstroll
+  AITargetSelectors:
+  - 0 clear
+  - 1 players
+  - 2 attacker
+  Skills:
+    - skill{s=Shadow_teleport} ~onTimer:400
+    - skill{s=Shadow_blindness} ~onTimer:700
+    - skill{s=Shadow_attack} ~onAttack
+  Options: 
+    PreventOtherDrops: true
+    AlwaysShowName: true
+    PreventSunburn: true
+  Drops:
+  - Wraith_Essence 2to5 1
+  Disguise: ghost
+
+
+Lava_Guardian:
+  Type: ZOMBIE
+  Display: '&6༺ &r&e✩ &r&f| &r&6ʟᴀᴠᴀ ɢᴜᴀʀᴅɪᴀɴ'
+  Health: 200
+  Damage: 10
+  AIGoalSelectors:
+  - 0 clear
+  - 1 meleeattack
+  - 2 randomstroll
+  AITargetSelectors:
+  - 0 clear
+  - 1 players
+  - 2 attacker
+  Skills:
+    - skill{s=Lava_attack} ~onAttack
+    - skill{s=Lava_death} ~onDeath
+  Options: 
+    PreventOtherDrops: true
+    AlwaysShowName: true
+    PreventSunburn: true
+  Disguise: lava
+  Drops:
+  - Molten_Core 2to5 1
+
+
+Ice_Serpent:
+  Type: ZOMBIE
+  Display: '&f༺ &r&b✩ &r&f| &r&bɪᴄᴇ ꜱᴇʀᴘᴇɴᴛ'
+  Health: 200
+  Damage: 10
+  AIGoalSelectors:
+  - 0 clear
+  - 1 meleeattack
+  - 2 randomstroll
+  AITargetSelectors:
+  - 0 clear
+  - 1 players
+  - 2 attacker
+  Skills:
+    - skill{s=Ice_attack} ~onAttack
+    - skill{s=Ice_knock} ~onTimer:400
+  Options: 
+    PreventOtherDrops: true
+    AlwaysShowName: true
+    PreventSunburn: true
+  Disguise: ice
+  Drops:
+  - Frozen_Fang 2to5 1

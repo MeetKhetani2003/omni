@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "smithing"
+    amount: 100
+    mode: trim
+display:
+  name: "&#CAD315📖 &f| &#E4E978Blacksmith #27"
+  lore-normal:
+    - ""
+    - " &#CAD315📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#E4E978 • &7Apply 100 Armor Trims "
+    - ""
+    - " &#CAD315🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#E4E978 • 116,129.03 ⛃ "
+    - " &#E4E978 • 15 EXP "
+  lore-started:
+    - ""
+    - " &#CAD315📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#E4E978 • &a{quest:progress}&7/100 applied armor trims"
+  type: "SMITHING_TABLE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 116,129.03"
+  - "xp give {player} 15l"
+
+placeholders:
+  description: "&7Apply 100 Armor Trims."
+  progress: " &8- &f{quest:progress}&7/100 applied armor trims"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/100 applied armor trims"
+
+options:
+  category: "blacksmith"
+  requires:
+    - "blacksmith26"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 27

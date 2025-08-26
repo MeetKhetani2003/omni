@@ -1,0 +1,46 @@
+tasks:
+  mision:
+    type: "walking"
+    distance: 5000
+    worlds: 
+     - "world_nether"
+
+display:
+  name: "&2📖 &f| &aHellwalker"
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Walk 5000 blocks in the nether. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a1,000 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{mision:progress}&7/5000 blocks walked"
+  type: "GOLDEN_BOOTS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+
+rewards:
+  - "eco give {player} 1000"
+
+# These placeholders are accessible using PlaceholderAPI, for example %quests_tracked_p:description%
+# They are useful for putting information about the players tracked quest on a scoreboard
+# You may want to keep the names of them the same for ALL quests for this use-case
+placeholders:
+  description: "&7Walk 5000 blocks in the nether."
+  progress: " &8- &f{mision:progress}&7/5000 blocks walked"
+
+# Progress placeholders are used exclusively for the bossbar and actionbar.
+# Use the name of the task, or '*' for all tasks.
+progress-placeholders:
+  '*': "&f{mision:progress}&7/5000 blocks walked"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 2

@@ -1,0 +1,14 @@
+location: Spawn:88.519:86.532:103.546
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&#FB0000&lS&#F31A00&lE&#EA3300&lR&#E24D01&lV&#D96601&lE&#D18001&lR &#C99901&lR&#C0B301&lU&#B8CC02&lL&#AFE602&lE&#A7FF02&lS'
+    height: 0.3
+  - content: '&a➡ &fᴄʟɪᴄᴋ ɴᴘᴄ &a⬅'
+    height: 0.3
+  actions: {}

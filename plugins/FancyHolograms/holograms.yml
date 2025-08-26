@@ -1,0 +1,123 @@
+version: 2 # DO NOT CHANGE
+holograms:
+  comingsoon:
+    type: TEXT
+    location:
+      world: Spawn
+      x: 22.571428298950195
+      y: 92.60426330566406
+      z: 46.58806228637695
+      yaw: -47.642963
+      pitch: 10.751364
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 13.0
+    scale_y: 13.0
+    scale_z: 13.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f&lᴄᴏᴍɪɴɢ ꜱᴏᴏɴ....'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: fixed
+  customitems:
+    type: TEXT
+    location:
+      world: Spawn
+      x: 22.36878204345703
+      y: 90.99665832519531
+      z: 46.31916809082031
+      yaw: -47.0
+      pitch: 7.0
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 7.0
+    scale_y: 7.0
+    scale_z: 7.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#CB2AFBᴄ&#D03DFBᴜ&#D451FCꜱ&#D964FCᴛ&#DE77FCᴏ&#E38BFDᴍ &#E79EFDɪ&#ECB2FEᴛ&#F1C5FEᴇ&#F6D8FEᴍ&#FAECFFꜱ
+      &#FFFFFF☄'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: fixed
+  blackmarket:
+    type: TEXT
+    location:
+      world: Spawn
+      x: 22.393396377563477
+      y: 89.30780792236328
+      z: 47.09150314331055
+      yaw: -47.0
+      pitch: 6.128343
+    visibility_distance: 70
+    visibility: ALL
+    persistent: true
+    scale_x: 4.0
+    scale_y: 4.0
+    scale_z: 4.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&#000000↓ &#2B0000ʙ&#550000ʟ&#800000ᴀ&#AA0000ᴄ&#D50000ᴋ &#FF0000ᴍ&#D50000ᴀ&#AA0000ʀ&#800000ᴋ&#550000ᴇ&#2B0000ᴛ
+      &#000000↓'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: fixed
+  citywelcome:
+    type: TEXT
+    location:
+      world: City
+      x: -3.837965250015259
+      y: -54.69575881958008
+      z: 0.5113203525543213
+      yaw: -90.0
+      pitch: 2.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&6&l🏙 Welcome to &e&lOMNI City 🏙'
+    - '&#1995FBT&#1F99FBh&#259DFBe &#2BA1FCc&#31A6FCi&#37AAFCt&#3DAEFCy &#43B2FCt&#49B6FCh&#4FBAFDa&#55BEFDt
+      &#5CC3FDn&#62C7FDe&#68CBFDv&#6ECFFEe&#74D3FEr &#7AD7FEs&#80DBFEl&#86DFFEe&#8CE4FEe&#92E8FFp&#98ECFFs
+      &#9EF0FF!'
+    - '&#B9FB16S&#BBFB22h&#BDFC2Eo&#BFFC39p&#C2FC45s &#C4FC51| &#C6FD5DJ&#C8FD69o&#CAFD75b&#CCFD80s
+      &#CEFE8C| &#D0FE98E&#D3FEA4v&#D5FEB0e&#D7FFBBn&#D9FFC7t&#DBFFD3s'
+    - '&#6325FBE&#6826FBx&#6C27FBp&#7127FCl&#7628FCo&#7A29FCr&#7F2AFCe&#842AFC, &#882BFDt&#8D2CFDr&#922DFDa&#962DFDd&#9B2EFDe&#A02FFD,
+      &#A430FEa&#A930FEn&#AE31FEd &#B232FEm&#B733FEo&#BC33FFr&#C034FFe &#C535FF!'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: fixed

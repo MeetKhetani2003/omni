@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "fishing"
+    amount: 900
+    item: PUFFERFISH
+display:
+  name: "&#FF4646📖 &f| &#FF8585Fisherman #25"
+  lore-normal:
+    - ""
+    - " &#FF4646📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FF8585 • &7Catch 900 Pufferfish "
+    - ""
+    - " &#FF4646🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FF8585 • 215,053.76 ⛃ "
+    - " &#FF8585 • 45 EXP "
+  lore-started:
+    - ""
+    - " &#FF4646📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FF8585 • &a{quest:progress}&7/900 Pufferfish caught"
+  type: "fishing_rod"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 215,053.76"
+  - "xp give {player} 45l"
+
+placeholders:
+  description: "&7Catch 900 Pufferfish."
+  progress: " &8- &f{quest:progress}&7/900 Pufferfish caught"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/900 Pufferfish caught"
+
+options:
+  category: "fisherman"
+  requires:
+    - "fisherman24"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 25

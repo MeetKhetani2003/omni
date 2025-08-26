@@ -1,0 +1,202 @@
+panels:
+  enchants:
+    perm: default
+    rows: 3
+    title: '&0☀ | ᴇɴᴄʜᴀɴᴛᴍᴇɴᴛꜱ'
+    empty: BLACK_STAINED_GLASS_PANE
+    panelType:
+    - static
+    commands: 
+    - enchants
+    item:
+      '4':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTk4ODQxOWRkNWIzODZmNjk4YTk2OTEzZGIxZDk3YzI0MThlMTZkNDE2ZDdmNDM5ZDQ4YWNkNDFlM2E0MzZjZSJ9fX0=
+        stack: 1
+        name: '&e📖 &f| &6Bookshelf &f| &e📖'
+        lore:
+        - ""
+        - " &e• &fList of all the enchantments   "  
+        - "      &fthat can be obtained &e• "  
+        - ""
+        - ' &6       → Click to open ←'
+        commands:
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'sudo= eenchants list'
+      '10':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RjOTg1YTdhNjhjNTc0ZjY4M2MwYjg1OTUyMWZlYjNmYzNkMmZmYTA1ZmEwOWRiMGJhZTQ0YjhhYzI5YjM4NSJ9fX0=
+        stack: 1
+        name: "&2📖 &f| &aBuy x1 random book"
+        lore:
+        - ''
+        - ' &2• &7You will receive x1 random book &2• '
+        - ''
+        - ' &2• &aInformation:'
+        - ''
+        - ' &2• &fTier: #54ed39☂ Common  '
+        - ' &2• &fLevel: &e1-10 '
+        - ' &2• &fPrice: &65,000 ᴍᴏʙᴄᴏɪɴꜱ 💎 '
+        - ''
+        - ' #F6431B[!] You don''t have enough mobcoins'
+        - ''
+        has0: 
+          value0: '%iridiummobcoins_player_mobcoins% ISGREATER' 
+          compare0: '5000'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RjOTg1YTdhNjhjNTc0ZjY4M2MwYjg1OTUyMWZlYjNmYzNkMmZmYTA1ZmEwOWRiMGJhZTQ0YjhhYzI5YjM4NSJ9fX0=
+          name: "&2📖 &f| &aBuy x1 random book"
+          lore:
+          - ''
+          - ' &2• &7You will receive x1 random book &2• '
+          - ''
+          - ' &2• &aInformation:'
+          - ''
+          - ' &2• &fTier: #54ed39☂ Common  '
+          - ' &2• &fLevel: &e1-10 '
+          - ' &2• &fPrice: &65,000 ᴍᴏʙᴄᴏɪɴꜱ 💎 '
+          - ''
+          - ' #54ed39→ ᴄʟɪᴄᴋ ᴛᴏ ʙᴜʏ ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'console= mc remove %player_name% 5000'
+          - 'console= eenchants raritybook common -1 %player_name%'
+          - 'msg= &r'
+          - 'msg= &r            #ED6B17¡Congrats #ED9F17%player_name%#ED6B17!'
+          - 'msg= &r#FBA140 You have bought an enchanted book. &f(Common)'
+          - 'msg= &r'
+          - 'cpc'
+
+
+
+
+      '12':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RjOTg1YTdhNjhjNTc0ZjY4M2MwYjg1OTUyMWZlYjNmYzNkMmZmYTA1ZmEwOWRiMGJhZTQ0YjhhYzI5YjM4NSJ9fX0=
+        stack: 1
+        name: "&3📖 &f| &bBuy x1 random book"
+        lore:
+        - ''
+        - ' &3• &7You will receive x1 random book &3• '
+        - ''
+        - ' &3• &bInformation:'
+        - ''
+        - ' &3• &fTier: #39edbc☄ Uncommon  '
+        - ' &3• &fLevel: &a1-10 '
+        - ' &3• &fPrice: &b10,000 ᴍᴏʙᴄᴏɪɴꜱ 💎 '
+        - ''
+        - ' #F6431B[!] You don''t have enough mobcoins'
+        - ''
+        has0: 
+          value0: '%iridiummobcoins_player_mobcoins% ISGREATER' 
+          compare0: '10000'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RjOTg1YTdhNjhjNTc0ZjY4M2MwYjg1OTUyMWZlYjNmYzNkMmZmYTA1ZmEwOWRiMGJhZTQ0YjhhYzI5YjM4NSJ9fX0=
+          name: "&3📖 &f| &bBuy x1 random book"
+          lore:
+          - ''
+          - ' &3• &7You will receive x1 random book &3• '
+          - ''
+          - ' &3• &bInformation:'
+          - ''
+          - ' &3• &fTier: #39edbc☄ Uncommon  '
+          - ' &3• &fLevel: &a1-10 '
+          - ' &3• &fPrice: &b10,000 ᴍᴏʙᴄᴏɪɴꜱ 💎 '
+          - ''
+          - ' &b→ ᴄʟɪᴄᴋ ᴛᴏ ʙᴜʏ ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'console= mc remove %player_name% 10000'
+          - 'console= eenchants raritybook uncommon -1 %player_name%'
+          - 'msg= &r'
+          - 'msg= &r            #ED6B17¡Congrats #ED9F17%player_name%#ED6B17!'
+          - 'msg= &r#FBA140 You have bought an enchanted book. &f(Uncommon)'
+          - 'msg= &r'
+          - 'cpc'
+
+
+
+
+
+      '14':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RjOTg1YTdhNjhjNTc0ZjY4M2MwYjg1OTUyMWZlYjNmYzNkMmZmYTA1ZmEwOWRiMGJhZTQ0YjhhYzI5YjM4NSJ9fX0=
+        stack: 1
+        name: "&6📖 &f| &eBuy x1 random book"
+        lore:
+        - ''
+        - ' &e• &7You will receive x1 random book &e• '
+        - ''
+        - ' &6• &eInformation:'
+        - ''
+        - ' &6• &fTier: #edc739⚜ Rare  '
+        - ' &6• &fLevel: &e1-10 '
+        - ' &6• &fPrice: &615,000 ᴍᴏʙᴄᴏɪɴꜱ 💎 '
+        - ''
+        - ' #F6431B[!] You don''t have enough mobcoins'
+        - ''
+        has0: 
+          value0: '%iridiummobcoins_player_mobcoins% ISGREATER' 
+          compare0: '15000'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RjOTg1YTdhNjhjNTc0ZjY4M2MwYjg1OTUyMWZlYjNmYzNkMmZmYTA1ZmEwOWRiMGJhZTQ0YjhhYzI5YjM4NSJ9fX0=
+          name: "&6📖 &f| &eBuy x1 random book"
+          lore:
+          - ''
+          - ' &e• &7You will receive x1 random book &e• '
+          - ''
+          - ' &6• &eInformation:'
+          - ''
+          - ' &6• &fTier: #edc739⚜ Rare  '
+          - ' &6• &fLevel: &e1-10 '
+          - ' &6• &fPrice: &615,000 ᴍᴏʙᴄᴏɪɴꜱ 💎 '
+          - ''
+          - ' &e→ ᴄʟɪᴄᴋ ᴛᴏ ʙᴜʏ ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'console= mc remove %player_name% 15000'
+          - 'console= eenchants raritybook rare -1 %player_name%'
+          - 'msg= &r'
+          - 'msg= &r            #ED6B17¡Congrats #ED9F17%player_name%#ED6B17!'
+          - 'msg= &r#FBA140 You have bought an enchanted book. &f(Rare)'
+          - 'msg= &r'
+          - 'cpc'
+
+      '16':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RjOTg1YTdhNjhjNTc0ZjY4M2MwYjg1OTUyMWZlYjNmYzNkMmZmYTA1ZmEwOWRiMGJhZTQ0YjhhYzI5YjM4NSJ9fX0=
+        stack: 1
+        name: "&b📖 &f| &3Buy x1 random book"
+        lore:
+        - ''
+        - ' &b• &7You will receive x1 random book &b• '
+        - ''
+        - ' &b• &3Information:'
+        - ''
+        - ' &b• &fTier: #39e5ed⚛ Very Rare  '
+        - ' &b• &fLevel: &a1-10 '
+        - ' &b• &fPrice: &320,000 ᴍᴏʙᴄᴏɪɴꜱ 💎 '
+        - ''
+        - ' #F6431B[!] You don''t have enough mobcoins'
+        - ''
+        has0: 
+          value0: '%iridiummobcoins_player_mobcoins% ISGREATER' 
+          compare0: '20000'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RjOTg1YTdhNjhjNTc0ZjY4M2MwYjg1OTUyMWZlYjNmYzNkMmZmYTA1ZmEwOWRiMGJhZTQ0YjhhYzI5YjM4NSJ9fX0=
+          name: "&b📖 &f| &3Buy x1 random book"
+          lore:
+          - ''
+          - ' &b• &7You will receive x1 random book &b• '
+          - ''
+          - ' &b• &3Information:'
+          - ''
+          - ' &b• &fTier: #39e5ed⚛ Very Rare  '
+          - ' &b• &fLevel: &a1-10 '
+          - ' &b• &fPrice: &320,000 ᴍᴏʙᴄᴏɪɴꜱ 💎 '
+          - ''
+          - ' &3→ ᴄʟɪᴄᴋ ᴛᴏ ʙᴜʏ ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'console= mc remove %player_name% 20000'
+          - 'console= eenchants raritybook very_rare -1 %player_name% '
+          - 'msg= &r'
+          - 'msg= &r            #ED6B17¡Congrats #ED9F17%player_name%#ED6B17!'
+          - 'msg= &r#FBA140 You have bought an enchanted book. &f(Very Rare)'
+          - 'msg= &r'
+          - 'cpc'

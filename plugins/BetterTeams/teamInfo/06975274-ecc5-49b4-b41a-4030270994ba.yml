@@ -1,0 +1,14 @@
+name: SoulSecurity
+description: ''
+open: false
+pvp: false
+home: ''
+color: '4'
+chests: []
+players:
+- 566a5146-32b1-3a25-93cb-d58cdc6180e6,OWNER
+level: 1
+tag: ''
+warps:
+- BigFarm;world:4385.699999988079:71.0:-5077.070497315121:63.299805:-7.08489
+score: 0

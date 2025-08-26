@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 64
+    mob: CREEPER
+
+display:
+  name: "&2📖 &f| &aHunter #2 "
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Hunt 64 creepers "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a5,500 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{quest:progress}&7/64 creepers hunted"
+  type: "GOLDEN_SWORD"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 5500"
+
+placeholders:
+  description: "&7Hunt 64 creepers"
+  progress: " &8- &f{quest:progress}&7/64 creepers hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 creepers hunted"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 26

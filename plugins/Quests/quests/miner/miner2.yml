@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 600
+    block: ANDESITE
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #2"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 600 andesite "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 12,903.23 ⛃ "
+    - " &#FFEEA9 • 15 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/600 andesite mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 12,903.23"
+  - "xp give {player} 15l"
+
+placeholders:
+  description: "&7Mine 500 andesite."
+  progress: " &8- &f{quest:progress}&7/600 andesite mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/600 andesite mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 2

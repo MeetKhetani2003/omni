@@ -1,0 +1,50 @@
+location: Spawn:35.525:87.000:71.450
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: ' &#FDE49E🗡 &#FEB941&lᴛᴏᴘ &f| &#FEB941&lᴋɪʟʟꜱ &#FDE49E🗡'
+    height: 0.5
+  - content: '&#FEB941⭐ %ajlb_lb_statistic_player_kills_1_alltime_name% &a→ &6%ajlb_lb_statistic_player_kills_1_alltime_value%
+      🗡'
+    height: 0.3
+  - content: '&#FDE49E#2 &f%ajlb_lb_statistic_player_kills_2_alltime_name% &a→ &#FDE49E%ajlb_lb_statistic_player_kills_2_alltime_value%
+      🗡'
+    height: 0.3
+  - content: '&#FDE49E#3 &f%ajlb_lb_statistic_player_kills_3_alltime_name% &a→ &#FDE49E%ajlb_lb_statistic_player_kills_3_alltime_value%
+      🗡'
+    height: 0.3
+  - content: '&#FDE49E#4 &f%ajlb_lb_statistic_player_kills_4_alltime_name% &a→ &#FDE49E%ajlb_lb_statistic_player_kills_4_alltime_value%
+      🗡'
+    height: 0.3
+  - content: '&#FDE49E#5 &f%ajlb_lb_statistic_player_kills_5_alltime_name% &a→ &#FDE49E%ajlb_lb_statistic_player_kills_5_alltime_value%
+      🗡'
+    height: 0.3
+  - content: '&#FDE49E#6 &f%ajlb_lb_statistic_player_kills_6_alltime_name% &a→ &#FDE49E%ajlb_lb_statistic_player_kills_6_alltime_value%
+      🗡'
+    height: 0.3
+  - content: '&#FDE49E#7 &f%ajlb_lb_statistic_player_kills_7_alltime_name% &a→ &#FDE49E%ajlb_lb_statistic_player_kills_7_alltime_value%
+      🗡'
+    height: 0.3
+  - content: '&#FDE49E#8 &f%ajlb_lb_statistic_player_kills_8_alltime_name% &a→ &#FDE49E%ajlb_lb_statistic_player_kills_8_alltime_value%
+      🗡'
+    height: 0.3
+  - content: '&#FDE49E#9 &f%ajlb_lb_statistic_player_kills_9_alltime_name% &a→ &#FDE49E%ajlb_lb_statistic_player_kills_9_alltime_value%
+      🗡'
+    height: 0.3
+  - content: '&#FDE49E#10 &f%ajlb_lb_statistic_player_kills_10_alltime_name% &a→ &#FDE49E%ajlb_lb_statistic_player_kills_10_alltime_value%
+      🗡'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&#FEB941• ʏᴏᴜʀ ᴘᴏꜱɪᴛɪᴏɴ:'
+    height: 0.3
+  - content: '&#FDE49E#%ajlb_position_statistic_player_kills_alltime% &f%player_name%
+      &a→ &#FDE49E%ajlb_value_statistic_player_kills_alltime% 🗡'
+    height: 0.3
+  actions: {}
+

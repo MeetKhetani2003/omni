@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "crafting"
+    amount: 100
+    item: NETHERITE_INGOT
+display:
+  name: "&#CAD315📖 &f| &#E4E978Blacksmith #17"
+  lore-normal:
+    - ""
+    - " &#CAD315📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#E4E978 • &7Craft 100 netherite ingot "
+    - ""
+    - " &#CAD315🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#E4E978 • 73,118.28 ⛃ "
+    - " &#E4E978 • 25 EXP "
+  lore-started:
+    - ""
+    - " &#CAD315📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#E4E978 • &a{quest:progress}&7/100 crafted netherite ingot"
+  type: "SMITHING_TABLE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 73,118.28"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Craft 100 netherite ingot."
+  progress: " &8- &f{quest:progress}&7/100 crafted netherite ingot"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/100 crafted netherite ingot"
+
+options:
+  category: "blacksmith"
+  requires:
+    - "blacksmith16"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 17

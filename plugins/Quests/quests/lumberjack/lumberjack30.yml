@@ -1,0 +1,45 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 1100
+    block: WARPED_STEM
+display:
+  name: "&#AACB73📖 &f| &#CDE990Lumberjack #30"
+  lore-normal:
+    - ""
+    - " &#AACB73📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#CDE990 • &7Chop 1100 warped stem "
+    - ""
+    - " &#AACB73🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#CDE990 • 129,032.26 ⛃ "
+    - " &#CDE990 • 50 EXP "
+    - " &#CDE990 • Badge "
+  lore-started:
+    - ""
+    - " &#AACB73📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#CDE990 • &a{quest:progress}&7/1100 warped stem chopped"
+  type: "IRON_AXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 129,032.26"
+  - "xp give {player} 50l"
+  - "lp user {player} permission set lumberjack.badge.unlocked true"
+
+
+placeholders:
+  description: "&7Chop 1100 warped stem."
+  progress: " &8- &f{quest:progress}&7/1100 warped stem chopped"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/1100 warped stem chopped"
+
+options:
+  category: "lumberjack"
+  requires:
+    - "lumberjack29"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 30

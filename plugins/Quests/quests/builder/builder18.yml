@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 5000
+    block: YELLOW_TERRACOTTA
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #18"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 5,000 Yellow terracotta "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 116,129.03 ⛃ "
+    - " &#A0DEFF • 25 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/5,000 Yellow terracotta placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 116,129.03"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Place 5,000 Yellow terracotta."
+  progress: " &8- &f{quest:progress}&7/5,000 Yellow terracotta placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/5,000 Yellow terracotta placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder17"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 18

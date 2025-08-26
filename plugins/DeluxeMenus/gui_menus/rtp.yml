@@ -1,0 +1,353 @@
+menu_title: "       &#3F3F3F&lʀᴀɴᴅᴏᴍ ᴛᴇʟᴇᴘᴏʀᴛ"
+open_command:
+- rtp
+size: 44
+update_interval: 1
+items:
+  'gray0':
+    material: black_stained_glass_pane
+    slot: 0
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray1':
+    material: black_stained_glass_pane
+    slot: 1
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray2':
+    material: black_stained_glass_pane
+    slot: 2
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray3':
+    material: black_stained_glass_pane
+    slot: 3
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray4':
+    material: black_stained_glass_pane
+    slot: 4
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray5':
+    material: black_stained_glass_pane
+    slot: 5
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray6':
+    material: black_stained_glass_pane
+    slot: 6
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray7':
+    material: black_stained_glass_pane
+    slot: 7
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray8':
+    material: black_stained_glass_pane
+    slot: 8
+    display_name: ''
+    lore: 
+    - '&r'
+
+    
+    
+  'red1':
+    material: red_stained_glass_pane
+    slot: 9
+    display_name: ''
+    lore: 
+    - '&r'
+  'red2':
+    material: red_stained_glass_pane
+    slot: 10
+    display_name: ''
+    lore: 
+    - '&r'
+  'red3':
+    material: red_stained_glass_pane
+    slot: 11
+    display_name: ''
+    lore: 
+    - '&r'
+    
+  'lime1':
+    material: lime_stained_glass_pane
+    slot: 12
+    display_name: ''
+    lore: 
+    - '&r'
+  'lime2':
+    material: lime_stained_glass_pane
+    slot: 13
+    display_name: ''
+    lore: 
+    - '&r'
+  'lime3':
+    material: lime_stained_glass_pane
+    slot: 14
+    display_name: ''
+    lore: 
+    - '&r'
+   
+  'magenta1':
+    material: magenta_stained_glass_pane
+    slot: 15
+    display_name: ''
+    lore: 
+    - '&r'
+  'magenta2':
+    material: magenta_stained_glass_pane
+    slot: 16
+    display_name: ''
+    lore: 
+    - '&r'
+  'magenta3':
+    material: magenta_stained_glass_pane
+    slot: 17
+    display_name: ''
+    lore: 
+    - '&r'
+    
+    
+  'na-west-overworld':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2JmN2E3NGFjZmFjZTMwYWQ5NjY1MjdmMDY5YTZiMzMzNWFjOTk2NTI3M2ViYzFlMDQ2ZTRmZDk5ZTBkZjNmYyJ9fX0=
+    slot: 22
+    display_name: '&#00F986&lWORLD'
+    update: true
+    lore: 
+    - '&7INFORMATION'
+    - ''
+    - '&a&lCLICK TO RTP IN OVERWORLD'
+    - ''
+    - '&2➜ &fWorld Border: &7 20k x 20k'
+    - '&2➜ &fDifficulty: &aHard'
+    - '&2➜ &fPvP Status: &2On'
+    - ''
+    - '&eCLICK TO TELEPORT'
+    click_commands:
+    - '[close]'
+    - '[player] betterrtp world world'
+    - '[sound] UI_BUTTON_CLICK'
+  'nether':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWRkZWY1Yzc1OTVmZTg1NGIzOTQ2ZTc3MjBlZjgxYTBiN2FhYjgyYzYxNWY2ZGZlYjIwNTJiNzY1ZjU1MDg3ZSJ9fX0=
+    slot: 19
+    display_name: '&#FB0808&lNETHER'
+    update: true
+    lore: 
+    - '&7INFORMATION'
+    - ''
+    - '&c&lCLICK TO RTP IN NETHER'
+    - ''
+    - '&4➜ &fWorld Border: &7 20k x 20k'
+    - '&4➜ &fDifficulty: &cHard'
+    - '&4➜ &fPvP Status: &cOn'
+    - ''
+    - '&eCLICK TO TELEPORT'
+    click_commands:
+    - '[close]'
+    - '[player] betterrtp world world_nether '
+    - '[sound] UI_BUTTON_CLICK'
+  'end':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWVlYjE0M2Y2MmRlOWZhNjMzMjBjNjQ3MjMzOGUzNDM5ODM0OTIwMmIzZDg5MzNhN2RkMDJmYzYyM2QxYmQyOCJ9fX0=
+    slot: 25
+    display_name: '&#8208FB&d&lEND'
+    update: true
+    lore: 
+    - '&7INFORMATION'
+    - ''
+    - '&d&lCLICK TO RTP IN END'
+    - ''
+    - '&5➜ &fWorld Border: &7 20k x 20k'
+    - '&5➜ &fDifficulty: &dHard'
+    - '&5➜ &fPvP Status: &dOn'
+    - ''
+    - '&eCLICK TO TELEPORT'
+    click_commands:
+    - '[close]'
+    - '[message] &c&lClosed'
+    - '[sound] UI_BUTTON_CLICK'
+    
+    
+    
+  'red4':
+    material: red_stained_glass_pane
+    slot: 27
+    display_name: ''
+    lore: 
+    - '&r'
+  'red5':
+    material: red_stained_glass_pane
+    slot: 28
+    display_name: ''
+    lore: 
+    - '&r'
+  'red6':
+    material: red_stained_glass_pane
+    slot: 29
+    display_name: ''
+    lore: 
+    - '&r'
+    
+  'lime6':
+    material: lime_stained_glass_pane
+    slot: 30
+    display_name: ''
+    lore: 
+    - '&r'
+  'lime5':
+    material: lime_stained_glass_pane
+    slot: 31
+    display_name: ''
+    lore: 
+    - '&r'
+  'lime4':
+    material: lime_stained_glass_pane
+    slot: 32
+    display_name: ''
+    lore: 
+    - '&r'
+   
+  'magenta4':
+    material: magenta_stained_glass_pane
+    slot: 33
+    display_name: ''
+    lore: 
+    - '&r'
+  'magenta5':
+    material: magenta_stained_glass_pane
+    slot: 34
+    display_name: ''
+    lore: 
+    - '&r'
+  'magenta6':
+    material: magenta_stained_glass_pane
+    slot: 35
+    display_name: ''
+    lore: 
+    - '&r'
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  'gray9':
+    material: black_stained_glass_pane
+    slot: 36
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray10':
+    material: black_stained_glass_pane
+    slot: 37
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray11':
+    material: black_stained_glass_pane
+    slot: 38
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray12':
+    material: black_stained_glass_pane
+    slot: 39
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray13':
+    material: black_stained_glass_pane
+    slot: 40
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray14':
+    material: black_stained_glass_pane
+    slot: 41
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray15':
+    material: black_stained_glass_pane
+    slot: 42
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray16':
+    material: black_stained_glass_pane
+    slot: 43
+    display_name: ''
+    lore: 
+    - '&r'
+  'gray17':
+    material: black_stained_glass_pane
+    slot: 44
+    display_name: ''
+    lore: 
+    - '&r'
+
+
+
+
+
+
+
+
+
+
+
+  'red':
+    material: red_stained_glass_pane
+    slot: 18
+    display_name: ''
+    lore: 
+    - '&r'
+  'redl':
+    material: red_stained_glass_pane
+    slot: 20
+    display_name: ''
+    lore: 
+    - '&r'
+
+
+  'lime':
+    material: lime_stained_glass_pane
+    slot: 21
+    display_name: ''
+    lore: 
+    - '&r'
+  'limel':
+    material: lime_stained_glass_pane
+    slot: 23
+    display_name: ''
+    lore: 
+    - '&r'
+
+  'magenta':
+    material: magenta_stained_glass_pane
+    slot: 24
+    display_name: ''
+    lore: 
+    - '&r'
+  'magental':
+    material: magenta_stained_glass_pane
+    slot: 26
+    display_name: ''
+    lore: 
+    - '&r'

@@ -1,0 +1,306 @@
+---
+mobCoinsGUI:
+  size: 54
+  title: "&0☀ | ᴍᴏʙᴄᴏɪɴꜱ"
+  background:
+    filler:
+      material: "WHITE_STAINED_GLASS_PANE"
+      amount: 1
+      displayName: " "
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore: []
+      slot: null
+    items:
+      0:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      1:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      2:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      3:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      4:
+        material: "SUNFLOWER"
+        amount: 1
+        displayName: "&e• &fYou have &6&l%mobcoins%&f MobCoins"
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      5:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      6:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      7:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      8:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      9:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      17:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      18:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      26:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      27:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      35:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      36:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      44:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      45:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      46:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      47:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      48:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      49:
+        material: "BOOK"
+        amount: 1
+        displayName: "&6✉ &lɪɴꜰᴏ"
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore:
+        - "&7 MobCoins can be earned "
+        - "&7 by killing &c&lHOSTILE&7 mobs."
+        - ""
+        - "&6→ Drop Rates"
+        - "&e • &fSpider: &a5%"
+        - "&e • &fZombie: &a7%"
+        - "&e • &fCreeper: &a20%"
+        - "&e • &fCave spider: &a9%"
+        - "&e • &fSkeleton: &a10%"
+        - "&e • &fSlime: &a25%"
+        - "&e • &fWitch: &a30%"
+        - "&e • &fMagma Cube: &a27%"
+        - "&e • &fZombified Piglin: &a23%"
+        - "&e • &fBlaze: &a40%"
+        - "&e • &fWither Skeleton: &a35%"
+        - "&e • &fEnderman: &a35%"
+        - "&e"
+        - "&b You can spend your mobcoins "
+        - "&b in this shop to buy cool items"
+        - "&e"
+        slot: null
+      50:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      51:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      52:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      53:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null
+      54:
+        material: "BLACK_STAINED_GLASS_PANE"
+        amount: 1
+        displayName: " "
+        headData: null
+        headOwner: null
+        headOwnerUUID: null
+        model: null
+        lore: []
+        slot: null

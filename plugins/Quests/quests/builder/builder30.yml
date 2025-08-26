@@ -1,0 +1,44 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 500
+    block: ANDESITE
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #2"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 500 andesite "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 12,903.23 ⛃ "
+    - " &#A0DEFF • 15 EXP "
+    - " &#A0DEFF • Badge "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/500 andesite placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 12,903.23"
+  - "xp give {player} 15l"
+  - "lp user {player} permission set builder.badge.unlocked true"
+
+placeholders:
+  description: "&7Place 500 white wool."
+  progress: " &8- &f{quest:progress}&7/500 andesite placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/500 andesite placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 2

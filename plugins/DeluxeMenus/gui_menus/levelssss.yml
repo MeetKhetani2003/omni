@@ -1,0 +1,66 @@
+open_command: abcd
+args:
+  - target
+args_usage_message: "&x&f&f&0&0&a&e&lEcoSkills&r &8» &7Use /levels <name> to check the levels of a player."
+open_requirement:
+  requirements:
+    existent_player:
+      type: string equals ignorecase
+      input: '%parseother_{{target}}_{player_has_played_before}%'
+      output: "yes"
+      deny_commands:
+      - '[message] &#ff00ae&lEcoSkills&r &8» &r&7Invalid username.'
+    online_player:
+      type: string equals ignorecase
+      input: '%parseother_{{target}}_{player_online}%'
+      output: "yes"
+      deny_commands:
+      - '[message] &#ff00ae&lEcoSkills&r &8» &r&7The specified player is offline.'
+   
+open_commands: 
+  - "[sound] BLOCK_RESPAWN_ANCHOR_CHARGE 10 2"
+size: 27
+menu_title: '                 &8Skills'
+items:
+  'menu_border':
+    material: BLACK_STAINED_GLASS_PANE
+    slots: [0,8,9,17,18,26]
+    display_name: "&f"
+  'skills_general':
+    material: head-{target}
+    slot: 13
+    display_name: "&f&l%parseother_{{target}}_{essentials_nickname}%"
+    lore:
+      - ""
+      - "&#ff00aeTotal Skill Levels: &#EAEAEA%parseother_{{target}}_{ecoskills_total_skill_level}%"
+  'levels_skills':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWQxNWVkNzBlNzIwMDQwYWQ3MzExZTY5MzU5ZGZkZjVlMTE0ZWFkZDJhNGMxZjk3MWE5NTAxMzQxYTQ1MjY0YiJ9fX0=
+    slot: 12
+    display_name: "&#ff00aeSkill Levels"
+    lore:
+      - ""
+      - "&#D81DDEAlchemy &8- &#EAEAEA%parseother_{{target}}_{ecoskills_alchemy}%"
+      - "&#BDBDBDArmory &8- &#EAEAEA%parseother_{{target}}_{ecoskills_armory}%"
+      - "&#EC1B1BCombat &8- &#EAEAEA%parseother_{{target}}_{ecoskills_combat}%"
+      - "&#1B4AECEnchanting &8- &#EAEAEA%parseother_{{target}}_{ecoskills_enchanting}%"
+      - "&#3DED37Exploration &8- &#EAEAEA%parseother_{{target}}_{ecoskills_exploration}%"
+      - "&#EDDA37Farming &8- &#EAEAEA%parseother_{{target}}_{ecoskills_farming}%"
+      - "&#37EDC4Fishing &8- &#EAEAEA%parseother_{{target}}_{ecoskills_fishing}%"
+      - "&#F3972FMining &8- &#EAEAEA%parseother_{{target}}_{ecoskills_mining}%"
+      - "&#7A6143Woodcutting &8- &#EAEAEA%parseother_{{target}}_{ecoskills_woodcutting}%"
+  'levels_stats':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzg3YTMyNjMzMWZlMjdmN2VlMDc0Zjk3NzI3NjA0YzQ5NWY5NWMzNzgxMjEzMDJlODc5ZTFmNDBiYTRkMjBhOCJ9fX0=
+    slot: 14
+    display_name: "&#ff00aeStat Levels"
+    lore:
+      - ""
+      - "&#fcba03⚔ Attack Speed &8- &#EAEAEA%parseother_{{target}}_{ecoskills_attack_speed}%"
+      - "&#f7ff85※ Crit Chance &8- &#EAEAEA%parseother_{{target}}_{ecoskills_crit_chance}%"
+      - "&9☠ Crit Damage &8- &#EAEAEA%parseother_{{target}}_{ecoskills_crit_damage}%"
+      - "&#e884b0🛡 Defense &8- &#EAEAEA%parseother_{{target}}_{ecoskills_defense}%"
+      - "&#6b0000🔥 Ferocity &8- &#EAEAEA%parseother_{{target}}_{ecoskills_ferocity}%"
+      - "&c❤ Health &8- &#EAEAEA%parseother_{{target}}_{ecoskills_health}%"
+      - "&#42f566✦ Speed &8- &#EAEAEA%parseother_{{target}}_{ecoskills_speed}%"
+      - "&#db0000🗡 Strength &8- &#EAEAEA%parseother_{{target}}_{ecoskills_strength}%"
+      - "&#40ffe6✎ Wisdom &8- &#EAEAEA%parseother_{{target}}_{ecoskills_wisdom}%"
+      

@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 5000
+    block: NETHER_BRICKS
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #17"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 5,000 Nether bricks "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 109,677.42 ⛃ "
+    - " &#A0DEFF • 30 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/5,000 Nether bricks placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 109,677.42"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Place 5,000 Nether bricks."
+  progress: " &8- &f{quest:progress}&7/5,000 Nether bricks placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/5,000 Nether bricks placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder16"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 17

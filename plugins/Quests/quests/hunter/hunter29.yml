@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 1450
+    mob: WITHER_SKELETON
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter #29"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 1450 Wither skeletons "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 436,559.14 ⛃ "
+    - " &#9CDBA6 • 65 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/1450 Wither skeletons hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 436,559.14"
+  - "xp give {player} 65l"
+
+placeholders:
+  description: "&7Hunt 1450 Wither skeletons."
+  progress: " &8- &f{quest:progress}&7/1450 Wither skeletons hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/1450 Wither skeletons hunted"
+
+options:
+  category: "hunter"
+  requires:
+    - "hunter28"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 29

@@ -1,0 +1,48 @@
+# #####################################
+# Thanks for using my plugin
+# If you have any issue or suggestions use my Discord : discord.gg/KMB5CXyf7b
+# If you want to support me you can rate my plugin on Spigot website. It's very appreciated :)
+# #####################################
+
+command: Ghomes
+
+gui-homes-title: '&0☀ | ʏᴏᴜʀ ʜᴏᴍᴇꜱ'
+gui-icon-title: '&0☀ | ꜱᴇᴛ ɪᴄᴏɴ ꜰᴏʀ: {home-name}'
+
+# List : https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+default-home-icon: RED_BED
+
+# Two way to sort homes in GUI (creation or alphabetical).
+# By creation date : creation
+# By alphabetical home name : alphabetical
+default-homes-sorting: creation
+
+# Color codes : https://minecraft.fandom.com/wiki/Formatting_codes (You can use & or §)
+# You can now use hex color too : https://rgb.birdflop.com
+left: '&c← ᴘʀᴇᴠɪᴏᴜꜱ ᴘᴀɢᴇ'
+right: '&aɴᴇxᴛ ᴘᴀɢᴇ →'
+close: '&cᴄʟᴏꜱᴇ'
+first-page: '&cYou are on the first page'
+last-page: '&cYou are on the last page'
+
+# The delay in seconds to be teleported (0 = instant teleport)
+teleport-delay: 3
+teleporting-message: Teleporting in
+teleporting-seconds: seconds
+teleporting-second: second
+
+# If empty '' no message sent
+teleport-message: ''
+
+# Represent the title before the lore
+home-name: '&6→ {home}'
+
+# You can use {home} in lore too.
+lore:
+- '&b• &fLocation: &b{location}'
+- '&b• &fWorld: &e{world}'
+- ' '
+- '&a→ &7(&aLeft-Click &7to teleport)'
+- '&e→ &7(&eRight-Click &7to edit icon)'
+
+metrics: true

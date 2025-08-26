@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "farming"
+    amount: 300
+    block: CARROTS
+display:
+  name: "&#C58940📖 &f| &#E5BA73Farmer #2"
+  lore-normal:
+    - ""
+    - " &#C58940📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#E5BA73 • &7Crop 300 carrots "
+    - ""
+    - " &#C58940🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#E5BA73 • 15,053.76 ⛃ "
+    - " &#E5BA73 • 25 EXP "
+  lore-started:
+    - ""
+    - " &#C58940📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#E5BA73 • &a{quest:progress}&7/300 carrots harvested"
+  type: "GOLDEN_HOE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 15,053.76"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Crop 300 carrots."
+  progress: " &8- &f{quest:progress}&7/300 carrots harvested"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/300 carrots harvested"
+
+options:
+  category: "farmer"
+  requires:
+    - "farmer"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 2

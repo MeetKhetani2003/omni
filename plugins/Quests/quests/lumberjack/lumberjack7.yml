@@ -1,0 +1,44 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 700
+    blocks: 
+     - BIRCH_LOG
+     - BIRCH_WOOD
+display:
+  name: "&#AACB73📖 &f| &#CDE990Lumberjack #7"
+  lore-normal:
+    - ""
+    - " &#AACB73📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#CDE990 • &7Chop 700 birch logs "
+    - ""
+    - " &#AACB73🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#CDE990 • 30,107.53 ⛃ "
+    - " &#CDE990 • 25 EXP "
+  lore-started:
+    - ""
+    - " &#AACB73📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#CDE990 • &a{quest:progress}&7/700 birch logs chopped"
+  type: "IRON_AXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 30,107.53"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Chop 700 birch logs."
+  progress: " &8- &f{quest:progress}&7/700 birch logs chopped"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/700 birch logs chopped"
+
+options:
+  category: "lumberjack"
+  requires:
+    - "lumberjack6"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 7

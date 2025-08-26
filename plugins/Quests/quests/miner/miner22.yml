@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 5000
+    block: OBSIDIAN
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #22"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 5,000 Obsidian "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 141,935.48 ⛃ "
+    - " &#FFEEA9 • 30 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/5,000 Obsidian mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 141,935.48"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Mine 5,000 Obsidian."
+  progress: " &8- &f{quest:progress}&7/5,000 Obsidian mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/5,000 Obsidian mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner21"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 22

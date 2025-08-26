@@ -1,0 +1,181 @@
+quest-progress:
+  walking:
+    started: false
+    started-date: 1722456879258
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      mision:
+        completed: false
+  w_taming:
+    started: false
+    started-date: 1721700197869
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  w_dealdamage:
+    started: false
+    started-date: 1721706268144
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  explorer:
+    started: false
+    started-date: 1722130401441
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  glider:
+    started: false
+    started-date: 1722207787819
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  lumberjack:
+    started: false
+    started-date: 1722207782761
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  farmer4:
+    started: false
+    started-date: 1722208991303
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  farmer:
+    started: false
+    started-date: 1722208961611
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  farmer13:
+    started: false
+    started-date: 1722209529692
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  farmer10:
+    started: false
+    started-date: 1722209231701
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  farmer7:
+    started: false
+    started-date: 1722208979505
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  farmer16:
+    started: false
+    started-date: 1722209696586
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  farmer25:
+    started: false
+    started-date: 1722210626273
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  farmer22:
+    started: false
+    started-date: 1722210410713
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  farmer19:
+    started: false
+    started-date: 1722210240616
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  farmer28:
+    started: false
+    started-date: 1722210824427
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  blacksmith:
+    started: false
+    started-date: 0
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  blacksmith30:
+    started: false
+    started-date: 1722283246707
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  dailyfishing:
+    started: false
+    started-date: 1722384011774
+    completed: true
+    completed-before: true
+    completion-date: 1722384011774
+    task-progress:
+      fishing:
+        completed: false
+  dailycrafting:
+    started: false
+    started-date: 1722382988162
+    completed: true
+    completed-before: true
+    completion-date: 1722382988162
+    task-progress:
+      quest:
+        completed: false

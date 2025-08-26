@@ -1,0 +1,33 @@
+open_command:
+- youtube
+- yt
+- YouTube
+- Youtube
+register_command: true
+size: 27
+menu_title: 'ʏᴏᴜᴛᴜʙᴇ ʟɪɴᴋѕ'
+
+items:
+
+  'filler':
+    material: RED_STAINED_GLASS_PANE
+    display_name: "&f"
+    data: 1
+    slots: [0-26]
+    
+  'youtube':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzc2N2VkNzllZGU3YjU4MWRlNGM2YzczMWY1Yjg1OTg5MjRjZjQ1NmU1YTQwNDBlMjdmZGYyNWFjNjAyNTMxZCJ9fX0=
+    data: 1
+    slot: 13
+    display_name: "&c&lѕᴜʙѕᴄʀɪʙᴇ ʏᴏᴜᴛᴜʙᴇ ᴄʜᴀɴɴᴇʟ"
+    lore:
+      - ""
+      - "&f▶ &cѕᴜʙѕᴄʀɪʙᴇ ᴄʜᴀɴɴᴇʟ ꜰᴏʀ ᴍᴏʀᴇ ᴜᴘᴅᴀᴛᴇѕ"
+      - "&for click this for a link in the chat"
+      - ""
+    left_click_commands:
+      - '[message] &f▶ &f&lѕᴜʙѕᴄʀɪʙᴇ ʏᴏᴜᴛᴜʙᴇ ᴄʜᴀɴɴᴇʟ &chttps://www.youtube.com/channel/UCTYcDrPS0YBHyMbkvBhaiAA'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[close]'
+
+ 

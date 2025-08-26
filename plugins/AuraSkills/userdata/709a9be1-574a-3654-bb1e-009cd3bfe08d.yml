@@ -1,0 +1,56 @@
+uuid: 709a9be1-574a-3654-bb1e-009cd3bfe08d
+skills:
+  auraskills/foraging:
+    level: 0
+    xp: 1377.9999999999975
+  auraskills/defense:
+    level: 0
+    xp: 3605.940772294998
+  auraskills/enchanting:
+    level: 0
+    xp: 324.0
+  auraskills/excavation:
+    level: 0
+    xp: 50.500000000000036
+  auraskills/farming:
+    level: 0
+    xp: 2.5
+  auraskills/fighting:
+    level: 0
+    xp: 870.0
+  auraskills/agility:
+    level: 1
+    xp: 1338.5979999999993
+  auraskills/archery:
+    level: 0
+    xp: 418.0
+  auraskills/fishing:
+    level: 0
+    xp: 0.0
+  auraskills/mining:
+    level: 0
+    xp: 1493.400000000005
+  auraskills/alchemy:
+    level: 0
+    xp: 2450.0
+mana: 22.0
+action_bar:
+  idle: true
+logs:
+  anti_afk:
+  - time: 1754218464763
+    message: '§cMikan_jOKDCh5TNt failed anti-AFK check DAMAGE_B §7(Count: 20)'
+    coords: -4655,66,-1168
+    world: world
+  - time: 1754218464763
+    message: '§cMikan_jOKDCh5TNt failed anti-AFK check DAMAGE_B §7(Count: 20)'
+    coords: -4655,66,-1168
+    world: world
+  - time: 1754218464763
+    message: '§cMikan_jOKDCh5TNt failed anti-AFK check DAMAGE_B §7(Count: 20)'
+    coords: -4655,66,-1168
+    world: world
+  - time: 1754218464763
+    message: '§cMikan_jOKDCh5TNt failed anti-AFK check DAMAGE_B §7(Count: 20)'
+    coords: -4655,66,-1168
+    world: world

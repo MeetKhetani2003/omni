@@ -1,0 +1,81 @@
+# Help translate this file into more languages!
+Messages:
+  Prefix: '#C780FA&lʀᴛᴘ &f• '
+  Success: # # Placeholders! %x% %y% and %z% are the x, y, and z coordinates that the player is being teleported to! #
+    Paid: '#E3ACF9You have been tp''d to&f x=%x% y=%y% z=%z% #E3ACF9for &f⛁%price%'
+    Bypass: '#E3ACF9You have been tp''d to&f x=%x% y=%y% z=%z%'
+    Loading: '#E3ACF9Safe spot located! &fLoading chunks...'
+    Teleport: '#E3ACF9Teleporting... '
+  Failed:
+    Price: '#E3ACF9Could not rtp because of insufficent funds! &fYou must have atleast
+      &e⛁%price% &fto rtp!'
+    NotSafe: '#E3ACF9Could not find safe spot within &f%attempts% #E3ACF9attempts!
+      &fYou were not RTP''d!'
+    Hunger: '#E3ACF9Could not rtp because you are... too hungry, eat something fella!'
+  Other:
+    Success: '#E3ACF9%player% has been tp''d to&f x=%x% y=%y% z=%z%'
+    NotSafe: '#E3ACF9Could not find safe spot within &f%attempts% #E3ACF9attempts!
+      &f%player% #E3ACF9was not rtp''d!'
+    Biome: '#E3ACF9Seems like the biome&f %biome%#E3ACF9 does not exist! &fTry using
+      the tab list!'
+  Reload: '#E3ACF9Config reloaded successfully!'
+  NoPermission:
+    Basic: '#E3ACF9You don''t have permission to use this command!'
+    World: '#E3ACF9You are not allowed rtp in the &f%world% #E3ACF9world! '
+  DisabledWorld: '#E3ACF9Disabled World &f%world% #E3ACF9Could not RTP!'
+  Cooldown: '#E3ACF9You can''t rtp for another &f%time%#E3ACF9!'
+  Locked: '#E3ACF9You''ve used up all your RTP''s!'
+  Invalid: '#E3ACF9Invalid argument. Try ''/%command% help'''
+  NotOnline: '#E3ACF9The player &f%player% #E3ACF9is not online!'
+  Delay: '#E3ACF9Teleporting in &f%time% #E3ACF9seconds! &fDon''t move!'
+  Moved: '#E3ACF9You have moved! &fRTP #E3ACF9was cancelled!'
+  NotExist: '#E3ACF9Looks like the world &f%world% #E3ACF9doesn''t exist!'
+  Already: '#E3ACF9Looks like you are already rtp''ing, have some patience!'
+  Sign: '#E3ACF9Command sign has been created! &fCommand is... ''&f/rtp %command%&f'''
+  Edit:
+    Error: '&cError! &fInvalid input provided!'
+    Set: '&bSuccess! &f%type% set to %value%'
+    Remove: '&cRemoved! &fYou removed the Custom World %world%'
+
+Help:
+  Prefix: '&f&m-----#E3ACF9&l ʀᴛᴘ &f| #E3ACF9&lʜᴇʟᴘ &f&m-----'
+  Main: ' &f- #E3ACF9/%command% &f- #E3ACF9Randomly teleports you!'
+  Biome: ' &f- #E3ACF9/%command% biome <biome1, biome2...> &f- #E3ACF9Randomly teleport
+    withing these biomes'
+  Edit: ' &f- #E3ACF9/%command% edit <default/world> [args...] &f- #E3ACF9Edit some
+    plugin settings'
+  Help: ' &f- #E3ACF9/%command% help &f- #E3ACF9Shows help list'
+  Info: ' &f- #E3ACF9/%command% info [world/particles/shapes/potion_effects] &f- #E3ACF9View
+    specific information about plugin parameters'
+  Player: ' &f- #E3ACF9/%command% player <player> [world] [biome1, biome2...] &f-
+    #E3ACF9Randomly teleport another player'
+  Reload: ' &f- #E3ACF9/%command% reload &f- #E3ACF9Reloads the plugin'
+  Settings: ' &f- #E3ACF9/%command% settings &f- #E3ACF9Pull up a gui and edit some
+    settings'
+  Test: ' &f- #E3ACF9/%command% test &f- #E3ACF9Test out plugin effects after a teleport
+    without moving'
+  Version: ' &f- #E3ACF9/%command% version &f- #E3ACF9View currently running version'
+  World: ' &f- #E3ACF9/%command% world <world> [biome1, biome2...] &f- #E3ACF9Randomly
+    teleport in another world'
+  Location: ' &f- #E3ACF9/%command% location <location_name> &f- #E3ACF9Rtp using
+    a specific location'
+
+Usage:
+  Player: '#E3ACF9&lUsage&f: /%command% player <player> [world] [biome1, biome2]'
+  World: '#E3ACF9&lUsage&f: /%command% world <world> [biome1, biome2...]'
+  Biome: '#E3ACF9&lUsage&f: /%command% biome <biome1, biome2...>'
+  Location: '#E3ACF9&lUsage&f: /%command% location <location_name>'
+  Edit:
+    Base: '#E3ACF9&lUsage&f: /%command% edit <default/world> [args...]'
+    Default: '#E3ACF9&lUsage&f: /%command% edit default <max/min/useworldborder/center>
+      <value>'
+    World: '#E3ACF9&lUsage&f: /%command% edit customworld <world> <max/min/useworldborder/center>
+      <value>'
+    PermissionGroup: '#E3ACF9&lUsage&f: /%command% edit permission_group <group> <world>
+      <max/min/useworldborder/center> <value>'
+    Location: '#E3ACF9&lUsage&f: /%command% edit location <location_name> <max/min/useworldborder/center>
+      <value>'
+    Worldtype: '#E3ACF9&lUsage&f: /%command% edit world_type <world> <NETHER/NORMAL>'
+    Override: '#E3ACF9&lUsage&f: /%command% edit override <world> <world_to>'
+    BlacklistedBlocks: '#E3ACF9&lUsage&f: /%command% edit blacklistedblocks <add/remove>
+      <block_id>'

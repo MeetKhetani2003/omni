@@ -1,0 +1,14 @@
+name: og
+description: ''
+open: false
+pvp: false
+home: ''
+color: '6'
+chests: []
+players:
+- d6120f16-120a-3ee8-ac69-6b2e25cd9dbe,DEFAULT
+- 05c12743-bbb3-30b8-9743-9c889f2dcd7d,OWNER
+- 679d9256-5d3a-304e-a59b-14d766b9eff2,DEFAULT
+level: 1
+tag: ''
+score: 0

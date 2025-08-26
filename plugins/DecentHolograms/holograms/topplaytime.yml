@@ -1,0 +1,41 @@
+location: Spawn:50.000:87.000:68.000
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&#BCF2F6⛳ &b&lᴛᴏᴘ &f| &b&lᴘʟᴀʏ ᴛɪᴍᴇ &#BCF2F6⛳'
+    height: 0.5
+  - content: '&b⭐ %ajlb_lb_statistic_time_played_1_alltime_name% &a→ &b%ajlb_lb_statistic_time_played_1_alltime_value%'
+    height: 0.3
+  - content: '&b#2 &f%ajlb_lb_statistic_time_played_2_alltime_name% &a→ &#BCF2F6%ajlb_lb_statistic_time_played_2_alltime_value%'
+    height: 0.3
+  - content: '&b#3 &f%ajlb_lb_statistic_time_played_3_alltime_name% &a→ &#BCF2F6%ajlb_lb_statistic_time_played_3_alltime_value%'
+    height: 0.3
+  - content: '&b#4 &f%ajlb_lb_statistic_time_played_4_alltime_name% &a→ &#BCF2F6%ajlb_lb_statistic_time_played_4_alltime_value%'
+    height: 0.3
+  - content: '&b#5 &f%ajlb_lb_statistic_time_played_5_alltime_name% &a→ &#BCF2F6%ajlb_lb_statistic_time_played_5_alltime_value%'
+    height: 0.3
+  - content: '&b#6 &f%ajlb_lb_statistic_time_played_6_alltime_name% &a→ &#BCF2F6%ajlb_lb_statistic_time_played_6_alltime_value%'
+    height: 0.3
+  - content: '&b#7 &f%ajlb_lb_statistic_time_played_7_alltime_name% &a→ &#BCF2F6%ajlb_lb_statistic_time_played_7_alltime_value%'
+    height: 0.3
+  - content: '&b#8 &f%ajlb_lb_statistic_time_played_8_alltime_name% &a→ &#BCF2F6%ajlb_lb_statistic_time_played_8_alltime_value%'
+    height: 0.3
+  - content: '&b#9 &f%ajlb_lb_statistic_time_played_9_alltime_name% &a→ &#BCF2F6%ajlb_lb_statistic_time_played_9_alltime_value%'
+    height: 0.3
+  - content: '&b#10 &f%ajlb_lb_statistic_time_played_10_alltime_name% &a→ &#BCF2F6%ajlb_lb_statistic_time_played_10_alltime_value%'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&b• ʏᴏᴜʀ ᴘᴏꜱɪᴛɪᴏɴ:'
+    height: 0.3
+  - content: '&b#%ajlb_position_statistic_time_played_alltime% &f%player_name% &a→
+      &#BCF2F6%ajlb_value_statistic_time_played_alltime%'
+    height: 0.3
+  actions: {}
+
+

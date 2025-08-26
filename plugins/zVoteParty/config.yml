@@ -1,0 +1,117 @@
+#########################################################################################################################################
+#
+#
+#   Sponsor: https://serveur-minecraft-vote.fr/
+#   Sponsor 2 : https://minecraft-inventory-builder.com/
+#   5€ gift code on Minecraft Vote Server : ZVOTEPARTY (https://serveur-minecraft-vote.fr/utiliser/un/code/cadeau?code=ZVOTEPARTY)
+#   
+#   Documentation: https://groupez.dev/resources/zvoteparty.124/wiki
+#   Discord: https://discord.groupez.dev/
+# 
+# 
+# ███████╗██╗░░░██╗░█████╗░████████╗███████╗██████╗░░█████╗░██████╗░████████╗██╗░░░██╗
+# ╚════██║██║░░░██║██╔══██╗╚══██╔══╝██╔════╝██╔══██╗██╔══██╗██╔══██╗╚══██╔══╝╚██╗░██╔╝
+# ░░███╔═╝╚██╗░██╔╝██║░░██║░░░██║░░░█████╗░░██████╔╝███████║██████╔╝░░░██║░░░░╚████╔╝░
+# ██╔══╝░░░╚████╔╝░██║░░██║░░░██║░░░██╔══╝░░██╔═══╝░██╔══██║██╔══██╗░░░██║░░░░░╚██╔╝░░
+# ███████╗░░╚██╔╝░░╚█████╔╝░░░██║░░░███████╗██║░░░░░██║░░██║██║░░██║░░░██║░░░░░░██║░░░
+# ╚══════╝░░░╚═╝░░░░╚════╝░░░░╚═╝░░░╚══════╝╚═╝░░░░░╚═╝░░╚═╝╚═╝░░╚═╝░░░╚═╝░░░░░░╚═╝░░░
+#
+#
+#   Commands and permissions:
+#   - /vote » Open vote invenroy - zvoteparty.vote
+#   - /zvoteparty » Show needed votes for vote party (aliases: /vp, /voteparty) - zvoteparty.use
+#   - /zvoteparty reload » Reload configuration - zvoteparty.reload
+#   - /zvoteparty config » Open ingame configuration - zvoteparty.config
+#   - /zvoteparty version » Show plugin version
+#   - /zvoteparty help » Send commands description and syntax - zvoteparty.help
+#   - /zvoteparty add » Add vote to player - zvoteparty.add
+#   - /zvoteparty startparty » Force launch a Vote Party - zvoteparty.startparty
+#   
+#   Placeholders:
+#   - %zvoteparty_votes_recorded% » Returns the current amount of votes in the Vote Party.  
+#   - %zvoteparty_votes_required_party% » Returns the amount of votes left that are needed for a Vote Party to happen. 
+#   - %zvoteparty_votes_required_total% » Returns the total amount of votes needed for a Vote Party to happen. 
+#   - %zvoteparty_player_votes% » Returns the total amount of votes a player has. 
+#   - %zvoteparty_votes_progressbar% » Return a progress bar for the vote party 
+#   
+#   
+#########################################################################################################################################
+
+# Rewards when a player goes to vote
+rewards:
+  1:
+    percent: 100
+    needToBeOnline: false # Player must not be online to receive the reward
+    commands:
+      - "eco give %player% 500"
+      - "crates key give %player% vote 1"
+    broadcast:
+      - "§f"
+      - "§e %player% §fhas voted and §ewon rewards§f! §a(Vote with /vote)"
+      - "§e → §a%zvoteparty_votes_required_party% §fvotes left to start the §evoteparty."
+      - "§f"
+      - "§f"
+
+      
+party:
+  # The amount of votes needed
+  votes_needed: 100
+  
+  # The command that will be executed when the number of votes is reached for each online players
+  global_commands:
+    - "eco give %player% 50000"
+    
+  # This command will be executed in the console, you cannot specify a player here
+  commands: []
+    
+  # Rewards that the player can get randomly 
+  rewards:
+    1:
+      percent: 60
+      commands:
+        - "eco give %player% 100000" 
+    2:
+      percent: 40
+      commands:
+        - "eco give %player% 150000" 
+    3:
+      percent: 30
+      commands:
+        - "eco give %player% 200000" 
+    4:
+      percent: 20
+      commands:
+        - "eco give %player% 300000" 
+    5:
+      percent: 10
+      commands:
+        - "eco give %player% 500000" 
+    6:
+      percent: 10
+      commands:
+        - "crates key give %player% legendary 3" 
+    7:
+      percent: 50
+      commands:
+        - "crates key give %player% money 3" 
+    8:
+      percent: 40
+      commands:
+        - "crates key give %player% rare 3" 
+    9:
+      percent: 60
+      commands:
+        - "crates key give %player% spawner 3" 
+    10:
+      percent: 50
+      commands:
+        - "ss give %player% vindicator  1" 
+
+
+#Database informations
+sql:
+  user: "homestead"
+  password: "secret"
+  port: 3306
+  host: "192.168.10.10"
+  database: "zvoteparty"         

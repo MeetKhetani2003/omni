@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "farming"
+    amount: 500
+    block: BEETROOTS
+display:
+  name: "&#C58940📖 &f| &#E5BA73Farmer #8"
+  lore-normal:
+    - ""
+    - " &#C58940📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#E5BA73 • &7Crop 500 Beetroots "
+    - ""
+    - " &#C58940🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#E5BA73 • 60,215.05 ⛃ "
+    - " &#E5BA73 • 25 EXP "
+  lore-started:
+    - ""
+    - " &#C58940📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#E5BA73 • &a{quest:progress}&7/500 Beetroots harvested"
+  type: "GOLDEN_HOE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 60,215.05"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Crop 500 Beetroots."
+  progress: " &8- &f{quest:progress}&7/500 Beetroots harvested"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/500 Beetroots harvested"
+
+options:
+  category: "farmer"
+  requires:
+    - "farmer7"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 8

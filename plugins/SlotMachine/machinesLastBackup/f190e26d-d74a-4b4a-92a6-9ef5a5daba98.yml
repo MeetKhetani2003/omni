@@ -1,0 +1,60 @@
+saveTime: Aug 19, 2025, 7:54:36 AM
+iVersion: 87
+machineType: BLOCK
+worldUID: ba90cb86-eca1-47f7-81ff-e53698922185
+blockX: -752
+blockY: 94
+blockZ: -693
+locked: true
+machineUUID: f190e26d-d74a-4b4a-92a6-9ef5a5daba98
+guiPermission: slotmachine.access.default
+slotMachineName: Slot Machine
+visualType: SLOTMACHINE
+priceType: MONEY
+tokenIdentifier: default
+pullPrice: 10.0
+chanceToWin: 0.4
+secondsBeforePrize: 3
+winMessage: ''
+hasWinMessage: true
+lossMessage: ''
+hasLossMessage: true
+displayItemNameInChat: true
+broadcastWonItem: false
+leverTitle: '&6Play for $price$'
+leverDescription: $machineName$newline&a&oCurrent Balance :&r&b $balance
+customLever: false
+affectedByLuck: false
+allowContentPreview: true
+itemWeightOnPreview: true
+itemChanceOnPreview: true
+timesUsed: 0
+playMode: LIMITED_PLAYER
+cooldown: 0
+backgroundItem:
+  ==: org.bukkit.inventory.ItemStack
+  v: 4189
+  type: BLUE_STAINED_GLASS_PANE
+emphasisItem:
+  ==: org.bukkit.inventory.ItemStack
+  v: 4189
+  type: YELLOW_STAINED_GLASS_PANE
+leverItem:
+  ==: org.bukkit.inventory.ItemStack
+  v: 4189
+  type: TRIPWIRE_HOOK
+leverItemActivated:
+  ==: org.bukkit.inventory.ItemStack
+  v: 4189
+  type: TRIPWIRE_HOOK
+itemListItem:
+  ==: org.bukkit.inventory.ItemStack
+  v: 4189
+  type: ENDER_CHEST
+machineOpeningSound: ENTITY.EXPERIENCE_ORB.PICKUP
+leverSound: BLOCK.LAVA.POP
+slotmachineSpinSound: ENTITY.EXPERIENCE_ORB.PICKUP
+csgoSpinSound: ENTITY.HORSE.STEP_WOOD
+winSound: ENTITY.PLAYER.LEVELUP
+lossSound: BLOCK.ANVIL.LAND
+errorSound: ENTITY.VILLAGER.NO

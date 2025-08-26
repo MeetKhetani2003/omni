@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 950
+    block: GOLD_ORE
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #6"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 950 gold ore "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 38,709.68 ⛃ "
+    - " &#FFEEA9 • 30 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/950 gold ore mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 38,709.68"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Mine 950 gold ore."
+  progress: " &8- &f{quest:progress}&7/950 gold ore mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/950 gold ore mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner5"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 6

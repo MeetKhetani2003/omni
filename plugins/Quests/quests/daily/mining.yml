@@ -1,0 +1,40 @@
+tasks:
+  mision:
+    type: "blockbreak"
+    amount: 64
+    block: STONE
+
+display:
+  name: "&2📖 &f| &aMiner "
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Mine 64 stones "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a1000 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{mision:progress}&7/64 mined stones"
+  type: "STONE_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+  
+rewards:
+  - "eco give {player} 1000"
+
+placeholders:
+  description: "&7Mine 64 stones"
+  progress: " &8- &f{mision:progress}&7/64 mined stones"
+
+progress-placeholders:
+  '*': "&f{mision:progress}&7/64 mined stones"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 10

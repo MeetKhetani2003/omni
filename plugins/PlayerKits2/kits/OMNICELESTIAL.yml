@@ -1,0 +1,334 @@
+cooldown: 3600
+one_time: false
+auto_armor: true
+permission_required: true
+clear_inventory: false
+save_original_items: true
+allow_placeholders_on_original_items: false
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: CROSSBOW
+      meta:
+        ==: ItemMeta
+        meta-type: CROSSBOW
+        enchants:
+          minecraft:mending: 1
+          minecraft:piercing: 5
+          minecraft:quick_charge: 4
+          minecraft:unbreaking: 5
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          minecraft:flame: 1
+          minecraft:infinity: 1
+          minecraft:power: 6
+          minecraft:punch: 2
+          minecraft:unbreaking: 3
+  '3':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: NETHERITE_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          minecraft:efficiency: 7
+          minecraft:haste: 3
+          minecraft:mending: 1
+          minecraft:sharpness: 7
+          minecraft:silk_chest: 1
+          minecraft:unbreaking: 6
+          minecraft:venom: 3
+  '4':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: NETHERITE_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          minecraft:efficiency: 7
+          minecraft:fortune: 5
+          minecraft:haste: 3
+          minecraft:mending: 1
+          minecraft:tunnel: 3
+          minecraft:unbreaking: 6
+          minecraft:veinminer: 3
+  '5':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: NETHERITE_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          minecraft:cutter: 3
+          minecraft:double_strike: 4
+          minecraft:fire_aspect: 3
+          minecraft:looting: 4
+          minecraft:mending: 1
+          minecraft:rage: 3
+          minecraft:sharpness: 7
+          minecraft:sweeping_edge: 3
+          minecraft:unbreaking: 6
+  '6':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TOTEM_OF_UNDYING
+  '7':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLDEN_APPLE
+      amount: 64
+  '8':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLDEN_APPLE
+      amount: 64
+  '9':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLDEN_CARROT
+      amount: 64
+  '10':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLDEN_CARROT
+      amount: 64
+  '11':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TOTEM_OF_UNDYING
+  '12':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+      amount: 8
+  '13':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ENDER_PEARL
+      amount: 16
+  '14':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ENCHANTED_GOLDEN_APPLE
+      amount: 48
+  '15':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SILENCE_ARMOR_TRIM_SMITHING_TEMPLATE
+      amount: 8
+  '16':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLDEN_APPLE
+      amount: 32
+  '17':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ENDER_PEARL
+      amount: 16
+  '18':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ENDER_PEARL
+      amount: 16
+  '19':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_harming
+  '20':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: SHIELD
+        enchants:
+          minecraft:mending: 1
+          minecraft:unbreaking: 6
+        base-color: BLUE
+        patterns:
+        - ==: Pattern
+          color: BLACK
+          pattern: minecraft:skull
+        - ==: Pattern
+          color: BLACK
+          pattern: minecraft:creeper
+        - ==: Pattern
+          color: BLACK
+          pattern: minecraft:flower
+        - ==: Pattern
+          color: BLACK
+          pattern: minecraft:triangles_top
+        - ==: Pattern
+          color: BLACK
+          pattern: minecraft:triangles_bottom
+  '21':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLDEN_CARROT
+      amount: 64
+  '22':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: VILLAGER_SPAWN_EGG
+      amount: 12
+  '23':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: NETHERITE_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        enchants:
+          minecraft:depth_strider: 4
+          minecraft:elemental_protection: 5
+          minecraft:feather_falling: 5
+          minecraft:mending: 1
+          minecraft:protection: 6
+          minecraft:restore: 5
+          minecraft:sonic: 3
+          minecraft:soul_speed: 3
+          minecraft:unbreaking: 6
+        trim:
+          material: minecraft:lapis
+          pattern: minecraft:eye
+  '24':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: NETHERITE_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        enchants:
+          minecraft:elemental_protection: 5
+          minecraft:hardened: 3
+          minecraft:mending: 1
+          minecraft:protection: 6
+          minecraft:restore: 5
+          minecraft:swift_sneak: 3
+          minecraft:unbreaking: 6
+        trim:
+          material: minecraft:lapis
+          pattern: minecraft:eye
+  '25':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: NETHERITE_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        enchants:
+          minecraft:darkness_cloak: 3
+          minecraft:elemental_protection: 5
+          minecraft:mending: 1
+          minecraft:protection: 6
+          minecraft:restore: 5
+          minecraft:unbreaking: 6
+        trim:
+          material: minecraft:lapis
+          pattern: minecraft:eye
+  '26':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: NETHERITE_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        enchants:
+          minecraft:aqua_affinity: 1
+          minecraft:elemental_protection: 5
+          minecraft:mending: 1
+          minecraft:protection: 6
+          minecraft:respiration: 3
+          minecraft:restore: 5
+          minecraft:saturation: 3
+          minecraft:unbreaking: 6
+        trim:
+          material: minecraft:lapis
+          pattern: minecraft:eye
+  '27':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TOTEM_OF_UNDYING
+    offhand: true
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false
+display:
+  default:
+    id: STONE_SWORD
+    name: '&c&l%kit_name% &cKit'
+    amount: 1
+    lore:
+    - '&fThis is a description of the kit.'
+    - ''
+    - '&7Edit it on the &c%kit_name%.yml &7file'
+    - '&7or using &c/kit edit %kit_name%'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  no_permission:
+    id: BARRIER
+    name: '&c&l%kit_name% &cKit'
+    amount: 1
+    lore:
+    - '&cYou don''t have permissions to claim'
+    - '&cthis kit.'
+  cooldown:
+    id: STONE_SWORD
+    name: '&c&l%kit_name% &cKit'
+    amount: 1
+    lore:
+    - '&cYou need to wait &7%time%'
+    - '&cto claim this kit again.'
+    item_flags:
+    - HIDE_ATTRIBUTES

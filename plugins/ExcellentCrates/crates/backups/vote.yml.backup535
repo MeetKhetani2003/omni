@@ -1,0 +1,518 @@
+Name: '#FEEE11&lᴠ#FEEC20&lᴏ#FEEA2F&lᴛ#FDE83E&lᴇ #FDE55B&lᴄ#FDE36A&lʀ#FCE179&lᴀ#FCDF88&lᴛ#FCDD97&lᴇ &e🎁'
+Preview_Config: default
+Permission_Required: false
+Opening:
+  Cooldown: 0
+Key:
+  # Sets whether or not keys are required to open this crate.
+  Required: true
+  Ids:
+  - vote
+Block:
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: true
+    Template: vote
+    Y_Offset: 0.0
+  Effect:
+    Model: HELIX
+    Particle:
+      Name: 'null'
+  Positions:
+  - 99,83,117,Spawn
+  - 19,13,-27,Spawn
+Milestones:
+  Repeatable: false
+Rewards:
+  List:
+    manzana_dorada_encantada:
+      Name: Enchanted Golden Apple
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000k00acdnmqs3fdpimst3j1001arb9dpim6sj1cpq3korledq6uravdpgmqp80apti4pboehp628hqbdti4orfdhnn48hq49rmgqbkckh2o8j9ehgmoqb348t6cobcediio8jkcls788hq492msor8c5n78pb4413mur34cln20gbge1m6a8jtbkm24t35f1q24eh249ug00o00lhmutbeeg00000510004qb400g6qqbeclhn4ob6egt6arj3d1gmst35chfmerrcchimsnr1e1o6op80
+      Commands: []
+      Items:
+      - 180000o00lhmutbeeg00000510004qb400g6qqbeclhn4ob6egt6arj3d1gmst35chfmerrcchimsnr1e1o6op80
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    faro:
+      Name: Beacon
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 500003002m6rrldpq00000044000j9cg010rb9dpim6sj1cpq3koj5c5hmurg0
+      Commands: []
+      Items:
+      - 500003002m6rrldpq00000044000j9cg010rb9dpim6sj1cpq3koj5c5hmurg0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    perla_de_ender:
+      Name: Ender Pearl
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 500003002m6rrldpq00000204000j9cg01arb9dpim6sj1cpq3kpbechin4nrgclgn4r00
+      Commands: []
+      Items:
+      - 500003002m6rrldpq00000204000j9cg01arb9dpim6sj1cpq3kpbechin4nrgclgn4r00
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    élitros:
+      Name: Elytra
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 500003002m6rrldpq00000044000j9cg010rb9dpim6sj1cpq3kpbcf5q74o80
+      Commands: []
+      Items:
+      - 500003002m6rrldpq00000044000j9cg010rb9dpim6sj1cpq3kpbcf5q74o80
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    tótem_de_inmortalidad:
+      Name: Totem of Undying
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 500003002m6rrldpq00000044000j9cg01krb9dpim6sj1cpq3kt3fehimqnrfcpfnarj4f5kmspo0
+      Commands: []
+      Items:
+      - 500003002m6rrldpq00000044000j9cg01krb9dpim6sj1cpq3kt3fehimqnrfcpfnarj4f5kmspo0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    casco_de_netherita:
+      Name: Netherite Helmet
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 500003002m6rrldpq00000044000j9cg01krb9dpim6sj1cpq3krj5ehk6asj9ehiluq35dhmmat00
+      Commands: []
+      Items:
+      - 500003002m6rrldpq00000044000j9cg01krb9dpim6sj1cpq3krj5ehk6asj9ehiluq35dhmmat00
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    etiqueta:
+      Name: Name Tag
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a00006005cdnnarjk00000g080016ip0029mmirj5cdp62pjk79n62rb5btq62po0
+      Commands: []
+      Items:
+      - a00006005cdnnarjk00000g080016ip0029mmirj5cdp62pjk79n62rb5btq62po0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    peto_de_netherita:
+      Name: Netherite Chestplate
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k0000c00aorfeln78000000gg002d5i007jdd5n6aoric5j78ejeclq6gpbid5q6anr3d1in6t3gdhgn8p80
+      Commands: []
+      Items:
+      - k0000c00aorfeln78000000gg002d5i007jdd5n6aoric5j78ejeclq6gpbid5q6anr3d1in6t3gdhgn8p80
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    manzana_dorada:
+      Name: Golden Apple
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 180000o00lhmutbeeg00000g10004qb400b6qqbeclhn4ob6egt6errcchimsnr1e1o6op80
+      Commands: []
+      Items:
+      - 180000o00lhmutbeeg00000g10004qb400b6qqbeclhn4ob6egt6errcchimsnr1e1o6op80
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    grebas_de_netherita:
+      Name: Netherite Leggings
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a00006005cdnnarjk000000880016ip003hmmirj5cdp62pjk79n6at38clp6it35btm6apr7d5n6eso0
+      Commands: []
+      Items:
+      - a00006005cdnnarjk000000880016ip003hmmirj5cdp62pjk79n6at38clp6it35btm6apr7d5n6eso0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    botas_de_netherita:
+      Name: Netherite Boots
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k0000c00aorfeln78000000gg002d5i006bdd5n6aoric5j78ejeclq6gpbid5q6anr2dtnn8so0
+      Commands: []
+      Items:
+      - k0000c00aorfeln78000000gg002d5i006bdd5n6aoric5j78ejeclq6gpbid5q6anr2dtnn8so0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    estrella_del_nether:
+      Name: Nether Star
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 500003002m6rrldpq000000c4000j9cg01arb9dpim6sj1cpq3krj5ehk6asivedq62sg0
+      Commands: []
+      Items:
+      - 500003002m6rrldpq000000c4000j9cg01arb9dpim6sj1cpq3krj5ehk6asivedq62sg0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    pico_de_netherita:
+      Name: Netherite Pickaxe
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 180000o00lhmutbeeg00000110004qb400dmqqbeclhn4ob6egt6spbkd1in4qbkclfn0qb3ddgngp80
+      Commands: []
+      Items:
+      - 180000o00lhmutbeeg00000110004qb400dmqqbeclhn4ob6egt6spbkd1in4qbkclfn0qb3ddgngp80
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    molde_de_herrería:
+      Name: Smithing Template
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k0000c00aorfeln7800000g0g002d5i00bbdd5n6aoric5j78ejeclq6gpbid5q6anrle1jn4ob4clfn6rb9ehk6irj7btq6arbgdhgn8p80
+      Commands: []
+      Items:
+      - k0000c00aorfeln7800000g0g002d5i00bbdd5n6aoric5j78ejeclq6gpbid5q6anrle1jn4ob4clfn6rb9ehk6irj7btq6arbgdhgn8p80
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    espada_de_netherita:
+      Name: Netherite Sword
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k0000c00aorfeln78000000gg002d5i006bdd5n6aoric5j78ejeclq6gpbid5q6anrjetnn4p00
+      Commands: []
+      Items:
+      - k0000c00aorfeln78000000gg002d5i006bdd5n6aoric5j78ejeclq6gpbid5q6anrjetnn4p00
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    azada_de_netherita:
+      Name: Netherite Hoe
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a00006005cdnnarjk000000880016ip002tmmirj5cdp62pjk79n6at38clp6it35btk6up80
+      Commands: []
+      Items:
+      - a00006005cdnnarjk000000880016ip002tmmirj5cdp62pjk79n6at38clp6it35btk6up80
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    frasco_con_experiencia:
+      Name: Bottle o' Enchanting
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 180000o00lhmutbeeg00002010004qb400dmqqbeclhn4ob6egt6au3gclp6ipbecdiluojfehq6op80
+      Commands: []
+      Items:
+      - 180000o00lhmutbeeg00002010004qb400dmqqbeclhn4ob6egt6au3gclp6ipbecdiluojfehq6op80
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    hacha_de_netherita:
+      Name: Netherite Axe
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a00006005cdnnarjk000000880016ip002tmmirj5cdp62pjk79n6at38clp6it35btgngp80
+      Commands: []
+      Items:
+      - a00006005cdnnarjk000000880016ip002tmmirj5cdp62pjk79n6at38clp6it35btgngp80
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    libro_encantado:
+      Name: Enchanted Book
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000k00acdnmqs3fdpimst3j1801qrb9dpim6sj1cpq3ksrkdtp6ap2vcln66q31dpq6qpbeehpgk006dhincpbcec1g053dd5n6aoric5j78ej9cdilusr8d5imop0000002000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Commands: []
+      Items:
+      - a0000k00acdnmqs3fdpimst3j1801qrb9dpim6sj1cpq3ksrkdtp6ap2vcln66q31dpq6qpbeehpgk006dhincpbcec1g053dd5n6aoric5j78ej9cdilusr8d5imop0000002000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    libro_encantado1:
+      Name: Enchanted Book
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k0001800korfdlo6urj5dpq762g03lmmirj5cdp62pjk79pn8rricli5upbecdk62rjkdlimst3j1800cr35epimoso300b6qqbeclhn4ob6egt74qbmclp5urb1edq6asg000008000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Commands: []
+      Items:
+      - k0001800korfdlo6urj5dpq762g03lmmirj5cdp62pjk79pn8rricli5upbecdk62rjkdlimst3j1800cr35epimoso300b6qqbeclhn4ob6egt74qbmclp5urb1edq6asg000008000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    libro_encantado2:
+      Name: Enchanted Book
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0005002j3dtmn0rrecln78soa00emqqbeclhn4ob6egt76t3fe9im8nr5dphmgobeehmmarjkec5001jcclr6ar3j0c01krb9dpim6sj1cpq3korfdpj7asr9dpjluobie9nneso000002000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Commands: []
+      Items:
+      - 2g0005002j3dtmn0rrecln78soa00emqqbeclhn4ob6egt76t3fe9im8nr5dphmgobeehmmarjkec5001jcclr6ar3j0c01krb9dpim6sj1cpq3korfdpj7asr9dpjluobie9nneso000002000001g01b3dtqmst000000220009km800odlkmspb3e9gmct1qcln66q31dpq6ap2vc9nmuqo0
+      Ignored_For_Permissions: []
+      Placeholder_Apply: false
+    envoy_flare_☄:
+      Name: '&eEnvoy flare ☄'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0004000j9cg01krb9dpim6sj1cpq3ks3id5pmqobid5n6anrjd1gn4p0a001n8ob718014k3lc9m6ioq2ellmmqbkapgmotb5ec4004r1f1imstjff4t74qbmc5m76pbeepnni007chimcobldhq002801h2msor8c5n78rb5dpq762g00000220009km800hdlkmspb3e9gmct1qdhnniobcehsg4003dhr6o001005001r4d5pn0r31f440012ec5mma01qfch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh2f5imor3fesh2o8jkcls788hq492mstjff4g6cr31e9ii1okoggh7q2800h66usj5100000020127m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h6esj1f4h2o8jkcls788hq4bh818h0a9kmeq3k41hmoqb3dcg7eqbkd0g78q39ecm208jt010nm8j9ehgmoqb348t6cobcediio8j3dtm6ush278h6esj1f4h2o8jkcls788hq4bh818h0ehni0srkc5p7883kd1ii0pbeepnni89049ug00o01546ip358pm62prj000000800400agrfeln78080
+      Commands: []
+      Items:
+      - 2g0004000j9cg01krb9dpim6sj1cpq3ks3id5pmqobid5n6anrjd1gn4p0a001n8ob718014k3lc9m6ioq2ellmmqbkapgmotb5ec4004r1f1imstjff4t74qbmc5m76pbeepnni007chimcobldhq002801h2msor8c5n78rb5dpq762g00000220009km800hdlkmspb3e9gmct1qdhnniobcehsg4003dhr6o001005001r4d5pn0r31f440012ec5mma01qfch6it31dhkm68hqcpgmosr55gh66rrcdtp24eh2f5imor3fesh2o8jkcls788hq492mstjff4g6cr31e9ii1okoggh7q2800h66usj5100000020127m8j9ehgmoqb348t6cobcediio8j3dtm6ush278h6esj1f4h2o8jkcls788hq4bh818h0a9kmeq3k41hmoqb3dcg7eqbkd0g78q39ecm208jt010nm8j9ehgmoqb348t6cobcediio8j3dtm6ush278h6esj1f4h2o8jkcls788hq4bh818h0ehni0srkc5p7883kd1ii0pbeepnni89049ug00o01546ip358pm62prj000000800400agrfeln78080
+      Ignored_For_Permissions: []
+Animation_Config: enclosing
+Last_Opener: ezLinpar
+Last_Reward: Elytra
+Item:
+  Material: PLAYER_HEAD
+  SkinURL: 7a3c8c6d3aaa96363d4bef2578f1024781ea14e9d85a9dcfc0935847a6fb5c8d
+  Name: '&fVote Crate'

@@ -1,0 +1,89 @@
+name: MVM2
+description: ''
+open: false
+pvp: false
+home: world:203.72883817392253:64.0:-4317.300000011921:176.57181:35.512608
+color: '6'
+chests: []
+players:
+- 23846427-b563-3b8e-b7b2-850f7ce4b08e,DEFAULT
+- 19f8174f-3b54-37b1-b16a-6bc0a9d6b902,OWNER
+level: 1
+tag: ''
+score: 1
+echest:
+  '7':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: COOKED_MUTTON
+    amount: 31
+  '8':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: BONE_MEAL
+    amount: 15
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆","italic":false,"color":"aqua"}'
+      lore:
+      - '{"text":"","italic":false,"color":"white"}'
+      - '{"text":" ","extra":[{"text":"ɪɴɢʀᴇᴅɪᴇɴᴛꜱ","underlined":true,"color":"green"}],"italic":false,"color":"white"}'
+      - '{"text":"","italic":false,"color":"white"}'
+      - '{"text":" →  Get this drop when killing: ","italic":false,"color":"white"}'
+      - '{"text":"","extra":[{"text":" ༺ ","color":"white"},{"text":"✩ ","color":"aqua"},{"text":"|
+        ","color":"white"},{"text":"ɪᴄᴇ ꜱᴇʀᴘᴇɴᴛ ","color":"aqua"}],"italic":false,"color":"white"}'
+      - '{"text":"","italic":false,"color":"white"}'
+      - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/warp
+        dungeon ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+      - '{"text":" • ","extra":[{"text":"You can trade this in ","extra":[{"text":"/warp
+        trade ","color":"aqua"}],"color":"white"}],"italic":false,"color":"aqua"}'
+      - '{"text":"","italic":false,"color":"white"}'
+      enchants:
+        minecraft:smite: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "mythicmobs:type": "Frozen_Fang"
+        }
+  '10':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: BONE
+    amount: 22
+  '14':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: JUNGLE_BOAT
+  '18':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: BEEF
+    amount: 11
+  '21':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: IRON_HOE
+  '23':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: GOLD_INGOT
+    amount: 33
+  '26':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: NAME_TAG
+    amount: 4
+  '22':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: FLINT
+    amount: 5
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: WATER_BUCKET
+allyrequests: []
+allies:
+- 0c647e57-baf8-4e88-ba1a-a0d2ed361d61

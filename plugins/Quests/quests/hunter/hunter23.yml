@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 1150
+    mob: ZOMBIFIED_PIGLIN
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter #23"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 1150 Zombified piglin "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 346,236.56 ⛃ "
+    - " &#9CDBA6 • 55 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/1150 Zombified piglin hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 346,236.56"
+  - "xp give {player} 55l"
+
+placeholders:
+  description: "&7Hunt 1150 Zombified piglin."
+  progress: " &8- &f{quest:progress}&7/1150 Zombified piglin hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/1150 Zombified piglin hunted"
+
+options:
+  category: "hunter"
+  requires:
+    - "hunter22"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 23

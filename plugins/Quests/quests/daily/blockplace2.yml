@@ -1,0 +1,38 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 64
+    block: STONE
+
+display:
+  name: "&2📖 &f| &aDigger"
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Place 64 stone blocks. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a2,000 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{quest:progress}&7/64 stone blocks placed"
+  type: "STONE"
+
+rewards:
+  - "eco give {player} 2000"
+
+placeholders:
+  description: "&7Place 64 stone blocks."
+  progress: " &8- &f{quest:progress}&7/64 stone blocks placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 stone blocks placed"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 5

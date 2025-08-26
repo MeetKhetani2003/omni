@@ -1,0 +1,5 @@
+name: MourenLegendOP
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

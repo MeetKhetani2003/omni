@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 106.222.214.133
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755429650609
+  login: 1755429641505
+money: '0'
+last-account-name: senpaimachar
+logoutlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: 4.8169179321858975
+  y: 69.0
+  z: 5.346863981458336
+  yaw: 119.484375
+  pitch: 5.3014397621154785

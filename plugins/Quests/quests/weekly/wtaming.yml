@@ -1,0 +1,36 @@
+tasks:
+  quest:
+    type: "taming"
+    amount: 16
+display:
+  name: "&6📖 &f| &eTamer"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Tame 16 animals. "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 10,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/16 tamed animals"
+  type: "CARROT_ON_A_STICK"
+
+rewards:
+  - "eco give {player} 10000"
+
+placeholders:
+  description: "&7Taming 16 pigs."
+  progress: " &8- &f{quest:progress}&7/16 tamed animals"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/16 tamed animals"
+
+options:
+  category: "weekly"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 1

@@ -1,0 +1,47 @@
+2025-08-19 06:34:22 [INFO]: Loading Overrides...
+2025-08-19 06:34:22 [INFO]: Loading World Types...
+2025-08-19 06:34:22 [INFO]: - World Type for 'world_nether' set to 'NETHER'
+2025-08-19 06:34:22 [INFO]: - World Type for 'world_the_end' set to 'NORMAL'
+2025-08-19 06:34:22 [INFO]: - World Type for 'world' set to 'NORMAL'
+2025-08-19 06:34:22 [INFO]: Loading Defaults...
+2025-08-19 06:34:22 [INFO]: Loading Custom Worlds...
+2025-08-19 06:34:22 [INFO]: Custom World 'world' registered:
+2025-08-19 06:34:22 [INFO]: - CenterX: 0
+2025-08-19 06:34:22 [INFO]: - CenterZ: 0
+2025-08-19 06:34:22 [INFO]: - MaxRadius: 5000
+2025-08-19 06:34:22 [INFO]: - MinRadius: 1000
+2025-08-19 06:34:22 [INFO]: - Price: 0
+2025-08-19 06:34:22 [INFO]: - Shape: SQUARE
+2025-08-19 06:34:22 [INFO]: - MinY: 0
+2025-08-19 06:34:22 [INFO]: - MaxY: 320
+2025-08-19 06:34:22 [INFO]: - Cooldown: 0
+2025-08-19 06:34:22 [INFO]: Custom World 'world_nether' registered:
+2025-08-19 06:34:22 [INFO]: - CenterX: 0
+2025-08-19 06:34:22 [INFO]: - CenterZ: 0
+2025-08-19 06:34:22 [INFO]: - MaxRadius: 5000
+2025-08-19 06:34:22 [INFO]: - MinRadius: 1000
+2025-08-19 06:34:22 [INFO]: - Price: 0
+2025-08-19 06:34:22 [INFO]: - Shape: SQUARE
+2025-08-19 06:34:22 [INFO]: - Cooldown: 0
+2025-08-19 06:34:22 [INFO]: Custom World 'world_the_end' registered:
+2025-08-19 06:34:22 [INFO]: - CenterX: 0
+2025-08-19 06:34:22 [INFO]: - CenterZ: 0
+2025-08-19 06:34:22 [INFO]: - MaxRadius: 5000
+2025-08-19 06:34:22 [INFO]: - MinRadius: 1000
+2025-08-19 06:34:22 [INFO]: - Price: 300000
+2025-08-19 06:34:22 [INFO]: - Shape: SQUARE
+2025-08-19 06:34:22 [INFO]: - Cooldown: 0
+2025-08-19 06:34:22 [SEVERE]: The particle 'EXPLOSION_NORMAL' created a fatal error when loading particles! Your MC version isn't supported!
+2025-08-19 06:34:30 [INFO]: Database COOLDOWN:world configured and loaded!
+2025-08-19 06:34:30 [INFO]: Database COOLDOWN:world_nether configured and loaded!
+2025-08-19 06:34:30 [INFO]: Database COOLDOWN:City configured and loaded!
+2025-08-19 06:34:30 [INFO]: Database COOLDOWN:Spawn configured and loaded!
+2025-08-19 06:34:30 [INFO]: Database CHUNK_DATA:ChunkData configured and loaded!
+2025-08-19 06:34:30 [INFO]: Database PLAYERS:Players configured and loaded!
+2025-08-19 06:34:30 [INFO]: Database QUEUE:Queue configured and loaded!
+2025-08-19 06:34:30 [INFO]: Database COOLDOWN:Duels configured and loaded!
+2025-08-19 06:34:32 [INFO]: Attempting to queue up some more safe locations...
+2025-08-19 06:34:33 [WARNING]: Seems like the world `City` does not have a `WorldType` declared. Please add/fix this in the config.yml file! This world will be treated as an overworld! If this world is a nether world, configure it to NETHER (example: `- City: NETHER`
+2025-08-19 06:35:28 [INFO]: Max attempts to create a Queue reached for default_City (amount: 0)
+2025-08-19 06:35:28 [INFO]: Queueing paused, max queue limit reached!
+2025-08-19 07:54:36 [INFO]: Disabling BetterRTP v3.6.13

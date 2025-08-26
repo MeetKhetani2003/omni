@@ -1,0 +1,283 @@
+    menu_title: '             &#7100FF&lᴄ&#6700FF&lᴏ&#5D00FF&lɪ&#5300FF&lɴ&#4900FF&lѕ&#3F00FF&lʜ&#3500FF&lᴏ&#2B00FF&lᴘ'
+    open_command:
+    - coinshop
+    size: 45
+    items:
+#############################################################################################
+      'close':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTJkN2E3NTFlYjA3MWUwOGRiYmM5NWJjNWQ5ZDY2ZTVmNTFkYzY3MTI2NDBhZDJkZmEwM2RlZmJiNjhhN2YzYSJ9fX0=
+        slot: 40
+        display_name: '&#93291e&lC&#9e2822&ll&#aa2725&lo&#b52629&ls&#c0252c&le &#cb2430&lM&#d72333&le&#e22237&ln&#ed213a&lu'
+        lore:
+        - ''
+        - '&fClick here to'
+        - '&fclose this menu!'
+        left_click_commands:
+        - '[close]'
+        right_click_commands:
+        - '[close]'
+##############################################################################################
+      '1':
+        material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTNlMmY3NzkxNDdiYzAyNTQ4N2IyN2EzN2I3ZmM1MTZkNzQ4OWM1ODlkZjk3MDE2ZWI4ZGMwZjU0ZDNiZjI5ZSJ9fX0='
+        slot: 10
+        display_name: '§x§D§8§0§0§F§F§lC§x§D§C§0§0§F§4§lH§x§E§0§0§0§E§9§lA§x§E§4§0§0§D§F§lT §x§E§C§0§0§C§9§lC§x§E§F§0§0§B§E§lO§x§F§3§0§0§B§3§lL§x§F§7§0§0§A§9§lO§x§F§B§0§0§9§E§lR§x§F§F§0§0§9§3§lS'
+        lore:
+        - ''
+        - '&#E300FF&lFeatures:'
+        - '&8❖ &fUnlock Premium &fChat Color'
+        - '&8❖ &fStand out in chat with vibrant colors'
+        - ''
+        - '&#FF007E&lB&#FA0079&lU&#F50074&lY &#F0006F&lN&#EB006A&lO&#E60065&lW!'
+        - '&8❖ &fPurchase &7from the &6Color Merchant'
+        - ''
+        - '&8➟ &#E300FF&lCLICK TO VISIT '
+        click_commands:
+        - '[player] chatcolor gui'
+        - '[close]'
+###############################################################
+      '2':
+        material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzhlOGRmMWE4NTAxMDRkYWI1MDhjZGU0YjE1Nzk1YTRhMDhjNmY3ZDJjNGYyZmJmMmRmN2M1ZjVmMjU0ZGVmMyJ9fX0='
+        slot: 11
+        display_name: '§x§0§0§B§B§F§F§lC§x§0§0§C§4§F§C§lO§x§0§0§C§C§F§9§lS§x§0§0§D§5§F§6§lM§x§0§0§D§D§F§3§lE§x§0§0§E§6§E§F§lT§x§0§0§E§E§E§C§lI§x§0§0§F§7§E§9§lC§x§0§0§F§F§E§6§lS'
+        lore:
+        - ''
+        - '&#00BBFF&lC&#00B6F5&lO&#00B0EB&lS&#00AAE1&lM&#00A5D7&lE&#009FCD&lT&#0099C3&lI&#0093B9&lC&#008EAF&lS&#0088A5&l:'
+        - '&8❖ &fEquip stylish &bParticle Effects'
+        - ''
+        - '&#00FFE6&lE&#00F5DC&lF&#00EBD2&lF&#00E1C8&lE&#00D7BE&lC&#00CDB4&lT&#00C3AA&lS&#00B9A0&l:'
+        - '&8❖ &fChoose from &eGlowing Auras'
+        - '&8❖ &fUnlock &aTrail Effects'
+        - '&8❖ &fStand out with &cCustom Emotes'
+        - ''
+        - '&8➟ &#00BBFF&lP&#00B6F5&lU&#00B0EB&lR&#00AAE1&lC&#00A5D7&lH&#009FCD&lA&#0099C3&lS&#0093B9&lE &#008EAF&lN&#0088A5&lO&#00839B&lW!'
+        click_commands:
+        - '[player] cosmetics menu '
+###############################################################
+      '3':
+        material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjhkN2VlNWY0NGMyNDc4ZmZlYmM0MTFmMTA3MDViYmFhNTA0NTY3NDVlMjYyMGVmNGVhOGUwYmZmMDc2MGVjNCJ9fX0='
+        slot: 12
+        display_name: '§x§0§0§F§F§1§7§lT§x§4§A§F§F§0§F§lA§x§9§5§F§F§0§8§lG§x§D§F§F§F§0§0§lS'
+        lore:
+        - ''
+        - '&#00FF17&lT&#00F915&lA&#00F314&lG&#00ED12&lS&#00E711&l &#00E10F&lS&#00DB0E&lT&#00D50C&lO&#00CF0B&lR&#00C90A&lE:'
+        - '&8❖ &fUnlock exclusive &aCustom Tags'
+        - '&8❖ &fChange your &eIdentity'
+        - '&8❖ &fStand out in chat with &2Rare Titles'
+        - ''
+        - '&#B5FF00&lP&#AEF900&lU&#A8F300&lR&#A1ED00&lC&#9BE700&lH&#94E100&lA&#8EDB00&lS&#87D500&lE&#81CF00&lS:'
+        - '&8❖ &fChoose from &6Legendary Tags'
+        - '&8❖ &fUnlock &dSpecial Rank Titles'
+        - '&8❖ &fShow off with &bUnique Nameplates'
+        - ''
+        - '&8➟ &#00FF17&lP&#00F915&lU&#00F314&lR&#00ED12&lC&#00E711&lH&#00E10F&lA&#00DB0E&lS&#00D50C&lE &#00CF0B&lN&#00C90A&lO&#00C309&lW!'
+        click_commands:
+        - '[player] tags'
+###############################################################
+      '6':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGRjMGY2ZjRiODFlZDc3YWJiYTVjODg1MjZmNTViNDZlNWE3ZDg4YjhjMDkzNWQ4ZGQyZWMyMjg3NTU4Nzk4MSJ9fX0=
+        slot: 14
+        display_name: '&#FB0808&lS&#FC0725&lP&#FC0641&lA&#FD055E&lW&#FD037B&lN&#FE0298&lE&#FE01B4&lR&#FF00D1&lS'
+        lore:
+        - ''
+        - '&#FB0808&lS&#FB0A0A&lp&#FB0C0C&la&#FB0E0E&lw&#FB1010&ln&#FB1212&le&#FB1414&lr&#FB1616&ls&#FB1818&l:'
+        - '&8❖ &fPurchase &cVirtual Spawners &fto farm mobs easily'
+        - '&8❖ &fEarn &6More Resources &ffor your island'
+        - '&8❖ &fUpgrade &dSpawners &ffor better drops'
+        - ''
+        - '&#FF00D1&lS&#F500CC&lP&#EC00C7&lA&#E200C2&lW&#D900BD&lN&#CF00B8&lE&#C600B3&lR &#BC00AE&lB&#B300A9&lO&#A900A4&lO&#A0009F&lS&#96009A&lT:'
+        - '&8❖ &fBuy &dLegendary Spawners &ffor rare mobs'
+        - '&8❖ &fUnlock &cExclusive Spawner Upgrades'
+        - '&8❖ &fEarn &bMore Money &fwith efficient farms'
+        - ''
+        - '&8➟ &#FB0808&lG&#FA0716&lE&#F90624&lT &#F80532&lY&#F70340&lO&#F6024E&lU&#F5015C&lR &#F4006A&lS&#F30078&lP&#F20086&lA&#F10094&lW&#F000A2&lN&#EF00B0&lE&#EE00BE&lR &#ED00CC&lN&#EC00DA&lO&#EB00E8&lW!'
+        click_commands:
+        - '[player] spawner'
+###############################################################
+      '7':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTA3NzM1YTM2ODZjYTNjNGQxOGZmY2IyNzMxYWUwOTAwZTc5YzhiMWQyNDkyZDZkMGMxYzJiOWI3N2Q2NTY4ZSJ9fX0=
+        slot: 15
+        display_name: '&#B5C531&lP&#9BCD35&lL&#81D638&lA&#67DE3C&lY&#4EE640&lT&#34EE44&lI&#1AF747&lM&#00FF4B&lE'
+        lore:
+        - ''
+        - '&#B5C531&lP&#B0C92F&lL&#AACD2D&lA&#A5D02A&lY&#9FD428&lT&#9AD826&lI&#94DC24&lM&#8FE021&lE &#89E41F&lL&#84E71D&lE&#7EEB1B&lV&#79EF18&lE&#73F316&lL&#6EF714&lS:'
+        - '&8❖ &fComplete &aPlaytime Milestones &fto earn rewards'
+        - '&8❖ &fReach &eHigher Levels &ffor exclusive perks'
+        - '&8❖ &fGrind &2More Time &fto unlock special bonuses'
+        - ''
+        - '&#B5C531&lR&#97CF35&lE&#79D83A&lW&#5BE23E&lA&#3CEC42&lR&#1EF547&lD&#00FF4B&lS:'
+        - '&8❖ &fEarn &aAdditional Hearts'
+        - '&8❖ &fClaim &eExclusive In-game Currency'
+        - '&8❖ &fReceive &6Rare Boosters'
+        - '&8❖ &fLevel Up with &bEXP Rewards'
+        - ''
+        - '&8➟ &#B5C531&lC&#A6CA33&lL&#97CF35&lA&#88D438&lI&#79D83A&lM &#5BE23E&lR&#4BE740&lE&#3CEC42&lW&#2DF145&lA&#1EF547&lR&#0FFA49&lD&#00FF4B&lS!	'
+        click_commands:
+        - '[player] playtimee'
+###############################################################
+      '8':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWFmMjU4ZGI3MjEzMGJmZDk3ZDIxOGM4OTRiYTA4MTQ5NmQyNGQ4NTZkYzYwNDFkMTk2MDZmZmZiNGFiZjJhYyJ9fX0=
+        slot: 16
+        display_name: '&#31C5AF&lR&#25CDC3&lA&#19D5D7&lN&#0CDCEB&lK&#00E4FF&lS'
+        lore:
+        - ''
+        - '&#31C5AF&lS&#2EC7B2&lE&#2AC9B5&lR&#27CCB8&lV&#24CEBB&lE&#20D0BE&lR &#1DD3C1&lR&#19D5C4&lA&#16D7C7&lN&#12DACB&lK&#0FDCCE&lS:'
+        - '&8❖ &fPurchase &bExclusive Ranks &ffor premium perks'
+        - '&8❖ &fUnlock &6Special Commands &ffor extra features'
+        - '&8❖ &fStand out with &dCustom Tags &fin chat'
+        - ''
+        - '&#00E4FF&lP&#00DEFA&lE&#00D8F5&lR&#00D2F0&lK&#00CCEB&lS:'
+        - '&8❖ &fGain &aExtra Homes &fand teleportation perks'
+        - '&8❖ &fGet &eIncreased Coin Bonuses'
+        - '&8❖ &fEarn &6EXP Multipliers &ffor faster leveling'
+        - '&8❖ &fAccess &bExclusive Kits &ffor ranked players'
+        - ''
+        - '&8➟ &#31C5AF&lU&#2EC7B2&lP&#2AC9B5&lG&#27CCB8&lR&#24CEBB&lA&#20D0BE&lD&#1DD3C1&lE &#19D5C4&lT&#16D7C7&lO &#12DACB&lU&#0FDCCE&lN&#0BDFD1&lL&#08E1D4&lO&#04E3D7&lC&#01E6DA&lK!'
+        click_commands:
+        - '[player] perks'
+###############################################################
+      '9':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGM0ODA0NGU5MzdjMDQ0OTIwZWMwZDUzN2NmYjMxZDg5ZDA3YTUxNzI0ZjM4ZGIxOWY4YmY3Y2M3MjkzZDY1ZCJ9fX0=
+        slot: 25
+        display_name: '&#FF8D00&lK&#F1B300&lI&#E2D900&lT&#D4FF00&lS'
+        lore:
+        - ''
+        - '&#FF8D00&lK&#FA8900&lI&#F58400&lT&#F08000&lS &#EB7B00&lM&#E67700&lE&#E17300&lN&#DC6E00&lU:'
+        - '&8❖ &fClaim &6Powerful Kits &ffor an advantage'
+        - '&8❖ &fUnlock &eExclusive Items &fwith rank-based kits'
+        - '&8❖ &fGet &aDaily &fand &bWeekly Kits &fto stay ahead'
+        - ''
+        - '&#D4FF00&lR&#CFFF03&lE&#CBFF05&lW&#C6FF08&lA&#C2FF0A&lR&#BDFF0D&lD&#B9FF0F&lS:'
+        - '&8❖ &fReceive &aPremium Gear &fand tools'
+        - '&8❖ &fEarn &eExtra Currency &fwith special kits'
+        - '&8❖ &fUnlock &6Rare Loot &ffor enhanced gameplay'
+        - '&8❖ &fUpgrade to &bHigher Tiers &ffor better rewards'
+        - ''
+        - '&8➟ &#FF8D00&lC&#FA8900&lL&#F58400&lA&#F08000&lI&#EB7B00&lM &#E67700&lY&#E17300&lO&#DC6E00&lU&#D76A00&lR &#D26600&lK&#CD6100&lI&#C85D00&lT &e&lN&#E9F800&lO&#DEFF00&lW!'
+        click_commands:
+        - '[player] kits'
+###############################################################
+      '11':
+        material: head-%player_name%
+        slot: 19
+        display_name: '&#FFFE00&lP&#FFD41F&lR&#FFA93F&lO&#FF7F5E&lF&#FF557D&lI&#FF2A9D&lL&#FF00BC&lE'
+        lore:
+        - ''
+        - '&#FFFE00&lU&#FAF803&lS&#F6F306&lE&#F1ED09&lR &#ECE80C&lP&#E8E20F&lR&#E3DD12&lO&#DED815&lF&#DAD218&lI&#D5CD1B&lL&#D0C71E&lE:'
+        - '&8❖ &fView your &ePersonal Stats &fand achievements'
+        - '&8❖ &fTrack &6Total Playtime &fand milestones'
+        - '&8❖ &fCheck your &aEconomy Balance &fand earnings'
+        - ''
+        - '&#FF00BC&lS&#FA00B8&lT&#F500B4&lA&#F000B0&lT&#EB00AC&lS:'
+        - '&8❖ &fTotal &bKills &fand &cDeaths'
+        - '&8❖ &fYour &6Current Rank &fand &aLevel'
+        - '&8❖ &fSee your &dAchievements &ffor bragging rights'
+        - '&8❖ &fCheck your &eCoin Balance &fand total wealth'
+        - ''
+        - '&8➟ &#FFFE00&lK&#FAF803&lE&#F6F306&lE&#F1ED09&lP &#ECE80C&lG&#E8E20F&lR&#E3DD12&lI&#DED815&lN&#DAD218&lD&#D5CD1B&lI&#D0C71E&lNG &#FA00B8&lY&#F500B4&lO&#F000B0&lU&#EB00AC&lR &#E600A8&lS&#E100A4&lT&#DC00A0&lA&#D7009C&lT&#D20098&lS!'
+        click_commands:
+        - '[player] profile'
+###############################################################
+      '12':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2I5NDg0M2QzNDBhYmFkYmQ2NDAxZWY0ZWM3NGRjZWM0YjY2OTY2MTA2NWJkMWEwMWY5YTU5MDVhODkxOWM3MiJ9fX0=
+        slot: 20
+        display_name: '&#0068FF&lD&#0076FF&lI&#0083FF&lS&#0091FF&lC&#009EFF&lO&#00ACFF&lR&#00B9FF&lD'
+        lore:
+        - ''
+        - '&#0068FF&lO&#026CFF&lF&#0570FF&lF&#0874FF&lI&#0A78FF&lC&#0D7CFF&lI&#107FFF&lA&#1383FF&lL &#1687FF&lD&#188BFF&lI&#1B8FFF&lS&#1E93FF&lC&#2197FF&lO&#249BFF&lR&#269FFF&lD:'
+        - '&8❖ &fJoin our &9Discord Server &ffor updates'
+        - '&8❖ &fChat with the &bCommunity &fand staff'
+        - '&8❖ &fParticipate in &6Exclusive Events &fand giveaways'
+        - ''
+        - '&#00B9FF&lBENEFITS:'
+        - '&8❖ &fGet &aSupport &ffrom staff members'
+        - '&8❖ &fStay updated on &eServer Announcements'
+        - '&8❖ &fConnect with &bOther Players &feasily'
+        - '&8❖ &fEnjoy &dVoice Chats &fand discussions'
+        - ''
+        - '&8➟ &#0068FF&lC&#026CFF&lL&#0570FF&lI&#0874FF&lC&#0A78FF&lK &#00B9FF&lT&#00B5FC&lO &#00B1F8&lJ&#00ADF5&lO&#00A9F1&lI&#00A5EE&lN &#00A1EA&lN&#009DE7&lO&#0099E3&lW!'
+        click_commands:
+        - '[player] discord'
+        - '[close]'
+###############################################################
+      '13':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmUwMTlhMzQ1YTRkYzY0NTFkYWVjOWVhYTFiODA0NjY0NGU0NTM1ZTNlYTVjNzg4M2Q5Yzg4MGZmZmFkMmNiZiJ9fX0=
+        slot: 24
+        display_name: '&#D8FF00&lC&#C0FF10&lR&#A8FF21&lA&#90FF31&lT&#78FF41&lE &#48FF62&lK&#30FF72&lE&#18FF83&lY&#00FF93&lS'
+        lore:
+        - ''
+        - '&#D8FF00&lC&#D3FA03&lR&#CEF506&lA&#C9F008&lT&#C4EB0B&lE &#BFE60E&lK&#BAE111&lE&#B5DC14&lY&#B0D717&lS:'
+        - '&8❖ &fPurchase &6Crate Keys &fto unlock rewards'
+        - '&8❖ &fOpen &eLoot Crates &ffor powerful gear'
+        - '&8❖ &fWin &aExclusive Items &fand rare perks'
+        - ''
+        - '&#AADC1A&lR&#A5D71D&lE&#A0D220&lW&#9BCD23&lA&#96C826&lR&#91C329&lD&#8CBE2C&lS:'
+        - '&8❖ &fUnlock &bLegendary Weapons &fand tools'
+        - '&8❖ &fReceive &dSpecial Currency &fto trade'
+        - '&8❖ &fGet &6Premium Kits &fand rare loot'
+        - '&8❖ &fChance to win &eExclusive Ranks &fand cosmetics'
+        - ''
+        - '&8➟ &#D8FF00&lC&#D3FA03&lL&#CEF506&lA&#C9F008&lI&#C4EB0B&lM &#BFE60E&lY&#BAE111&lO&#B5DC14&lU&#B0D717&lR &#AADC1A&lK&#A5D71D&lE&#A0D220&lY &#9BCD23&lN&#96C826&lO&#91C329&lW!'
+        click_commands:
+        - '[player] keys'
+###############################################################
+      '14':
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2ZhZjkxMDU4ODlkZDIwYzUxOGE0MGFjYjM5YmRhNDMzZjQwZTRlMTE0YWVlZmNmNDBmYTVhNjE4ZDk0YjlkIn19fQ==
+        slot: 13
+        display_name: '&#7100FF&lD&#6900FF&lA&#6100FF&lI&#5A00FF&lL&#5200FF&lY &#4200FF&lS&#3B00FF&lP&#3300FF&lI&#2B00FF&lN'
+        lore:
+        - ''
+        - '&#7100FF&lD&#6A00F8&lA&#6400F2&lI&#5E00EC&lL&#5800E6&lY &#5100E0&lR&#4B00DA&lE&#4500D4&lW&#3F00CE&lA&#3900C8&lR&#3200C2&lD&#2C00BC&lS:'
+        - '&8❖ &fClaim your &dDaily Rewards &fevery 24 hours'
+        - '&8❖ &fGet &aFree Coins &fand &bExclusive Items'
+        - '&8❖ &fUnlock &5Better Rewards &fwith streaks'
+        - ''
+        - '&#2800B7&lB&#2400B2&lE&#2000AD&lN&#1C00A8&lE&#1800A3&lF&#14009E&lI&#100099&lT&#0C0094&lS:'
+        - '&8❖ &fHigher &9Streaks &fmean better rewards'
+        - '&8❖ &fWin &aExtra Hearts &fand special loot'
+        - '&8❖ &fUnlock &dExclusive Bonuses &fevery week'
+        - '&8❖ &fEarn &5Crate Keys &fas part of daily claims'
+        - ''
+        - '&8➟ &#7100FF&lC&#6A00F8&lL&#6400F2&lA&#5E00EC&lI&#5800E6&lM &#5100E0&lY&#4B00DA&lO&#4500D4&lU&#3F00CE&lR &#3900C8&lD&#3200C2&lA&#2C00BC&lI&#2800B7&lL&#2400B2&lY &#2000AD&lR&#1C00A8&lE&#1800A3&lW&#14009E&lA&#100099&lR&#0C0094&lD&#08008F&lS &#04008A&lN&#000085&lO&#000080&lW!'
+        click_commands:
+        - '[player] daily'
+###############################################################
+ 
+###############################################################                            
+      GLASS-LIGHT-BLUE:
+        material: black_stained_glass_pane
+        display_name: '&f'
+        slots:
+        - 0
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 17
+        - 18
+        - 21
+        - 23
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+

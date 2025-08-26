@@ -1,0 +1,53 @@
+panels:
+  tracker_recipe:
+    perm: default
+    rows: 5
+    title: '&0☀ | ʙᴏᴜɴᴛʏ ᴛʀᴀᴄᴋᴇʀ ʀᴇᴄɪᴘᴇ'
+    empty: BLACK_STAINED_GLASS_PANE
+    item:
+      '12':
+        material: AMETHYST_SHARD
+        stack: 1
+        name: ''
+      '13':
+        material: SPYGLASS
+        stack: 1
+        name: ''
+      '20':
+        material: AMETHYST_SHARD
+        stack: 1
+        name: ''
+      '21':
+        material: COMPASS
+        stack: 1
+        name: ''
+      '22':
+        material: AMETHYST_SHARD
+        stack: 1
+        name: ''
+      '24':
+        material: COMPASS
+        stack: 1
+        name: '&b🔍 | Empty Bounty Tracker'
+        lore:
+        - ''
+        - '&7 Hold the tracker and '
+        - '&7 link a user to the command:'
+        - ''
+        - '&6 → /bounty tracker (player)'
+        - ''
+      '29':
+        material: AMETHYST_SHARD
+        stack: 1
+        name: ''
+      '30':
+        material: AMETHYST_SHARD
+        stack: 1
+        name: ''
+
+      '36':
+        material: BARRIER
+        stack: 1
+        name: '&c← ʙᴀᴄᴋ ᴛᴏ ᴍᴇɴᴜ'
+        commands:
+        - 'sudo= cp tracker'

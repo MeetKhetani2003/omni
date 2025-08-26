@@ -1,0 +1,5 @@
+name: DevilWater_MvM
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

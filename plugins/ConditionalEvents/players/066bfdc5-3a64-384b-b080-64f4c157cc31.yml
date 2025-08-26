@@ -1,0 +1,5 @@
+name: Furious_007
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

@@ -1,0 +1,9 @@
+patterns:
+  - type: command
+    executor: console
+    command: eco give {player} %math_0_{level}*10000%
+    message: \n &6 +%math_0_{level}*10000% ⛁ 
+    pattern:
+      start: 5
+      interval: 5
+levels:

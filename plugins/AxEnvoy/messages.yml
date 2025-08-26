@@ -1,0 +1,48 @@
+messages:
+  prefix: '<#5AB2FF>&lᴇɴᴠᴏʏꜱ &f• '
+  collect: '&f%player% <#A0DEFF>collected a %crate% <#A0DEFF>crate! &cBut fear not, there is still &f%amount% &cleft!'
+  start:
+    one: <#A0DEFF>An envoy event began! A crate spawned at &f/warp envoy!
+    multiple: <#A0DEFF>An envoy event began! &f%amount% <#A0DEFF>crates spawned around &f/warp envoy!
+  flare-start:
+    one: '&f%player% <#A0DEFF>started an envoy! A crate spawned at &f/warp envoy!'
+    multiple: '&f%player% <#A0DEFF>started an envoy! &f%amount% <#A0DEFF>crates spawned around &f/warp envoy'
+  set-center: <#A0DEFF>Set center to your location!
+  set-predefined: <#A0DEFF>You added a predefined spawn to this envoy!
+  remove-predefined: <#A0DEFF>You removed a predefined spawn from this envoy!
+  stopped: <#A0DEFF>The envoy was forcefully stopped.
+  cooldown: <#A0DEFF>You need to wait &f%cooldown% <#A0DEFF>seconds before opening %crate%<#A0DEFF>!
+  ended: <#A0DEFF>The event has ended!
+  already-active: <#A0DEFF>This event is already running!
+  flare-disabled: <#A0DEFF>This envoy''s flare is disabled!
+  reload: '<#A0DEFF>Reloaded! Took: &f%time% <#A0DEFF>ms!'
+  no-envoy-found: <#A0DEFF>There is no loaded envoy named that!
+  alert: <#A0DEFF>An envoy event will start in &f%time%<#A0DEFF>! Get ready! &f/warp envoy
+  not-enough-autostart: <#A0DEFF>There weren''t enough people to auto-start an envoy event! Rescheduling!
+  crate-spawn-message: <#A0DEFF>A crate spawned at &f%location%!
+  location-format: '&f%world% %x% %y% %z%'
+  start-time: <#A0DEFF>There is %time% left until &f%envoy% <#A0DEFF>starts!
+  toggle:
+    on: '&aYou have enabled the envoy collect messages!'
+    off: '&cYou have disabled the envoy collect messages!'
+  editor:
+    join: You have entered the editor!
+    leave: You have left the editor!
+  placeholder:
+    running: '&aRunning!'
+    not-running: '&cNot running'
+    remaining: '%remaining% crates left'
+    remaining-time: '%time%'
+    until-next: '%time%'
+  time:
+    day: d
+    hour: h
+    minute: m
+    second: s
+  updatecheck:
+    message:
+    - <#00FF00>A new version of the plugin is available! <white><click:open_url:'https://modrinth.com/plugin/axenvoys/version/<version>'><u>Download it on <#00FF00>Modrinth!</u></click>
+    - '<gray>Changelog:'
+    - <changelog>
+    changelog-version: '<white><version>:'
+    changelog: <white><changelog-entry>

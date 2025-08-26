@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "breeding"
+    amount: 64
+    mob: 'CHICKEN'
+display:
+  name: "&6📖 &f| &eBreeder #3"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Breed 64 chickens "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 30,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/64 chickens raised"
+  type: "LEAD"
+
+rewards:
+  - "eco give {player} 30000"
+
+placeholders:
+  description: "&7Breed 64 chickens."
+  progress: " &8- &f{quest:progress}&7/64 chickens raised"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 chickens raised"
+
+options:
+  category: "weekly"
+  requires:
+    - "wbreeding2"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 9

@@ -1,0 +1,149 @@
+name: Builders
+description: ''
+open: false
+pvp: false
+home: world:-3242.900799005042:65.0:-3899.303699117798:-146.932:46.099747
+color: '6'
+chests: []
+players:
+- 63872df2-e768-3536-b34d-86e4bc3ed7c6,OWNER
+level: 1
+tag: ''
+echest:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: COBBLESTONE
+    amount: 2
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      stored-enchants:
+        minecraft:silk_chest: 1
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      stored-enchants:
+        minecraft:lucky_miner: 3
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: GLOW_BERRIES
+    amount: 15
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: DIAMOND_HOE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:efficiency: 4
+        minecraft:fortune: 3
+      Damage: 166
+  '5':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      stored-enchants:
+        minecraft:density: 4
+  '6':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: SCULK
+    amount: 9
+  '7':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: DIAMOND_LEGGINGS
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+        minecraft:restore: 4
+        minecraft:unbreaking: 3
+  '8':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: COAL
+    amount: 24
+  '9':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: BOOK
+    amount: 18
+  '10':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: ECHO_SHARD
+    amount: 6
+  '11':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: AMETHYST_SHARD
+    amount: 7
+  '12':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: SOUL_TORCH
+    amount: 7
+  '13':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: SCULK_SENSOR
+    amount: 5
+  '14':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: EXPERIENCE_BOTTLE
+    amount: 6
+  '15':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: BONE
+    amount: 30
+  '16':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      stored-enchants:
+        minecraft:swift_sneak: 3
+  '17':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: DIAMOND_HOE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:efficiency: 4
+        minecraft:restore: 4
+        minecraft:silk_touch: 1
+      Damage: 59
+  '18':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: NAME_TAG
+  '19':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: DISC_FRAGMENT_5
+    amount: 7
+warps:
+- money;world:-1675.0948520553718:64.0:-3476.4809839882046:94.96954:31.911848
+score: 4

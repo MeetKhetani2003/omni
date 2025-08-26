@@ -1,0 +1,11 @@
+quest-progress:
+  miner:
+    started: true
+    started-date: 1754826165508
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+        progress: 26

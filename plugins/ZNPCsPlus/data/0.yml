@@ -1,0 +1,32 @@
+id: '0'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: ee363616-38a9-49aa-b93c-bf56261cf12b
+world: Spawn
+location:
+  x: 75.50577501153951
+  y: 84.0
+  z: 105.59902057805076
+  yaw: 179.6906
+  pitch: -2.0199008
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin: fetching;jobs
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  look: CLOSEST_PLAYER
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines:
+  - '&#09b6f7🪓 &f| &#09b6f7&lᴊᴏʙꜱ &f| &#09b6f7⛏'
+  - '&#cdcdcd(/jobs)'
+  - '&fᴇᴀʀɴ &#09b6f7ᴍᴏɴᴇʏ &fʙʏ ᴊᴏɪɴɪɴɢ &#09b6f7ᴊᴏʙꜱ'
+  - ''
+  - '&#09b6f7↓ ᴄʟɪᴄᴋ ʜᴇʀᴇ ↓'
+actions:
+- lol.pyr.znpcsplus.interaction.playerchat.PlayerChatAction;L2pvYnM=;0;ANY_CLICK;0

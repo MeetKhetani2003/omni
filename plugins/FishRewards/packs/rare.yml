@@ -1,0 +1,191 @@
+Pack:
+  displayname: '&b&lRARE'
+  custommodeldata: 0
+  chance: 5
+  effect:
+    type: BALL
+    colors:
+    - BLUE
+    - YELLOW
+  canseerewards: true
+  rewards:
+    '1':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: ENCHANTED_GOLDEN_APPLE
+        amount: 3
+      type: item
+      chance: 15
+    '2':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            minecraft:efficiency: 5
+      type: item
+      chance: 50
+    '3':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: DIAMOND_HORSE_ARMOR
+      type: item
+      chance: 50
+    '4':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            minecraft:fortune: 3
+      type: item
+      chance: 50
+    '5':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: SADDLE
+      type: item
+      chance: 50
+    '6':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: NAME_TAG
+      type: item
+      chance: 50
+    '7':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            minecraft:mending: 1
+      type: item
+      chance: 50
+    '8':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+      type: item
+      chance: 50
+    '9':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            minecraft:infinity: 1
+      type: item
+      chance: 50
+    '10':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: EXPERIENCE_BOTTLE
+        amount: 64
+      type: item
+      chance: 50
+    '11':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            minecraft:looting: 3
+      type: item
+      chance: 50
+    '12':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: LEATHER_HELMET
+      type: item
+      chance: 50
+    '13':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            minecraft:silk_touch: 1
+      type: item
+      chance: 50
+    '14':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: LEATHER_BOOTS
+      type: item
+      chance: 50
+    '15':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            minecraft:protection: 4
+      type: item
+      chance: 50
+    '16':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: LEATHER_CHESTPLATE
+      type: item
+      chance: 50
+    '17':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: GOLDEN_APPLE
+        amount: 8
+      type: item
+      chance: 50
+    '18':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            minecraft:sharpness: 5
+      type: item
+      chance: 50
+    '19':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3955
+        type: LEATHER_LEGGINGS
+      type: item
+      chance: 50
+    '20':
+      type: command
+      command: lp user {player} parent addtemp vip 1h
+      chance: 40

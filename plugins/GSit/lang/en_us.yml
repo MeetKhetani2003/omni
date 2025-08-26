@@ -1,0 +1,58 @@
+Plugin:
+  
+  plugin-enabled: '&b The plugin was successfully enabled.'
+  plugin-link: '&b Link with&6 %Link%&b successful!'
+  plugin-update: |-
+    &b New version available:&6 %NewVersion%&b!
+    &b Current version:&6 %Version%&b!
+    &b Download the latest version:
+    &6 %Path%
+  plugin-data: '&c A connection to the data storage could not be established. Please check the server console!'
+  plugin-version: '&c The plugin can''t be used with this server version! (&b%Version%&c)'
+  plugin-reload: '&b The plugin was successfully reloaded.'
+  plugin-disabled: '&b The plugin was successfully disabled.'
+  plugin-prefix: '&7[&6GSit&7]'
+
+
+
+Messages:
+  
+  command-permission-error: '&c You don''t have permission to use this command!'
+  command-sender-error: '&c You can''t run this command!'
+  command-version-error: |-
+    &c Outdated server version! (&b%Version%&c)
+    &c Upgrade the server to use this feature!
+  
+  command-gsit-toggle-on: '&b You have enabled&6 sit&b click-interactions.'
+  command-gsit-toggle-off: '&b You have disabled&6 sit&b click-interactions.'
+  command-gsit-playertoggle-on: '&b You have enabled&6 playersit&b click-interactions.'
+  command-gsit-playertoggle-off: '&b You have disabled&6 playersit&b click-interactions.'
+  command-gcrawl-toggle-on: '&b You have enabled&6 crawl&b double-sneak.'
+  command-gcrawl-toggle-off: '&b You have disabled&6 crawl&b double-sneak.'
+  
+  action-sit-now-error: '&c You can''t sit right now!'
+  action-sit-world-error: '&c You can''t sit in this world!'
+  action-sit-location-error: '&c You can''t sit here!'
+  action-sit-safe-error: '&c It''s not safe to sit here!'
+  action-sit-region-error: '&c You can''t sit in this region!'
+  action-sit-kick-error: '&c Someone is already sitting here!'
+  action-sit-error: '&c Due to an error you can''t sit here!'
+  action-sit-info: '&6<lang:key.sneak>&b to get up'
+  
+  action-playersit-info: '&6<lang:key.sneak>&b to get up'
+  
+  action-pose-now-error: '&c You can''t pose right now!'
+  action-pose-world-error: '&c You can''t pose in this world!'
+  action-pose-location-error: '&c You can''t pose here!'
+  action-pose-safe-error: '&c It''s not safe to pose here!'
+  action-pose-region-error: '&c You can''t pose in this region!'
+  action-pose-kick-error: '&c Someone is already posing here!'
+  action-pose-error: '&c Due to an error you can''t pose here!'
+  action-pose-info: '&6<lang:key.sneak>&b to get up'
+  
+  action-crawl-now-error: '&c You can''t crawl right now!'
+  action-crawl-world-error: '&c You can''t crawl in this world!'
+  action-crawl-region-error: '&c You can''t crawl in this region!'
+  action-crawl-info: '&6<lang:key.sneak>&b to get up'
+  
+  action-blocked-error: '&c You are not allowed to run this command right now!'

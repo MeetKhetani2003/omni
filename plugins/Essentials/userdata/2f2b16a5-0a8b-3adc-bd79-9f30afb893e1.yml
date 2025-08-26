@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 104.28.210.148
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755535291290
+  login: 1755535024723
+money: '0'
+last-account-name: MrShadow_v2
+lastlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: 2813.660530007039
+  y: 73.0
+  z: 2122.963953528
+  yaw: -83.13628387451172
+  pitch: 14.966666221618652
+logoutlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: -3783.7606752060124
+  y: 63.0
+  z: -3937.6413671813143
+  yaw: -115.53501892089844
+  pitch: 10.799802780151367

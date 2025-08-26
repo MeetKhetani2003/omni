@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "fishing"
+    amount: 700
+    item: SALMON
+display:
+  name: "&#FF4646📖 &f| &#FF8585Fisherman #16"
+  lore-normal:
+    - ""
+    - " &#FF4646📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FF8585 • &7Catch 700 Salmon "
+    - ""
+    - " &#FF4646🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FF8585 • 137,634.41 ⛃ "
+    - " &#FF8585 • 35 EXP "
+  lore-started:
+    - ""
+    - " &#FF4646📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FF8585 • &a{quest:progress}&7/700 Salmon caught"
+  type: "fishing_rod"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 137,634.41"
+  - "xp give {player} 35l"
+
+placeholders:
+  description: "&7Catch 700 Salmon."
+  progress: " &8- &f{quest:progress}&7/700 Salmon caught"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/700 Salmon caught"
+
+options:
+  category: "fisherman"
+  requires:
+    - "fisherman15"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 16

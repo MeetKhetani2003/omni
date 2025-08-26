@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "walking"
+    distance: 60000
+    mode: elytra
+display:
+  name: "&#35635B📖 &f| &#529471Glider #12"
+  lore-normal:
+    - ""
+    - " &#35635B📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#529471 • &7Fly with elytra 60,000 metres "
+    - ""
+    - " &#35635B🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#529471 • 47,741.94 ⛃ "
+    - " &#529471 • 20 EXP "
+  lore-started:
+    - ""
+    - " &#35635B📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#529471 • &a{quest:progress}&7/60,000 metres traveled"
+  type: "ELYTRA"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 47,741.94"
+  - "xp give {player} 20l"
+
+placeholders:
+  description: "&7Fly with elytra 60,000 metres."
+  progress: " &8- &f{quest:progress}&7/60,000 metres traveled"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/60,000 metres traveled"
+
+options:
+  category: "glider"
+  requires:
+    - "glider11"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 12

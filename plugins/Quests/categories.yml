@@ -1,0 +1,191 @@
+# -----------------------------------------------------------
+#  Categories
+#  ----------
+#
+#  Categories are a way of grouping quests.
+#  When a player uses /quests, a menu of categories will be presented to them.
+#  When a player clicks on a category, a list of quests under that category will show.
+#  If categories are disabled, all quests will be shown under one big GUI.
+#  Players can access specific categories by command using /quests c [category].
+#  If a quest does not have a category, it will not be shown.
+# -----------------------------------------------------------
+categories:
+  daily: # 50k max - 60 xp max
+    display:
+      name: "&a✉ &f| &aᴅᴀɪʟʏ ǫᴜᴇꜱᴛꜱ"
+      lore:
+        - "&7   Start and complete  "
+        - "&7 quests every 24 hours. "
+        - ""
+        - "&a• &fᴅɪꜰꜰɪᴄᴜʟᴛʏ: &aEasy"
+        - "&a• &fᴛᴏᴛᴀʟ ǫᴜᴇꜱᴛꜱ: &6%quests_category:daily_all% "
+        - "&a• &fᴛᴏᴛᴀʟ ʀᴇᴡᴀʀᴅꜱ: &a(100k ⛃)"
+        - "&c"
+        - "&a → Click to view daily quests ← "
+        - "&c"
+      type: "CLOCK"
+  weekly: #450k max - 500 xp max
+    display:
+      name: "&6✉ &f| &eᴡᴇᴇᴋʟʏ ǫᴜᴇꜱᴛꜱ"
+      lore:
+        - "&7   Start and complete  "
+        - "&7 quests every 7 days. "
+        - ""
+        - "&6• &fᴅɪꜰꜰɪᴄᴜʟᴛʏ: &eMedium"
+        - "&6• &fᴛᴏᴛᴀʟ ǫᴜᴇꜱᴛꜱ: &a%quests_category:weekly_all% "
+        - "&6• &fᴛᴏᴛᴀʟ ʀᴇᴡᴀʀᴅꜱ: &e(850k ⛃)"
+        - "&c"
+        - "&e → Click to view weekly quests ← "
+        - "&c"
+      type: "COMPASS"
+  killer:
+    display:
+      name: "&4✉ &f| &cᴋɪʟʟᴇʀ ǫᴜᴇꜱᴛꜱ"
+      lore:
+        - "&7   Start and complete "
+        - "&7 quests every 15 days. "
+        - ""
+        - "&4• &fᴅɪꜰꜰɪᴄᴜʟᴛʏ: &cHard"
+        - "&4• &fᴛᴏᴛᴀʟ ǫᴜᴇꜱᴛꜱ: &a%quests_category:killer_all% "
+        - "&4• &fᴛᴏᴛᴀʟ ʀᴇᴡᴀʀᴅꜱ: &c(6M ⛃) &f- &c(500 Exp) &f- &cBadge "
+        - "&c"
+        - "&c → Click to view quests ← "
+        - "&c"
+      type: "NETHERITE_SWORD"
+      itemflags:
+       - "HIDE_ATTRIBUTES"
+  hunter:
+    display:
+      name: "&#50B498✉ &f| &#9CDBA6ʜᴜɴᴛɪɴɢ ǫᴜᴇꜱᴛꜱ"
+      lore:
+        - "&7   Start and complete "
+        - "&7 quests every 15 days. "
+        - ""
+        - "&#50B498• &fᴅɪꜰꜰɪᴄᴜʟᴛʏ: &#9CDBA6Hard"
+        - "&#50B498• &fᴛᴏᴛᴀʟ ǫᴜᴇꜱᴛꜱ: &a%quests_category:hunter_all% "
+        - "&#50B498• &fᴛᴏᴛᴀʟ ʀᴇᴡᴀʀᴅꜱ: &#9CDBA6(7M ⛃) &f- &#9CDBA6(1550 Exp) &f- &#9CDBA6Badge "
+        - "&c"
+        - "&#9CDBA6 → Click to view quests ← "
+        - "&c"
+      type: "CROSSBOW"
+      itemflags:
+       - "HIDE_ATTRIBUTES"
+  miner:
+    display:
+      name: "&#FFBF78✉ &f| &#FFEEA9ᴍɪɴɪɴɢ ǫᴜᴇꜱᴛꜱ"
+      lore:
+        - "&7   Start and complete "
+        - "&7 quests every 15 days. "
+        - ""
+        - "&#FFBF78• &fᴅɪꜰꜰɪᴄᴜʟᴛʏ: &#FFEEA9Hard"
+        - "&#FFBF78• &fᴛᴏᴛᴀʟ ǫᴜᴇꜱᴛꜱ: &a%quests_category:miner_all% "
+        - "&#FFBF78• &fᴛᴏᴛᴀʟ ʀᴇᴡᴀʀᴅꜱ: &#FFEEA9(3M ⛃) &f- &#FFEEA9(850 Exp) &f- &#FFEEA9Badge "
+        - "&c"
+        - "&#FFEEA9 → Click to view quests ← "
+        - "&c"
+      type: "DIAMOND_PICKAXE"
+      itemflags:
+       - "HIDE_ATTRIBUTES"
+  builder:
+    display:
+      name: "&#5AB2FF✉ &f| &#A0DEFFʙᴜɪʟᴅɪɴɢ ǫᴜᴇꜱᴛꜱ"
+      lore:
+        - "&7   Start and complete "
+        - "&7 quests every 15 days. "
+        - ""
+        - "&#5AB2FF• &fᴅɪꜰꜰɪᴄᴜʟᴛʏ: &#A0DEFFHard"
+        - "&#5AB2FF• &fᴛᴏᴛᴀʟ ǫᴜᴇꜱᴛꜱ: &a%quests_category:builder_all% "
+        - "&#5AB2FF• &fᴛᴏᴛᴀʟ ʀᴇᴡᴀʀᴅꜱ: &#A0DEFF(3M ⛃) &f- &#A0DEFF(805 Exp) &f- &#A0DEFFBadge "
+        - "&c"
+        - "&#A0DEFF → Click to view quests ← "
+        - "&c"
+      type: "BRICKS"
+  explorer:
+    display:
+      name: "&#9EB23B✉ &f| &#C7D36Fᴇxᴘʟᴏʀɪɴɢ ǫᴜᴇꜱᴛꜱ"
+      lore:
+        - "&7   Start and complete "
+        - "&7 quests every 15 days. "
+        - ""
+        - "&#9EB23B• &fᴅɪꜰꜰɪᴄᴜʟᴛʏ: &#C7D36FHard"
+        - "&#9EB23B• &fᴛᴏᴛᴀʟ ǫᴜᴇꜱᴛꜱ: &a%quests_category:explorer_all% "
+        - "&#9EB23B• &fᴛᴏᴛᴀʟ ʀᴇᴡᴀʀᴅꜱ: &#C7D36F(1.85M ⛃) &f- &#C7D36F(900 Exp) &f- &#C7D36FBadge "
+        - "&c"
+        - "&#C7D36F → Click to view quests ← "
+        - "&c"
+      type: "SPYGLASS"
+  glider:
+    display:
+      name: "&#35635B✉ &f| &#529471ɢʟɪᴅɪɴɢ ǫᴜᴇꜱᴛꜱ"
+      lore:
+        - "&7   Start and complete "
+        - "&7 quests every 15 days. "
+        - ""
+        - "&#35635B• &fᴅɪꜰꜰɪᴄᴜʟᴛʏ: &#529471Hard"
+        - "&#35635B• &fᴛᴏᴛᴀʟ ǫᴜᴇꜱᴛꜱ: &a%quests_category:glider_all% "
+        - "&#35635B• &fᴛᴏᴛᴀʟ ʀᴇᴡᴀʀᴅꜱ: &#529471(1.85M ⛃) &f- &#529471(900 Exp) &f- &#529471Badge "
+        - "&c"
+        - "&#529471 → Click to view quests ← "
+        - "&c"
+      type: "ELYTRA"
+  lumberjack:
+    display:
+      name: "&#AACB73✉ &f| &#CDE990ʟᴜᴍʙᴇʀᴊᴀᴄᴋɪɴɢ ǫᴜᴇꜱᴛꜱ"
+      lore:
+        - "&7   Start and complete "
+        - "&7 quests every 15 days. "
+        - ""
+        - "&#AACB73• &fᴅɪꜰꜰɪᴄᴜʟᴛʏ: &#CDE990Hard"
+        - "&#AACB73• &fᴛᴏᴛᴀʟ ǫᴜᴇꜱᴛꜱ: &a%quests_category:lumberjack_all% "
+        - "&#AACB73• &fᴛᴏᴛᴀʟ ʀᴇᴡᴀʀᴅꜱ: &#CDE990(2M ⛃) &f- &#CDE990(1000 Exp) &f- &#CDE990Badge "
+        - "&c"
+        - "&#CDE990 → Click to view quests ← "
+        - "&c"
+      type: "IRON_AXE"
+      itemflags:
+       - "HIDE_ATTRIBUTES"
+  farmer:
+    display:
+      name: "&#C58940✉ &f| &#E5BA73ꜰᴀʀᴍɪɴɢ ǫᴜᴇꜱᴛꜱ"
+      lore:
+        - "&7   Start and complete "
+        - "&7 quests every 15 days. "
+        - ""
+        - "&#C58940• &fᴅɪꜰꜰɪᴄᴜʟᴛʏ: &#E5BA73Hard"
+        - "&#C58940• &fᴛᴏᴛᴀʟ ǫᴜᴇꜱᴛꜱ: &a%quests_category:farmer_all% "
+        - "&#C58940• &fᴛᴏᴛᴀʟ ʀᴇᴡᴀʀᴅꜱ: &#E5BA73(3.5M ⛃) &f- &#E5BA73(780 Exp) &f- &#E5BA73Badge "
+        - "&c"
+        - "&#E5BA73 → Click to view quests ← "
+        - "&c"
+      type: "GOLDEN_HOE"  
+      itemflags:
+       - "HIDE_ATTRIBUTES"  
+  fisherman:
+    display:
+      name: "&#FF4646✉ &f| &#FF8585ꜰɪꜱʜɪɴɢ ǫᴜᴇꜱᴛꜱ"
+      lore:
+        - "&7   Start and complete "
+        - "&7 quests every 15 days. "
+        - ""
+        - "&#FF4646• &fᴅɪꜰꜰɪᴄᴜʟᴛʏ: &#FF8585Hard"
+        - "&#FF4646• &fᴛᴏᴛᴀʟ ǫᴜᴇꜱᴛꜱ: &a%quests_category:fisherman_all% "
+        - "&#FF4646• &fᴛᴏᴛᴀʟ ʀᴇᴡᴀʀᴅꜱ: &#FF8585(4M ⛃) &f- &#FF8585(980 Exp) &f- &#FF8585Badge "
+        - "&c"
+        - "&#FF8585 → Click to view quests ← "
+        - "&c"
+      type: "fishing_rod"
+  blacksmith:
+    display:
+      name: "&#CAD315✉ &f| &#E4E978ʙʟᴀᴄᴋꜱᴍɪᴛʜɪɴɢ ǫᴜᴇꜱᴛꜱ"
+      lore:
+        - "&7   Start and complete "
+        - "&7 quests every 15 days. "
+        - ""
+        - "&#CAD315• &fᴅɪꜰꜰɪᴄᴜʟᴛʏ: &#E4E978Hard"
+        - "&#CAD315• &fᴛᴏᴛᴀʟ ǫᴜᴇꜱᴛꜱ: &a%quests_category:blacksmith_all% "
+        - "&#CAD315• &fᴛᴏᴛᴀʟ ʀᴇᴡᴀʀᴅꜱ: &#E4E978(2M ⛃) &f- &#E4E978(660 Exp) &f- &#E4E978Badge "
+        - "&c"
+        - "&#E4E978 → Click to view quests ← "
+        - "&c"
+      type: "SMITHING_TABLE"
+

@@ -1,0 +1,95 @@
+texture: f6ff0aa485447bb8dcf459923b49f91c43b040bd56e6315daa8b6f83b4c3eb51
+name: '&aExp LuckyBlock'
+lore:
+- '&7Place me :D'
+shop: false
+price: 250
+animation: true
+animation_type: MOBSPAWNER_FLAMES
+craft:
+  default: false
+  custom: false
+eco: false
+drop:
+  '0':
+  - 'ENTITY : SLIME : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '1':
+  - 'ENTITY : SKELETON : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '2':
+  - 'CONSOLE : exp give %player% 15l'
+  - 'MESSAGE : &aYou have received 15 exp levels'
+  '3':
+  - 'ENTITY : CREEPER : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '4':
+  - 'ENTITY : ZOMBIE : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '5':
+  - 'CONSOLE : exp give %player% 30l'
+  - 'MESSAGE : &aYou have received 30 exp levels'
+  '6':
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '7':
+  - 'SPECIAL : PIG : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '8':
+  - 'CONSOLE : exp give %player% 35l'
+  - 'MESSAGE : &aYou have received 35 exp levels'
+  '9':
+  - 'SPECIAL : WATER_BUCKET : 64'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '10':
+  - 'SPECIAL : LIGHTNING : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '11':
+  - 'CONSOLE : exp give %player% 40l'
+  - 'MESSAGE : &aYou have received 40 exp levels'
+  '12':
+  - 'SPECIAL : EXPERIENCE_EXPLOSION : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '13':
+  - 'SPECIAL : WATER_BUCKET : 64'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '14':
+  - 'CONSOLE : exp give %player% 45l'
+  - 'MESSAGE : &aYou have received 45 exp levels'
+  '15':
+  - 'ENTITY : SLIME : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '16':
+  - 'ENTITY : SKELETON : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '17':
+  - 'CONSOLE : exp give %player% 50l'
+  - 'MESSAGE : &aYou have received 50 exp levels'
+  '18':
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '19':
+  - 'SPECIAL : PIG : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '20':
+  - 'CONSOLE : exp give %player% 55l'
+  - 'MESSAGE : &aYou have received 55 exp levels'
+  '21':
+  - 'ENTITY : CREEPER : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '22':
+  - 'ENTITY : ZOMBIE : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '23':
+  - 'CONSOLE : exp give %player% 60l'
+  - 'MESSAGE : &aYou have received 60 exp levels'
+  '24':
+  - 'ENTITY : CREEPER : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '25':
+  - 'CONSOLE : exp give %player% 65l'
+  - 'MESSAGE : &aYou have received 65 exp levels'
+  '26':
+  - 'ENTITY : ZOMBIE : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '27':
+  - 'CONSOLE : exp give %player% 70l'
+  - 'MESSAGE : &aYou have received 70 exp levels'

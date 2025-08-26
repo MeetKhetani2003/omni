@@ -1,0 +1,19 @@
+location: Spawn:102.529:86.000:69.395
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e🔎 &6&lʙᴏᴜɴᴛʏ ʜᴜɴᴛᴇʀꜱ &e💰'
+    height: 0.5
+  - content: '&fPut a price on a user''s head!'
+  - content: '&e→ /bounty set'
+  - content: '&f'
+  - content: '&f&b💡 &lʜɪɴᴛ'
+  - content: '&fUse the &a/bounty tutorial '
+  - content: '&fcommand for more information.'
+    height: 0.3
+  actions: {}

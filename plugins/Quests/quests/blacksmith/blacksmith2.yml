@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "smelting"
+    amount: 300
+    item: COPPER_INGOT
+display:
+  name: "&#CAD315📖 &f| &#E4E978Blacksmith #2"
+  lore-normal:
+    - ""
+    - " &#CAD315📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#E4E978 • &7Smelt 300 raw copper "
+    - ""
+    - " &#CAD315🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#E4E978 • 8,602.15 ⛃ "
+    - " &#E4E978 • 15 EXP "
+  lore-started:
+    - ""
+    - " &#CAD315📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#E4E978 • &a{quest:progress}&7/300 raw copper melted"
+  type: "SMITHING_TABLE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 8,602.15"
+  - "xp give {player} 15l"
+
+placeholders:
+  description: "&7Smelt 300 raw copper."
+  progress: " &8- &f{quest:progress}&7/300 raw copper melted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/300 raw copper melted"
+
+options:
+  category: "blacksmith"
+  requires:
+    - "blacksmith"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 2

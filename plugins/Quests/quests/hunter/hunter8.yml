@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 550
+    mob: SKELETON
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter #8"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 550 Skeletons "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 120,430.11 ⛃ "
+    - " &#9CDBA6 • 50 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/550 Skeletons hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 120,430.11"
+  - "xp give {player} 50l"
+
+placeholders:
+  description: "&7Hunt 550 Skeletons."
+  progress: " &8- &f{quest:progress}&7/550 Skeletons hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/550 Skeletons hunted"
+
+options:
+  category: "hunter"
+  requires:
+    - "hunter7"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 8

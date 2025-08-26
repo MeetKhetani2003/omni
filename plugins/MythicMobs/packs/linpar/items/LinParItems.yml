@@ -1,0 +1,250 @@
+lucky_card:
+  Id: tripwire_hook
+  Display: '&a☘ ʟᴜᴄᴋʏ ᴄᴀʀᴅ ✪'
+  Lore: 
+  - '&f'
+  - '&a →  &fᴜꜱᴇ ɪᴛ ᴛᴏ ᴏᴘᴇɴ ᴛʜᴇ ʟᴜᴄᴋ ʀᴏʏᴀʟᴇ  '
+  - '&f'
+  - '&a • &fIt can be found in &a/mobcoins '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES
+
+
+# TRADE ITEMS
+super_stick:
+  Id: stick
+  Display: '<color:#b1ff32>💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡'
+  Lore: 
+  - '&f'
+  - '<color:#b1ff32> →  &fᴜꜱᴇᴅ ᴛᴏ ᴏʙᴛᴀɪɴ ᴜɴɪǫᴜᴇ ɪᴛᴇᴍꜱ  '
+  - '&f'
+  - '<color:#b1ff32> • &fIt can be found in <color:#b1ff32>/mobcoins '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES
+speed_rod:
+  Id: stick
+  Display: '<color:#FFB200>☄ ꜱᴘᴇᴇᴅ ʀᴏᴅ ☄'
+  Lore: 
+  - '&f'
+  - '&6 →  &fʜᴏʟᴅ ᴛʜᴇ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ  '
+  - '&f   ᴏꜰꜰʜᴀɴᴅ ᴀɴᴅ ɢᴀɪɴ ꜱᴘᴇᴇᴅ &a+70%'
+  - '&f'
+  - '&6 • &fIt can be found in &6/warp trade '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Attributes:
+    OffHand:
+      MovementSpeed: 0.07 ADD
+  Options:
+    PreventStacking: true
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES
+
+speed_rod_2:
+  Id: blaze_rod
+  Display: '<color:#FFB200>☄ ꜱᴘᴇᴇᴅ ʀᴏᴅ ☄ II'
+  Lore: 
+  - '&f'
+  - '&6 →  &fʜᴏʟᴅ ᴛʜᴇ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ  '
+  - '&f   ᴏꜰꜰʜᴀɴᴅ ᴀɴᴅ ɢᴀɪɴ ꜱᴘᴇᴇᴅ &a+100%'
+  - '&f'
+  - '&6 • &fIt can be found in &6/warp trade '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Attributes:
+    OffHand:
+      MovementSpeed: 0.1 ADD
+  Options:
+    PreventStacking: true
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES
+
+heart_rod:
+  Id: stick
+  Display: '<color:#FF0000>❤ ʜᴇᴀʀᴛ ʀᴏᴅ ❤'
+  Lore: 
+  - '&f'
+  - '<color:#FF0000> →  &fʜᴏʟᴅ ᴛʜᴇ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ  '
+  - '&f   ᴏꜰꜰʜᴀɴᴅ ᴀɴᴅ ɢᴀɪɴ ʜᴇᴀʟᴛʜ &a+2'
+  - '&f'
+  - '<color:#FF0000> • &fIt can be found in <color:#FF0000>/warp trade '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Attributes:
+    OffHand:
+      Health: 2 ADD
+  Options:
+    PreventStacking: true
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES
+
+heart_rod_2:
+  Id: blaze_rod
+  Display: '<color:#FF0000>❤ ʜᴇᴀʀᴛ ʀᴏᴅ ❤ II'
+  Lore: 
+  - '&f'
+  - '<color:#FF0000> →  &fʜᴏʟᴅ ᴛʜᴇ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ  '
+  - '&f   ᴏꜰꜰʜᴀɴᴅ ᴀɴᴅ ɢᴀɪɴ ʜᴇᴀʟᴛʜ &a+4.5'
+  - '&f'
+  - '<color:#FF0000> • &fIt can be found in <color:#FF0000>/warp trade '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Attributes:
+    OffHand:
+      Health: 4.5 ADD
+  Options:
+    PreventStacking: true
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES
+
+lucky_rod:
+  Id: blaze_rod
+  Display: '<color:#c1ff00>☘ ʟᴜᴄᴋʏ ʀᴏᴅ ☘ '
+  Lore: 
+  - '&f'
+  - '<color:#c1ff00> →    &fʜᴏʟᴅ ᴛʜᴇ ɪᴛᴇᴍ ɪɴ ᴛʜᴇ ᴏꜰꜰʜᴀɴᴅ ᴀɴᴅ '
+  - '&f   ɢᴇᴛ ᴍᴏʀᴇ ʟᴏᴏᴛ ꜰʀᴏᴍ ᴛʜᴇ ᴅᴜɴɢᴇᴏɴ ᴍᴏʙꜱ <color:#c1ff00>(+5%)'
+  - '&f'
+  - '<color:#c1ff00> • &fIt can be found in <color:#c1ff00>/warp trade '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Attributes:
+    OffHand:
+      Luck: 5 ADD
+  Options:
+    PreventStacking: true
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES
+
+#MOBS
+Wraith_Essence:
+  Id: phantom_membrane
+  Display: '&b⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜'
+  Lore: 
+  - '&f'
+  - '&f &a&nɪɴɢʀᴇᴅɪᴇɴᴛꜱ'
+  - '&f'
+  - '&f →  Get this drop when killing: '
+  - '&6 &l༺ &r&e✩ &f| &bꜱʜᴀᴅᴏᴡ ᴡʀᴀɪᴛʜ ' 
+  - '&f'
+  - '&b • &fIt can be found in &b/warp dungeon '
+  - '&b • &fYou can trade this in &b/warp trade '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES
+
+Essence_Block:
+  Id: pearlescent_froglight
+  Display: '&b☄ ᴇꜱꜱᴇɴᴄᴇ ʙʟᴏᴄᴋ ☄'
+  Lore: 
+  - '&f'
+  - '&f &a&nɪɴɢʀᴇᴅɪᴇɴᴛꜱ'
+  - '&f'
+  - '&f →  Get it by trading with: '
+  - '&b     ⚜ ᴡʀᴀɪᴛʜ''ꜱ ᴇꜱꜱᴇɴᴄᴇ ⚜ ' 
+  - '&f'
+  - '&b • &fYou can trade this in &b/warp trade '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES
+
+
+Molten_Core:
+  Id: blaze_powder
+  Display: '&e☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀'
+  Lore: 
+  - '&f'
+  - '&f &a&nɪɴɢʀᴇᴅɪᴇɴᴛꜱ'
+  - '&f'
+  - '&f →  Get this drop when killing: '
+  - '&6 &l༺ &r&e✩ &f| &6ʟᴀᴠᴀ ɢᴜᴀʀᴅɪᴀɴ ' 
+  - '&f'
+  - '&e • &fIt can be found in &e/warp dungeon '
+  - '&e • &fYou can trade this in &e/warp trade '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES
+
+Molten_Core_Block:
+  Id: magma_block
+  Display: '&e☣ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ʙʟᴏᴄᴋ ☣'
+  Lore: 
+  - '&f'
+  - '&f &a&nɪɴɢʀᴇᴅɪᴇɴᴛꜱ'
+  - '&f'
+  - '&f →  Get it by trading with: '
+  - '&e     ☀ ᴍᴏʟᴛᴇɴ ᴄᴏʀᴇ ☀ ' 
+  - '&f'
+  - '&e • &fYou can trade this in &e/warp trade '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES
+
+
+
+Frozen_Fang:
+  Id: bone_meal
+  Display: '&b❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆'
+  Lore: 
+  - '&f'
+  - '&f &a&nɪɴɢʀᴇᴅɪᴇɴᴛꜱ'
+  - '&f'
+  - '&f →  Get this drop when killing: '
+  - '&f ༺ &r&b✩ &r&f| &r&bɪᴄᴇ ꜱᴇʀᴘᴇɴᴛ ' 
+  - '&f'
+  - '&b • &fIt can be found in &b/warp dungeon '
+  - '&b • &fYou can trade this in &b/warp trade '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES
+
+Frozen_Block:
+  Id: snow_block
+  Display: '&b⛆ ꜰʀᴏᴢᴇɴ ʙʟᴏᴄᴋ ⛆'
+  Lore: 
+  - '&f'
+  - '&f &a&nɪɴɢʀᴇᴅɪᴇɴᴛꜱ'
+  - '&f'
+  - '&f →  Get it by trading with: '
+  - '&b     ❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆ ' 
+  - '&f'
+  - '&b • &fYou can trade this in &b/warp trade '
+  - '&f'
+  Enchantments:
+  - DAMAGE_UNDEAD:1
+  Hide:
+  - ENCHANTS
+  - ATTRIBUTES

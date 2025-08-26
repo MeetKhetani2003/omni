@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 1500
+    block: CHISELED_RED_SANDSTONE
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #12"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 1500 chiseled red sandstone "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 77,419.35 ⛃ "
+    - " &#A0DEFF • 25 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/1500 chiseled red sandstone placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 77,419.35"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Place 1500 chiseled red sandstone."
+  progress: " &8- &f{quest:progress}&7/1500 chiseled red sandstone placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/1500 chiseled red sandstone placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder11"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 12

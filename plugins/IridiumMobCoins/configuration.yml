@@ -1,0 +1,39 @@
+---
+prefix: "<GRADIENT:FFDD00>&lᴍᴏʙᴄᴏɪɴꜱ</GRADIENT:FBB034> &f•"
+placeholderDefaultValue: "N/A"
+inventoryOpenSound: "BLOCK_NOTE_BLOCK_PLING"
+disabledWorlds:
+- "Disabled_World"
+mobCoinDropChances:
+  SPIDER: 5.0
+  ZOMBIE: 7.0
+  CREEPER: 20.0
+  CAVE_SPIDER: 9.0
+  SKELETON: 10.0
+  SLIME: 25.0
+  WITCH: 30.0
+  MAGMA_CUBE: 27.0
+  ZOMBIFIED_PIGLIN: 23.0
+  BLAZE: 40.0
+  WITHER_SKELETON: 35.0
+  ENDERMAN: 35.0
+mobCoinDropAmounts:
+  SPIDER: 2
+  ZOMBIE: 4
+  CREEPER: 10
+  CAVE_SPIDER: 5
+  SKELETON: 5
+  SLIME: 12
+  WITCH: 15
+  MAGMA_CUBE: 14
+  ZOMBIFIED_PIGLIN: 12
+  BLAZE: 20
+  WITHER_SKELETON: 18
+  ENDERMAN: 18
+numberFormatter:
+  numberAbbreviationDecimalPlaces: 2
+  thousandAbbreviation: "k"
+  millionAbbreviation: "M"
+  billionAbbreviation: "B"
+  trillionAbbreviation: "T"
+  displayNumberAbbreviations: true

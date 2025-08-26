@@ -1,0 +1,153 @@
+DeathLocations:
+  68d872fa-0d4a-322c-b99a-c792e689b3e9:
+    Player: gieomuall
+    World: Spawn
+    X: -740.1557819428558
+    Y: 88.0
+    Z: -405.3645456957657
+    Yaw: 20.413464
+    Pitch: 45.36777
+  e7ec24c8-e23f-3323-82b7-e1ab87f6619e:
+    Player: Ogiconic613
+    World: world
+    X: 860.6445451225378
+    Y: 63.0
+    Z: 1855.7347946843279
+    Yaw: 10.079773
+    Pitch: 6.846607
+  6b768555-9298-3ca6-aeb4-ea83bec8e3a4:
+    Player: Nvaeen_bhaiya
+    World: world
+    X: 2027.4380800513225
+    Y: 68.0
+    Z: -4892.667128689659
+    Yaw: 74.31879
+    Pitch: 31.049957
+  78f2db5c-2c9c-39bb-8809-bb18de179bf8:
+    Player: xHql_
+    World: Spawn
+    X: 69.28107301264369
+    Y: 83.0
+    Z: 90.37269373384795
+    Yaw: -113.54965
+    Pitch: 9.1527405
+  40e1b2e1-7431-390d-96f8-2e45aff658c5:
+    Player: thepathking876
+    World: world
+    X: 4816.300000011921
+    Y: 104.0
+    Z: -4235.080797413287
+    Yaw: -99.62062
+    Pitch: 3.012434
+  c03453b3-b6ed-3c8c-90a1-31953879c707:
+    Player: HellxManishMvM
+    World: Spawn
+    X: -743.7279491116403
+    Y: 87.17675927506424
+    Z: -614.2673338056305
+    Yaw: -169.56763
+    Pitch: 20.860071
+  a8b25a68-20b0-3850-9725-d1068b4a3359:
+    Player: HalfSlice_1
+    World: Spawn
+    X: 116.7647910472362
+    Y: 38.12160004615784
+    Z: -996.5403615447469
+    Yaw: -39.95343
+    Pitch: 44.453636
+  ed5f54aa-f9de-3bd7-9f76-67c4c06cda83:
+    Player: FakirProNinja
+    World: world
+    X: 4982.57480387701
+    Y: 80.0
+    Z: -1594.6811473013627
+    Yaw: 4.4815674
+    Pitch: 30.936975
+  e7a9bedf-8034-36e7-aa7e-138c215e3ec4:
+    Player: ITS_TGYT
+    World: Spawn
+    X: -748.1586468864676
+    Y: 86.16610926093821
+    Z: -631.6260124792531
+    Yaw: 142.18898
+    Pitch: 28.39392
+  1b7f9552-f545-3429-bb1c-3fb927db82f1:
+    Player: SubhamCops
+    World: Spawn
+    X: -755.3936801641032
+    Y: 86.79673560066871
+    Z: -678.9256864246931
+    Yaw: -161.62737
+    Pitch: 16.894732
+  8d606f02-ce35-3a7f-b063-8245f24b0161:
+    Player: MvM_BHAVDIP
+    World: world
+    X: 4498.995829732899
+    Y: -40.0
+    Z: 5015.426498490481
+    Yaw: 175.34564
+    Pitch: 22.462458
+  cde7cd2b-a736-3cb7-ac20-d6f3c36bbf88:
+    Player: MourenLegendOP
+    World: world
+    X: 1036.0520879194182
+    Y: 69.0
+    Z: -1910.4378955796565
+    Yaw: -96.183075
+    Pitch: 1.8923794
+  566a5146-32b1-3a25-93cb-d58cdc6180e6:
+    Player: ItzFlaxyYT
+    World: Spawn
+    X: -751.3000000119209
+    Y: 85.0
+    Z: -741.6999999880791
+    Yaw: 51.45186
+    Pitch: 24.037119
+  3f16049a-0d08-32e4-aed5-6f04cd03170a:
+    Player: ELITE_PARTH
+    World: world
+    X: -2847.0842356429744
+    Y: 67.0
+    Z: 947.6999999880791
+    Yaw: -165.44757
+    Pitch: 15.90334
+  ff092e38-ebe7-3ddd-9efb-29de5f5ddd93:
+    Player: kaaf___gamer
+    World: world
+    X: -4791.76248529827
+    Y: 65.0
+    Z: -1473.0151615686154
+    Yaw: -169.8136
+    Pitch: 27.821661
+  5b18d70a-5e60-370d-a7b1-db06e95d8b7b:
+    Player: Dheerkava
+    World: world
+    X: 3670.9284556764114
+    Y: 71.0
+    Z: 3887.8762128596286
+    Yaw: -94.183624
+    Pitch: 30.77589
+  19f8174f-3b54-37b1-b16a-6bc0a9d6b902:
+    Player: Pbnoor
+    World: world
+    X: 193.1803175633951
+    Y: 65.0
+    Z: -4308.991478627903
+    Yaw: 24.788631
+    Pitch: 43.965275
+  de9dd58a-6c1b-312c-94d6-f88307e9bd9d:
+    Player: _MvM_Leader_Meet
+    World: world
+    X: 4157.079409280724
+    Y: 68.0
+    Z: 5022.651183096514
+    Yaw: 49.43347
+    Pitch: -0.46240953
+  2f2b16a5-0a8b-3adc-bd79-9f30afb893e1:
+    Player: MrShadow_v2
+    World: world
+    X: -58.81091715756246
+    Y: 73.0
+    Z: 66.30000001192093
+    Yaw: 163.35033
+    Pitch: 84.29995

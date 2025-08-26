@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 1250
+    mob: PIGLIN
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter #25"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 1250 Piglin "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 376,344.09 ⛃ "
+    - " &#9CDBA6 • 55 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/1250 Piglin hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 376,344.09"
+  - "xp give {player} 55l"
+
+placeholders:
+  description: "&7Hunt 1250 Piglin."
+  progress: " &8- &f{quest:progress}&7/1250 Piglin hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/1250 Piglin hunted"
+
+options:
+  category: "hunter"
+  requires:
+    - "hunter24"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 25

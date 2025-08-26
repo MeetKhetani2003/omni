@@ -1,0 +1,129 @@
+# PlayerAuctions by Olzie-12
+# https://www.spigotmc.org/resources/83073
+# We also have a discord server for help: https://olziedev.com/discord or check docs https://docs.olziedev.com/projects/playerauctions
+# Also if you find any bugs be happy to report them I will fix them :)
+# Made with love
+
+# If you want to disable any message just set it to nothing. by doing
+# list: "" <- This will no longer send a message.
+
+
+# every singe message in the plugin is here.
+# make sure you use "" to end of every string
+# Also you can use colour codes <3
+
+# To use hex color codes you will need to do
+# "{#HEX} text"
+
+lang:
+  cancel-chat-wait: "cancel"
+  chat-wait-cancelled: "{#ff2e2e}Cancelled your request!"
+  friendly-max-auctions: "Unlimited" # If you want it to show the actual amount, use %amount%
+  prefix: "{#ffea00}&lᴀᴜᴄᴛɪᴏɴꜱ &f•" # Use %prefix% to add the prefix to any message!
+  auction-confirmation: "%prefix% {#fbca1b}Selling &f%item_displayname% x%amount%{#fbca1b} for &f%price%{#fbca1b} will cost you &f%cost%{#fbca1b}, do the command again to confirm."
+  auction-sell: "%prefix% {#fbca1b}Started to sell &f%item_displayname% x%amount%{#fbca1b} for &f%price%{#fbca1b} on the auction!"
+  auction-added: "%prefix% {#fbca1b}You added &f%amount%{#fbca1b} items to your similar auction on the market, the total price for that item is now &f%price%{#fbca1b}, this works out as &f$%priceper%{#fbca1b} per item."
+  auction-bid: "%prefix% {#fbca1b}Started to bid the item for &f%price%{#fbca1b} on the auction!"
+  reloaded: "%prefix% {#fbca1b}Successfully reloaded all configs!"
+  money-taken: "%prefix% {#fbca1b}%price% has been taken from your bank account."
+  auctions-cancelled: "%prefix% {#fbca1b}Your auctions have been cancelled!"
+  auctions-collected: "%prefix% {#fbca1b}Successfully collected &f%items%{#fbca1b} expired items!"
+  bought-item: "%prefix% {#fbca1b}Successfully purchased &f%item%{#fbca1b} for &f%price%{#fbca1b}!"
+  someone-purchased: "%prefix% &f%player%{#fbca1b} has just purchased &f%item% x%amount%{#fbca1b} for &f%price%{#fbca1b}!"
+  offline-title: "%prefix% &bWhile you were offline..."
+  bidder: "%prefix% &f%player%{#fbca1b} has just offered your bid of &f%item%{#fbca1b} for &f%price%"
+  bidded: "%prefix% {#fbca1b}You just offered a bid to &f%item%{#fbca1b} for &f%price%"
+  bid-success: "%prefix% &f%player%{#fbca1b} has won your auction of &f%item%{#fbca1b} for &f%price%"
+  bidder-success: "%prefix% {#fbca1b}You've won the auction of &f%item%{#fbca1b} for &f%price%{#fbca1b} Check your expired auctions."
+  earned-offline: "%prefix% {#fbca1b}You've earned a total of &f$%total%{#fbca1b}!"
+  given-more-auctions-success: "%prefix% {#fbca1b}Successfully given &f%player%{#fbca1b} an extra of &f%extra%{#fbca1b} auctions and a total of &f%total%{#fbca1b}!"
+  dbexec-successful: "%prefix% {#fbca1b}Successfully updated &d%count%{#fbca1b} rows. {#fbca1b}Please execute &d/%cmd% reload{#fbca1b} to update changes."
+  current-amount-of-auctions:
+    - "&f---------- {#ffea00}&lᴀᴜᴄᴛɪᴏɴꜱ &f----------"
+    - "&b• {#fbca1b}You currently have a maximum of &f%auctionsmax%&b (&f%staticauctions% static&b) {#fbca1b}auctions."
+    - "&b• {#fbca1b}You currently have used &f%auctionsused%{#fbca1b} auctions."
+    - "&f---------- {#ffea00}&lᴀᴜᴄᴛɪᴏɴꜱ &f----------"
+  current-amount-of-auctions-other:
+    - "&f---------- {#ffea00}&lᴀᴜᴄᴛɪᴏɴꜱ &f----------"
+    - "&b• &f%player%{#fbca1b} currently has a maximum of &f%auctionsmax%&b (&f%staticauctions% static&b) {#fbca1b}auctions."
+    - "&b• &f%player%{#fbca1b} currently has used &f%auctionsused%{#fbca1b} auctions."
+    - "&f---------- {#ffea00}&lᴀᴜᴄᴛɪᴏɴꜱ &f----------"
+  amount-auctions-others-alert: "{#ff2e2e}%player% is currently offline, only showing their maximum auctions as a static amount."
+
+  # the help menu for a player
+  # The variable %cmd% is any command from the config.yml :)
+  help-player:
+    - "&f---------- {#ffea00}&lᴀᴜᴄᴛɪᴏɴꜱ &f----------"
+    - "&f• {#ffea00}/%cmd% help &7- {#fbca1b}Displays this menu."
+    - "&f• {#ffea00}/%cmd% sell <price> [currency] [amount] &7- {#fbca1b}Sell an item."
+    - "&f• {#ffea00}/%cmd% bid <price> &7- {#fbca1b}Bid an item."
+    - "&f• {#ffea00}/%cmd% auction &7- {#fbca1b}Auction via a GUI."
+    - "&f• {#ffea00}/%cmd% cancel [id] [player] &7- {#fbca1b}Cancel your auctioning items."
+    - "&f• {#ffea00}/%cmd% collect &7- {#fbca1b}Collect your cancelled items."
+    - "&f• {#ffea00}/%cmd% open [menu] [options] &7- {#fbca1b}Opens the player auction gui."
+    - "&f• {#ffea00}/%cmd% amount &7- {#fbca1b}Check how much auctions you have."
+    - "&f• {#ffea00}/%cmd% reload &7- {#fbca1b}Reloads all the config files."
+    - "&f---------- {#ffea00}&lᴀᴜᴄᴛɪᴏɴꜱ &f----------"
+
+  # the help menu for console
+  # The variable %cmd% is any command from the config.yml :)
+  help-console:
+    - "&f---------- {#ffea00}&lᴀᴜᴄᴛɪᴏɴꜱ &f----------"
+    - "&f• {#ffea00}/%cmd% help &7- {#fbca1b}Displays this menu."
+    - "&f• {#ffea00}/%cmd% open [menu] [options] &7- {#fbca1b}Opens the player auction gui."
+    - "&f• {#ffea00}/%cmd% reload &7- {#fbca1b}Reloads all the config files."
+    - "&f• {#ffea00}/%cmd% dbexec <query> &7- {#fbca1b}Executes a query."
+    - "&f---------- {#ffea00}&lᴀᴜᴄᴛɪᴏɴꜱ &f----------"
+
+  # error messages.
+  errors:
+    command-syntax: "%prefix% {#ff2e2e}Incorrect syntax, use:\n%syntax%"
+    player-only: "%prefix%{#ff2e2e} You must be a player!"
+    console-only: "%prefix% {#ff2e2e}This command can only be executed from console!"
+    not-a-number: "%prefix%{#ff2e2e} That is not a number!"
+    no-permission: "%prefix%{#ff2e2e} You do not have &4%permission%{#ff2e2e} to do this! %reason%"
+    auction-dont-exist: "%prefix% {#ff2e2e}That auction does not exist!"
+    too-many-auctions: "%prefix%{#ff2e2e} You cannot sell this many items you can only sell &4%amount%{#ff2e2e} due to your permissions/static amount!"
+    money-not-enough-sell: "%prefix%{#ff2e2e} You do not have %price% to sell this item!"
+    money-not-enough-buy: "%prefix%{#ff2e2e} You do not have %price% to buy this item!"
+    money-not-enough-bid: "%prefix%{#ff2e2e} You do not have %price% to bid this item!"
+    disabled-world-sell: "%prefix%{#ff2e2e} You cannot sell items in this world!"
+    invalid-item: "%prefix%{#ff2e2e} That is an invalid item to sell!"
+    damaged-item: "%prefix%{#ff2e2e} You cannot sell a damaged item!"
+    invalid-gamemode: "%prefix%{#ff2e2e} That is an invalid gamemode to sell in!"
+    invalid-category: "%prefix%{#ff2e2e} That is a invalid category"
+    min-price: "%prefix%{#ff2e2e} You need to set the price to at least %min%!"
+    max-price: "%prefix%{#ff2e2e} You need to set the price below %max%!"
+    no-auctions: "%prefix%{#ff2e2e} You currently have no auctions!"
+    no-expired-auctions: "%prefix%{#ff2e2e} You currently have no expired auctions to collect!"
+    purchase-own: "%prefix%{#ff2e2e} You cannot purchase your own auction!"
+    bid-own: "%prefix%{#ff2e2e} You cannot bid your own auction!"
+    sell-cooldown: "%prefix%{#ff2e2e} You currently have a cooldown for auctioning items! (%cooldown% left)"
+    bid-cooldown: "%prefix%{#ff2e2e} You currently have a cooldown for bidding items! (%cooldown% left)"
+    offer-cooldown: "%prefix%{#ff2e2e} You currently have a cooldown for offering a bid! (%cooldown% left)"
+    purchase-cooldown: "%prefix%{#ff2e2e} You currently have a cooldown for purchasing items! (%cooldown% left)"
+    no-player-joined: "%prefix% {#ff2e2e}That player does not exist!"
+    bidder-no-money: "%prefix% {#ff2e2e}%player% doesn't have enough money for your &f%item%, their offer has been removed."
+    bid-no-money: "%prefix% {#ff2e2e}You do not have enough money anymore for &f%item%'s bid, your offer has been removed."
+    min-bid: "%prefix% {#ff2e2e}You cannot offer that much! The minimum offer you can bid on is $1,000"
+    gui-cooldown: "%prefix% {#ff2e2e}You will need to wait a few seconds to use this again."
+    not-enough-add-bid: "%prefix% {#ff2e2e}You do not have enough money to add $%amount% to $%bid%"
+    cancel-bid: "%prefix% {#ff2e2e}You cannot cancel this auction while its been offered a bid!"
+    auction-doesnt-exist: "%prefix% {#ff2e2e}That auction doesn't exist anymore!"
+    dbexec-failed: "%prefix% {#ff2e2e}There was an error executing this query. %error%"
+
+# Here you can specify different types of messages per no-permission message, using the specific permission node.
+# Or you may set it to blank to not send a message at all.
+# no-permission:
+#   pa.purchase: "You do not have permission to purchase auctions!"
+
+n/a:
+  no-seller: "N/A"
+  no-expire: "N/A"
+  no-category: "N/A"
+  no-displayname: "%player%" # show the players name instead
+
+# Here you can configure the item name formatting, please note that you will have to add the items below that you want to change
+# You can view the list of the items here: https://javadocs.olziedev.com/spigot/latest/org/bukkit/Material.html
+item-names:
+  ARMOR_STAND: "Armor Stand"

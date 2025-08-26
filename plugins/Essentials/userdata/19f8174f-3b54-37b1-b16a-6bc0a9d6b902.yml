@@ -1,0 +1,63 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 117.203.125.251
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1755520305019
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755521237606
+  login: 1755521033247
+money: '773576.319999999999998'
+last-account-name: Pbnoor
+logoutlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: 205.94948940564745
+  y: 65.0
+  z: -4319.547440939616
+  yaw: -157.54994201660156
+  pitch: -21.185527801513672
+lastlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: 209.11928945172374
+  y: 64.0
+  z: -4317.429745851014
+  yaw: -108.91445922851562
+  pitch: 20.42780303955078
+homes:
+  coral:
+    world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+    world-name: world
+    x: -3930.2989229689206
+    y: 63.0
+    z: 4368.606077317062
+    yaw: 90.94775390625
+    pitch: 62.951358795166016
+  village:
+    world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+    world-name: world
+    x: 318.3292628582507
+    y: 68.0
+    z: -4262.504580975435
+    yaw: 163.78335571289062
+    pitch: 16.006349563598633
+  trade:
+    world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+    world-name: world
+    x: 203.67277935581387
+    y: 64.0
+    z: -4314.974909673021
+    yaw: 82.5517578125
+    pitch: 44.35543441772461

@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "farming"
+    amount: 900
+    block: NETHER_WART
+display:
+  name: "&#C58940📖 &f| &#E5BA73Farmer #28"
+  lore-normal:
+    - ""
+    - " &#C58940📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#E5BA73 • &7Crop 900 Nether wart "
+    - ""
+    - " &#C58940🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#E5BA73 • 210,752.69 ⛃ "
+    - " &#E5BA73 • 20 EXP "
+  lore-started:
+    - ""
+    - " &#C58940📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#E5BA73 • &a{quest:progress}&7/900 Nether wart harvested"
+  type: "GOLDEN_HOE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 210,752.69"
+  - "xp give {player} 20l"
+
+placeholders:
+  description: "&7Crop 900 Nether wart."
+  progress: " &8- &f{quest:progress}&7/900 Nether wart harvested"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/900 Nether wart harvested"
+
+options:
+  category: "farmer"
+  requires:
+    - "farmer27"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 28

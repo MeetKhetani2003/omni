@@ -1,0 +1,8 @@
+Name: '#FF1EE2&lꜱ#FF2EE5&lᴘ#FE3EE8&lᴡ#FE4FEC&lᴀ#FD5FEF&lɴ#FD6FF2&lᴇ#FC7FF5&lʀ #FC90F9&lᴋ#FBA0FC&lᴇ#FBB0FF&lʏ'
+Virtual: false
+ItemData:
+  Type: VANILLA
+  Tag:
+    Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":false,"color":"light_purple","italic":false,"obfuscated":false,"strikethrough":false,"text":"Spawner Key","underlined":false}],"text":""}''},count:1,id:"minecraft:pink_candle"}'
+    DataVersion: 4189
+ItemStackable: true

@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 800
+    block: COAL_ORE
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #3"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 800 coal ore "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 19,354.84 ⛃ "
+    - " &#FFEEA9 • 30 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/800 coal ore mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 19,354.84"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Mine 800 coal ore."
+  progress: " &8- &f{quest:progress}&7/800 coal ore mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/800 coal ore mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner2"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 3

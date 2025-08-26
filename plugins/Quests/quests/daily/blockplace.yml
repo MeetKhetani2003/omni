@@ -1,0 +1,38 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 64
+    block: OAK_PLANKS
+
+display:
+  name: "&2📖 &f| &aBuilder"
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Place 64 oak planks. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a1,500 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{quest:progress}&7/64 oak planks placed"
+  type: "OAK_PLANKS"
+
+rewards:
+  - "eco give {player} 1500"
+
+placeholders:
+  description: "&7Place 64 oak planks."
+  progress: " &8- &f{quest:progress}&7/64 oak planks placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 oak planks placed"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 4

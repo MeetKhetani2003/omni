@@ -1,0 +1,234 @@
+panels:
+  ptime:
+    perm: default
+    rows: 3
+    title: '&0☀ | ᴄʜᴀɴɢᴇ ᴛʜᴇ ᴡᴇᴀᴛʜᴇʀ'
+    empty: BLACK_STAINED_GLASS_PANE
+    commands: 
+    - ptime
+    - time
+    item:
+      '10':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTdjZjk0OTVjNGE5NmFhM2U5MmM5NmNmZTkzMzM4YzZjYjdkYWJhODYzNjA1MGNlMTliNzY1NDk5ZTA2N2YyMiJ9fX0=
+        stack: 1
+        name: '&6✎ Night &f| &a✔ '
+        lore:
+        - ''
+        - ' &6• #E7E7E7Set the world on: Night '
+        - ''
+        - ' &6• #E7E7E7Cooldown: &65 minutes'
+        - ''
+        - ' &6• #E7E7E7Status: #40FF26Unlocked ✔ '
+        - ''
+        - '&6• Click to set &6•'
+        commands:
+        - 'cpc'
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'console= lp user %player_name% permission settemp ptime.manager.night.cooldown true 5min' 
+        - 'console= time set night world' 
+        - 'console= ce call night player:%player_name%'
+        has0: 
+          value0: '%luckperms_check_permission_ptime.manager%' 
+          compare0: 'yes'
+          value1: '%luckperms_check_permission_ptime.manager.night.cooldown%' 
+          compare1: 'yes'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzdmMDBlZjIyMGJhZGI5MjU1NjFlMjJkZWJhYTcyNjMyMDY5MjEwNDdjZDgzZWYzYzg0ZGY0OTBiYmNkZDE4YiJ9fX0=
+          name: "&6✎ You can't use this yet! &f| &c✘ "
+          lore:
+          - ''
+          - ' #FFDFCAHey &f%player_name% '
+          - ' #FFDFCAYou can''t use this yet. '
+          - ' '
+          - ' &6[!] #EE9B1CYou can use it again in: '
+          - ' &6→ #FF965E%luckperms_expiry_time_ptime.manager.night.cooldown%'
+          - ' '
+        has1: 
+          value0: '%luckperms_check_permission_ptime.manager%' 
+          compare0: 'no'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzdmMDBlZjIyMGJhZGI5MjU1NjFlMjJkZWJhYTcyNjMyMDY5MjEwNDdjZDgzZWYzYzg0ZGY0OTBiYmNkZDE4YiJ9fX0=
+          name: "&6✎ Night &f| &c✘ "
+          lore:
+          - ''
+          - ' &6• #E7E7E7Set the world on: Night '
+          - ''
+          - ' &6• #E7E7E7Cooldown: &65 minutes'
+          - ''
+          - ' &6• #E7E7E7Status: #FF2626Locked ✘ '
+          - ''
+          - '&6• Only available for VIPs &6•'
+          commands:
+          - 'sound= ENTITY_VILLAGER_NO'
+          - 'msg= &r'
+          - 'msg= &r &c[!] Buy a rank to be able to use this.'
+          - 'msg= &r &6&lꜱᴛᴏʀᴇ &e->&f myserver.store'
+          - 'msg= &r'
+          - 'cpc'
+
+      '12':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFkNDlhNjBmNWQyOTNhMGViNzRmODA4MjU3MzQ2NDU2MjY0MGU3NDdlY2Y0Y2U4ZDc5YzQwMTg3OTljOTAyYyJ9fX0=
+        stack: 1
+        name: '&b✎ Day &f| &a✔ '
+        lore:
+        - ''
+        - ' &b• #E7E7E7Set the world on: Day '
+        - ''
+        - ' &b• #E7E7E7Cooldown: &b5 minutes'
+        - ''
+        - ' &b• #E7E7E7Status: #40FF26Unlocked ✔ '
+        - ''
+        - '&b• Click to set •'
+        commands:
+        - 'cpc'
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'console= lp user %player_name% permission settemp ptime.manager.day.cooldown true 5min ' 
+        - 'console= time set day world' 
+        - 'console= ce call day player:%player_name%'
+        has0: 
+          value0: '%luckperms_check_permission_ptime.manager%' 
+          compare0: 'yes'
+          value1: '%luckperms_check_permission_ptime.manager.day.cooldown%'
+          compare1: 'yes'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzdmMDBlZjIyMGJhZGI5MjU1NjFlMjJkZWJhYTcyNjMyMDY5MjEwNDdjZDgzZWYzYzg0ZGY0OTBiYmNkZDE4YiJ9fX0=
+          name: "&b✎ You can't use this yet! &f| &c✘ "
+          lore:
+          - ''
+          - ' #CAFAFFHey &f%player_name% '
+          - ' #CAFAFFYou can''t use this yet. '
+          - ' '
+          - ' &b[!] #1CDBEEYou can use it again in: '
+          - ' &b→ #5ED3FF%luckperms_expiry_time_ptime.manager.day.cooldown%'
+          - ' '
+        has1: 
+          value0: '%luckperms_check_permission_ptime.manager%' 
+          compare0: 'no'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzdmMDBlZjIyMGJhZGI5MjU1NjFlMjJkZWJhYTcyNjMyMDY5MjEwNDdjZDgzZWYzYzg0ZGY0OTBiYmNkZDE4YiJ9fX0=
+          name: "&b✎ Day &f| &c✘ "
+          lore:
+          - ''
+          - ' &b• #E7E7E7Set the world on: Day '
+          - ''
+          - ' &b• #E7E7E7Cooldown: &b5 minutes'
+          - ''
+          - ' &b• #E7E7E7Status: #FF2626Locked ✘ '
+          - ''
+          - '&b• Only available for VIPs •'
+          commands:
+          - 'sound= ENTITY_VILLAGER_NO'
+          - 'msg= &r'
+          - 'msg= &r &c[!] Buy a rank to be able to use this.'
+          - 'msg= &r &6&lꜱᴛᴏʀᴇ &e->&f myserver.store'
+          - 'msg= &r'
+          - 'cpc'
+
+
+      '14':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDFjNzljODllM2Y3OGRkYjExZDVjZDc5YzgxZjNmNjZlYzE2MjMzMmRlOGYwNTY2NzBkOTdjODI3ZDBiNDlmYiJ9fX0=
+        stack: 1
+        name: '&a✎ Storm &f| &a✔ '
+        lore:
+        - ''
+        - ' &a• #E7E7E7Set the world on: Storm '
+        - ''
+        - ' &a• #E7E7E7Cooldown: &a5 minutes'
+        - ''
+        - ' &a• #E7E7E7Status: #40FF26Unlocked ✔ '
+        - ''
+        - '&a• Click to set •'
+        commands:
+        - 'cpc'
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'console= lp user %player_name% permission settemp ptime.manager.storm.cooldown true 5min ' 
+        - 'console= weather world storm' 
+        - 'console= ce call storm player:%player_name%'
+        has0: 
+          value0: '%luckperms_check_permission_ptime.manager%' 
+          compare0: 'yes'
+          value1: '%luckperms_check_permission_ptime.manager.storm.cooldown%' 
+          compare1: 'yes'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzdmMDBlZjIyMGJhZGI5MjU1NjFlMjJkZWJhYTcyNjMyMDY5MjEwNDdjZDgzZWYzYzg0ZGY0OTBiYmNkZDE4YiJ9fX0=
+          name: "&a✎ You can't use this yet! &f| &c✘ "
+          lore:
+          - ''
+          - ' #D8FFCAHey &f%player_name% '
+          - ' #D8FFCAYou can''t use this yet. '
+          - ' '
+          - ' &a[!] #28E512You can use it again in: '
+          - ' &a→ #74FF5E%luckperms_expiry_time_ptime.manager.storm.cooldown%'
+          - ' '
+        has1: 
+          value0: '%luckperms_check_permission_ptime.manager%' 
+          compare0: 'no'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzdmMDBlZjIyMGJhZGI5MjU1NjFlMjJkZWJhYTcyNjMyMDY5MjEwNDdjZDgzZWYzYzg0ZGY0OTBiYmNkZDE4YiJ9fX0=
+          name: "&a✎ Storm &f| &c✘ "
+          lore:
+          - ''
+          - ' &a• #E7E7E7Set the world on: Storm '
+          - ''
+          - ' &a• #E7E7E7Cooldown: &a5 minutes'
+          - ''
+          - ' &a• #E7E7E7Status: #FF2626Locked ✘ '
+          - ''
+          - '&a• Only available for VIPs •'
+          commands:
+          - 'sound= ENTITY_VILLAGER_NO'
+          - 'msg= &r'
+          - 'msg= &r &c[!] Buy a rank to be able to use this.'
+          - 'msg= &r &6&lꜱᴛᴏʀᴇ &e->&f myserver.store'
+          - 'msg= &r'
+          - 'cpc'
+
+      '16':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VmZjQ5ZjQ0ZjNmZWM4OTg4Yzg3OWJkNzlkOTIxNjAwYzBmMmQxNjBiYzE2ZGNlMGVlZDNjZGFlNzc2ZjliZCJ9fX0=
+        stack: 1
+        name: '&e✎ Sun &f| &a✔ '
+        lore:
+        - ''
+        - ' &e• #E7E7E7Set the world on: Sun '
+        - ''
+        - ' &e• #E7E7E7Cooldown: &e5 minutes'
+        - ''
+        - ' &e• #E7E7E7Status: #40FF26Unlocked ✔ '
+        - ''
+        - '&e• Click to set •'
+        commands:
+        - 'cpc'
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'console= lp user %player_name% permission settemp ptime.manager.sun.cooldown true 5min ' 
+        - 'console= weather world sun' 
+        - 'console= ce call sun player:%player_name%'
+        has0: 
+          value0: '%luckperms_check_permission_ptime.manager%' 
+          compare0: 'yes'
+          value1: '%luckperms_check_permission_ptime.manager.sun.cooldown%'
+          compare1: 'yes'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzdmMDBlZjIyMGJhZGI5MjU1NjFlMjJkZWJhYTcyNjMyMDY5MjEwNDdjZDgzZWYzYzg0ZGY0OTBiYmNkZDE4YiJ9fX0=
+          name: "&e✎ You can't use this yet! &f| &c✘ "
+          lore:
+          - ''
+          - ' #FFFBCAHey &f%player_name% '
+          - ' #FFFBCAYou can''t use this yet. '
+          - ' '
+          - ' &e[!] #E5D212You can use it again in: '
+          - ' &e→ #FFFA5E%luckperms_expiry_time_ptime.manager.sun.cooldown%'
+          - ' '
+        has1:
+          value0: '%luckperms_check_permission_ptime.manager%' 
+          compare0: 'no'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzdmMDBlZjIyMGJhZGI5MjU1NjFlMjJkZWJhYTcyNjMyMDY5MjEwNDdjZDgzZWYzYzg0ZGY0OTBiYmNkZDE4YiJ9fX0=
+          name: "&e✎ Sun &f| &c✘ "
+          lore:
+          - ''
+          - ' &e• #E7E7E7Set the world on: Sun '
+          - ''
+          - ' &e• #E7E7E7Cooldown: &e5 minutes'
+          - ''
+          - ' &e• #E7E7E7Status: #FF2626Locked ✘ '
+          - ''
+          - '&e• Only available for VIPs •'
+          commands:
+          - 'sound= ENTITY_VILLAGER_NO'
+          - 'msg= &r'
+          - 'msg= &r &c[!] Buy a rank to be able to use this.'
+          - 'msg= &r &6&lꜱᴛᴏʀᴇ &e->&f myserver.store'
+          - 'msg= &r'
+          - 'cpc'

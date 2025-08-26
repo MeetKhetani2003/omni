@@ -1,0 +1,5 @@
+name: AAPA7408
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

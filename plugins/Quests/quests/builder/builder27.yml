@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 10000
+    block: SEA_LANTERN
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #27"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 10,000 Sea Lantern "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 174,193.55 ⛃ "
+    - " &#A0DEFF • 30 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/10,000 Sea Lantern placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 174,193.55"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Place 10,000 Sea Lantern."
+  progress: " &8- &f{quest:progress}&7/10,000 Sea Lantern placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/10,000 Sea Lantern placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder26"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 27

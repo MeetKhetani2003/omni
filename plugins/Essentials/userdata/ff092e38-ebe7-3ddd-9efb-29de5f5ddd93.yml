@@ -1,0 +1,63 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 106.222.212.112
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1755510781577
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755510818665
+  login: 1755507277946
+money: '561452.63'
+last-account-name: kaaf___gamer
+logoutlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: -4774.077987838991
+  y: 64.0
+  z: -1369.6976480082767
+  yaw: 36.876678466796875
+  pitch: 25.09556007385254
+lastlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 98.77249910536094
+  y: 82.0
+  z: 115.37417862368326
+  yaw: -16.44097900390625
+  pitch: 31.438106536865234
+homes:
+  home:
+    world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+    world-name: world
+    x: -4793.090064797205
+    y: 66.0
+    z: -1474.6679145523105
+    yaw: -54.1890983581543
+    pitch: 3.862415075302124
+  kaaf:
+    world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+    world-name: world
+    x: -4793.260236959305
+    y: 66.0
+    z: -1468.942008404362
+    yaw: 177.75096130371094
+    pitch: 13.987780570983887
+  bambooo:
+    world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+    world-name: world
+    x: 3338.950761288
+    y: 67.0
+    z: -1488.972670201445
+    yaw: 54.399959564208984
+    pitch: 7.369703769683838

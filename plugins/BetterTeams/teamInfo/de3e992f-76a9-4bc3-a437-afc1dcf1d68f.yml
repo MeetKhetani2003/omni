@@ -1,0 +1,91 @@
+name: HellX
+description: ''
+open: false
+pvp: false
+home: ''
+color: '6'
+chests: []
+players:
+- 9b50156a-a4b6-324d-b97a-b156a9107d90,OWNER
+- f8c58282-b3b9-3ed9-b6ea-31abae909ab9,DEFAULT
+- d290af14-4c6a-3123-adf0-62d17d14cd39,DEFAULT
+- db6e88c1-164d-38cb-99d5-ea92fbe8266d,DEFAULT
+- 72383c60-f5e5-3252-a6a6-0ce263bcbb5d,DEFAULT
+level: 1
+tag: ''
+score: 0
+echest:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: GOLDEN_CHESTPLATE
+    meta:
+      ==: ItemMeta
+      meta-type: ARMOR
+      enchants:
+        minecraft:protection: 4
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: DIAMOND
+    amount: 7
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: LAPIS_LAZULI
+    amount: 38
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: LEATHER
+    amount: 28
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: IRON_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Damage: 8
+  '6':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: ENCHANTED_GOLDEN_APPLE
+    amount: 2
+  '7':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: BEEF
+    amount: 53
+  '9':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: PORKCHOP
+    amount: 14
+  '10':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: COOKED_BEEF
+    amount: 7
+  '11':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: DIAMOND_PICKAXE
+  '5':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: NAME_TAG
+    amount: 2
+  '8':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: DIAMOND_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      Damage: 379
+  '12':
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: OBSIDIAN
+    amount: 6

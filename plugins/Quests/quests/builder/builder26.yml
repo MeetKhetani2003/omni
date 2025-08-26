@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 15000
+    block: DARK_PRISMARINE
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #26"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 15,000 Dark prismarine "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 167,741.94 ⛃ "
+    - " &#A0DEFF • 30 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/15,000 Dark prismarine placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 167,741.94"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Place 15,000 Dark prismarine."
+  progress: " &8- &f{quest:progress}&7/15,000 Dark prismarine placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/15,000 Dark prismarine placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder25"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 26

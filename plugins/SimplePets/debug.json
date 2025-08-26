@@ -1,0 +1,378 @@
+{
+  "premium_purchase": false,
+  "reloaded": false,
+  "worldguard_config_check": false,
+  "server": {
+    "java": "21",
+    "server-information": {
+      "server-type": "Paper",
+      "minecraft-version": "1.21.4",
+      "server-build": "226",
+      "bukkit-version": "1.21.4-R0.1-SNAPSHOT",
+      "raw-version": "1.21.4-226-a838a88 (MC: 1.21.4)"
+    },
+    "bslib-server-version": {
+      "nms": "v1_21_R3",
+      "name": "v1_21_4"
+    },
+    "simplepets": {
+      "version": "5.0-BUILD-282",
+      "legacy-pathfinding": false
+    }
+  },
+  "plugins": [
+    "CMILib (1.5.4.2)",
+    "Essentials (2.21.0-dev+115-6157668)",
+    "FastAsyncWorldEdit (2.12.3)",
+    "GSit (2.3.2)",
+    "LibsDisguises (11.0.5-SNAPSHOT)",
+    "LuckPerms (5.4.141)",
+    "Multiverse-Core (4.3.16)",
+    "MythicMobs (5.8.2-6a2683d7)",
+    "NBTAPI (2.15.0)",
+    "PlaceholderAPI (2.11.6)",
+    "ProtocolLib (5.4.0-SNAPSHOT-742)",
+    "SilkSpawners (8.2.0)",
+    "Vault (1.7.3-b131)",
+    "ViaBackwards (5.3.3-SNAPSHOT)",
+    "ViaVersion (5.3.3-SNAPSHOT)",
+    "WorldGuard (7.0.13+82fdc65)",
+    "ZNPCsPlus (2.0.0)",
+    "nightcore (2.7.5.2)",
+    "packetevents (2.8.0+0931f7c9e-SNAPSHOT)"
+  ],
+  "loaded_addons": [
+    
+  ],
+  "debug_log": [
+    {
+      "time/date": "2025/05/02 | 23:33:17:023",
+      "level": "Debug",
+      "message": [
+        "Plugin is on a server that is using Mojang Mappings"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 109)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:17:030",
+      "level": "Warning",
+      "message": [
+        " *** This version is still under development any issues found please report",
+        " *** On the Github: https://tiny.bsdevelopment.org/pet-issues"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 112)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:17:409",
+      "level": "Debug",
+      "message": [
+        "Found support for version(s): [1.21.4]"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 126)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:17:410",
+      "level": "Debug",
+      "message": [
+        "Targeting version: 1.21.4"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 126)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:17:410",
+      "level": "Debug",
+      "message": [
+        "Setting API instance"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 141)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:17:412",
+      "level": "Debug",
+      "message": [
+        "Initializing Messages file"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 146)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:17:428",
+      "level": "Debug",
+      "message": [
+        "Initializing Config file"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 148)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:17:489",
+      "level": "Debug",
+      "message": [
+        "Plugin reloaded: false"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 154)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:17:892",
+      "level": "Debug",
+      "message": [
+        "Successfully Linked to v1_21_4 SpawnUtil Class"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 170)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:17:892",
+      "level": "Debug",
+      "message": [
+        "Initializing plugin managers"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 172)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:456",
+      "level": "Debug",
+      "message": [
+        "Initializing Menu Items..."
+      ],
+      "caller": "ItemManager(method: initiate() | line: 33)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:457",
+      "level": "Debug",
+      "message": [
+        "Loading Customizable Item Files..."
+      ],
+      "caller": "ItemManager(method: initiate() | line: 37)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:516",
+      "level": "Debug",
+      "message": [
+        "Files have been loaded."
+      ],
+      "caller": "ItemManager(method: initiate() | line: 66)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:519",
+      "level": "Debug",
+      "message": [
+        "Initializing Inventories..."
+      ],
+      "caller": "PetCore(method: onEnable() | line: 172)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:519",
+      "level": "Debug",
+      "message": [
+        "Loading Customizable Inventories Files..."
+      ],
+      "caller": "PetCore(method: onEnable() | line: 172)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:560",
+      "level": "Debug",
+      "message": [
+        "Files have been loaded."
+      ],
+      "caller": "PetCore(method: onEnable() | line: 172)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:561",
+      "level": "Debug",
+      "message": [
+        "Initializing SQL Handler"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 174)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:566",
+      "level": "Debug",
+      "message": [
+        "Registering commands"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 183)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:596",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: help"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:597",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: summon"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:597",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: modify"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:597",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: remove"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:598",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: list"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:598",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: gui"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:598",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: data"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:599",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: rename"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:599",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: purchased"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:599",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: permissions"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:600",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: regenerate"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:600",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: debug"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:601",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: addon"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:601",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: database"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:602",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: reload"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:602",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: petconfig"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:606",
+      "level": "Debug",
+      "message": [
+        "- Registering sub-command: report"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 184)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:606",
+      "level": "Debug",
+      "message": [
+        "Registering plugin listeners"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 189)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:635",
+      "level": "Debug",
+      "message": [
+        "Initializing update checker"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 190)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:33:18:643",
+      "level": "ADDON",
+      "message": [
+        "Loading addons in '5 SECONDS'"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 203)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:34:26:599",
+      "level": "Debug",
+      "message": [
+        "Loading Metrics"
+      ],
+      "caller": "PetCore(method: run() | line: 212)"
+    },
+    {
+      "time/date": "2025/05/02 | 23:37:25:904",
+      "level": "Warning",
+      "message": [
+        "GlowingEntities class is currently unavailable in this version..."
+      ],
+      "caller": "SelectionGUIListener(method: run() | line: 75)"
+    },
+    {
+      "time/date": "2025/05/03 | 00:12:10:952",
+      "level": "Debug",
+      "message": [
+        "Saving player pets (if there are any)"
+      ],
+      "caller": "PetCore(method: onDisable() | line: 248)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 800
+    blocks: 
+     - JUNGLE_LOG
+     - JUNGLE_WOOD
+display:
+  name: "&#AACB73📖 &f| &#CDE990Lumberjack #12"
+  lore-normal:
+    - ""
+    - " &#AACB73📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#CDE990 • &7Chop 800 jungle logs "
+    - ""
+    - " &#AACB73🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#CDE990 • 51,612.90 ⛃ "
+    - " &#CDE990 • 40 EXP "
+  lore-started:
+    - ""
+    - " &#AACB73📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#CDE990 • &a{quest:progress}&7/800 jungle logs chopped"
+  type: "IRON_AXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 51,612.90"
+  - "xp give {player} 40l"
+
+placeholders:
+  description: "&7Chop 800 jungle logs."
+  progress: " &8- &f{quest:progress}&7/800 jungle logs chopped"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/800 jungle logs chopped"
+
+options:
+  category: "lumberjack"
+  requires:
+    - "lumberjack11"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 12

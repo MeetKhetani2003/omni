@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 15000
+    block: BASALT
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #16"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 15,000 basalt "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 103,225.81 ⛃ "
+    - " &#A0DEFF • 20 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/15,000 basalt placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 103,225.81"
+  - "xp give {player} 20l"
+
+placeholders:
+  description: "&7Place 15,000 basalt."
+  progress: " &8- &f{quest:progress}&7/15,000 basalt placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/15,000 basalt placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder15"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 16

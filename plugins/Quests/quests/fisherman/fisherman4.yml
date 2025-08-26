@@ -1,0 +1,41 @@
+tasks:
+  quest:
+    type: "fishing"
+    amount: 350
+display:
+  name: "&#FF4646📖 &f| &#FF8585Fisherman #4"
+  lore-normal:
+    - ""
+    - " &#FF4646📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FF8585 • &7Catch 350 items "
+    - ""
+    - " &#FF4646🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FF8585 • 34,408.60 ⛃ "
+    - " &#FF8585 • 20 EXP "
+  lore-started:
+    - ""
+    - " &#FF4646📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FF8585 • &a{quest:progress}&7/350 items caught"
+  type: "fishing_rod"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 34,408.60"
+  - "xp give {player} 20l"
+
+placeholders:
+  description: "&7Catch 350 items."
+  progress: " &8- &f{quest:progress}&7/350 items caught"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/350 items caught"
+
+options:
+  category: "fisherman"
+  requires:
+    - "fisherman3"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 4

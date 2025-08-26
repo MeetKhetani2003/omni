@@ -1,0 +1,32 @@
+id: '17'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 1ae35479-1165-4e46-9c4a-517cdd58171e
+world: Spawn
+location:
+  x: 67.53081670070483
+  y: 84.0
+  z: 120.488075571623
+  yaw: -178.4834
+  pitch: -5.5836964
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin: fetching;1
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines:
+  - '&e📖 &f| &e&lʜᴇʟᴘ &f| &e📖'
+  - '&#cdcdcd(/help)'
+  - '&fᴍᴀɪɴ &eᴄᴏᴍᴍᴀɴᴅꜱ &fᴀɴᴅ'
+  - '&eɪᴍᴘᴏʀᴛᴀɴᴛ &fꜱᴇʀᴠᴇʀ &eɪɴꜰᴏʀᴍᴀᴛɪᴏɴ'
+  - ''
+  - '&e↓ ᴄʟɪᴄᴋ ʜᴇʀᴇ ↓'
+actions:
+- lol.pyr.znpcsplus.interaction.playerchat.PlayerChatAction;L2hlbHA=;0;ANY_CLICK;0

@@ -1,0 +1,40 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 50
+    mob: PILLAGER
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 50 Pillagers "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 15,053.76 ⛃ "
+    - " &#9CDBA6 • 25 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/50 Pillagers hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 15,053.76"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Hunt 50 Pillagers."
+  progress: " &8- &f{quest:progress}&7/50 Pillagers hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/50 Pillagers hunted"
+
+options:
+  category: "hunter"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 1

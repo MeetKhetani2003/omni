@@ -1,0 +1,49 @@
+location: Spawn:38.451:87.000:62.616
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&b🔍 &lʙᴏᴜɴᴛɪᴇꜱ &f• &#ffdc00&lᴛᴏᴘ ᴋɪʟʟꜱ &#ffdc00🔍'
+    height: 0.3
+  - content: '&#ffdc00⭐ %ajlb_lb_notbounties_kills_1_alltime_name% &a→ &#ffdc00%ajlb_lb_notbounties_kills_1_alltime_value%
+      🔍'
+    height: 0.3
+  - content: '#ffed7e#2 &f%ajlb_lb_notbounties_kills_2_alltime_name% &a→ #ffed7e%ajlb_lb_notbounties_kills_2_alltime_value%
+      🔍'
+    height: 0.3
+  - content: '#ffed7e#3 &f%ajlb_lb_notbounties_kills_3_alltime_name% &a→ #ffed7e%ajlb_lb_notbounties_kills_3_alltime_value%
+      🔍'
+    height: 0.3
+  - content: '#ffed7e#4 &f%ajlb_lb_notbounties_kills_4_alltime_name% &a→ #ffed7e%ajlb_lb_notbounties_kills_4_alltime_value%
+      🔍'
+    height: 0.3
+  - content: '#ffed7e#5 &f%ajlb_lb_notbounties_kills_5_alltime_name% &a→ #ffed7e%ajlb_lb_notbounties_kills_5_alltime_value%
+      🔍'
+    height: 0.3
+  - content: '#ffed7e#6 &f%ajlb_lb_notbounties_kills_6_alltime_name% &a→ #ffed7e%ajlb_lb_notbounties_kills_6_alltime_value%
+      🔍'
+    height: 0.3
+  - content: '#ffed7e#7 &f%ajlb_lb_notbounties_kills_7_alltime_name% &a→ #ffed7e%ajlb_lb_notbounties_kills_7_alltime_value%
+      🔍'
+    height: 0.3
+  - content: '#ffed7e#8 &f%ajlb_lb_notbounties_kills_8_alltime_name% &a→ #ffed7e%ajlb_lb_notbounties_kills_8_alltime_value%
+      🔍'
+    height: 0.3
+  - content: '#ffed7e#9 &f%ajlb_lb_notbounties_kills_9_alltime_name% &a→ #ffed7e%ajlb_lb_notbounties_kills_9_alltime_value%
+      🔍'
+    height: 0.3
+  - content: '#ffed7e#10 &f%ajlb_lb_notbounties_kills_10_alltime_name% &a→ #ffed7e%ajlb_lb_notbounties_kills_10_alltime_value%
+      🔍'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&b• ʏᴏᴜʀ ᴘᴏꜱɪᴛɪᴏɴ:'
+    height: 0.3
+  - content: '#ffed7e#%ajlb_position_notbounties_kills_alltime% &f%player_name% &a→
+      #ffed7e%ajlb_value_notbounties_kills_alltime% 🔍'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "playerkilling"
+    amount: 50
+display:
+  name: "&4📖 &f| &cKiller"
+  lore-normal:
+    - ""
+    - " &4📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &c • &7Kill 50 players "
+    - ""
+    - " &4🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &c • 12,903.23 ⛃ "
+    - " &c • 30 EXP "
+  lore-started:
+    - ""
+    - " &4📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &c • &a{quest:progress}&7/50 players killed"
+  type: "NETHERITE_SWORD"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 12,903.23"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Kill 50 players."
+  progress: " &8- &f{quest:progress}&7/50 players killed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/50 players killed"
+
+options:
+  category: "killer"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 1

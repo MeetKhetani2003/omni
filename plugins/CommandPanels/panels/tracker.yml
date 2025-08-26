@@ -1,0 +1,38 @@
+panels:
+  tracker:
+    perm: default
+    rows: 3
+    title: '&0☀ | ʙᴏᴜɴᴛʏ ᴛʀᴀᴄᴋᴇʀ'
+    empty: BLACK_STAINED_GLASS_PANE
+    commands: 
+    - tracker
+    item:
+      '11':
+        material: LECTERN
+        stack: 1
+        name: '&e📖 | Tracking a wanted player'
+        lore:
+        - ""
+        - "&f Using the bounty tracker command "
+        - "&f  while holding an empty tracker"
+        - ""
+        - "&6→ /bounty tracker (player)"
+        - ""
+        - "          &a↓ cʟᴇᴀɴ ᴛʀᴀᴄᴋᴇʀ ↓"
+        - " "
+        - " &fThrow a bounty tracker into a filled "
+        - "  &fcauldron to clean the tracker an "
+        - "    &freceive an empty tracker back"
+      '15':
+        material: CRAFTING_TABLE
+        stack: 1
+        name: '&a📖 | Obtaining a Tracker'
+        lore:
+        - "&f   "
+        - "&f  Empty trackers can be "
+        - "&f obtained by crafting them."
+        - "&f "
+        - "&a → ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴄɪᴘᴇ ←"
+        commands:
+        - 'sudo= cp tracker_recipe'
+

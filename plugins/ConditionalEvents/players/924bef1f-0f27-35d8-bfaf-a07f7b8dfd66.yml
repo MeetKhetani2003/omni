@@ -1,0 +1,5 @@
+name: grimcoronet098
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

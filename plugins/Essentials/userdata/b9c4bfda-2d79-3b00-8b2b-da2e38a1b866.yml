@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 182.190.176.193
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754989051470
+  login: 1754987966401
+money: '5000'
+last-account-name: Rana_waleed
+logoutlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 87.06955690079408
+  y: 83.0
+  z: 80.05672976857699
+  yaw: -122.48876953125
+  pitch: 23.991594314575195

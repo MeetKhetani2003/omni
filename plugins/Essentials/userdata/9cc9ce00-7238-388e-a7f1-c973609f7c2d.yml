@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 223.185.51.13
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1754985609551
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755349855434
+  login: 1755349846252
+money: '7681.449999999999999'
+last-account-name: iamhelio
+lastlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 61.79768357699612
+  y: 83.0
+  z: 93.70659488355433
+  yaw: 62.64700698852539
+  pitch: 6.022932052612305
+logoutlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 69.60075274233658
+  y: 83.0
+  z: 95.89238179645655
+  yaw: 29.70329475402832
+  pitch: 21.54960060119629

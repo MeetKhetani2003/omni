@@ -1,0 +1,829 @@
+Name: '#FF681E&lʟ#F7621C&lɪ#F05B1A&lᴛ#E85518&lᴛ#E14E17&lʟ#D94815&lᴇ #D14113&lᴅ#CA3B11&lʀ#C2340F&lᴀ#BA2E0D&lɢ#B3270B&lᴏ#AB2109&lɴ #A41A08&lᴄ#9C1406&lʀ#940D04&lᴀ#8D0702&lᴛ#850000&lᴇ'
+Description: []
+ItemProvider:
+  Type: VANILLA
+  Tag:
+    Value: '{components:{"minecraft:custom_name":''{"bold":false,"extra":["Chest Crate"],"italic":false,"obfuscated":false,"strikethrough":false,"text":"","underlined":false}'',"minecraft:hide_additional_tooltip":{},"minecraft:profile":{id:[I;-850160402,1534147744,-2009838519,1945945916],name:"1ff041976a09dd05",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWZmMDQxOTc2YTA5ZGQwNTNlM2QxZDRlNjExYWFjMDk1OTRkNzRmYzcxYTBlYzRkYTAxMTA0MTZkMzE3ZGJhOCJ9fX0="}]}},count:1,id:"minecraft:player_head"}'
+    DataVersion: 4189
+ItemStackable: false
+Permission_Required: false
+Preview:
+  Enabled: true
+  Id: default
+Animation:
+  Enabled: true
+  Id: csgo
+Opening:
+  Cooldown: 0
+Key:
+  Required: true
+  Ids:
+  - little_dragon
+Block:
+  Positions:
+  - 27,81,26,Spawn
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: true
+    Template: default
+    Y_Offset: 0.0
+  Effect:
+    Model: none
+    Particle:
+      Name: CLOUD
+Milestones:
+  Repeatable: false
+_dataver: 600
+Rewards:
+  List:
+    little_dragon_chestplate:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragonchestplate",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10001.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F9631D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F35E1B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#EE591A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E85418","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#E24F17","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#DC4A15","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#D64514","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#D14013","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#CB3B11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#C53610","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#BF320E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#B92D0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#B3280B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#AE230A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#A81E09","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#A21907","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#9C1406","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴘ","underlined":false},{"bold":true,"color":"#960F04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#910A03","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#8B0501","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:dyed_color":{rgb:16763716,show_in_tooltip:0b},"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Chestplate"}''},count:1,id:"minecraft:leather_chestplate"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_helmet:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_helmet",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10026.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F8621C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F15C1A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E95619","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E25017","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DB4915","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D44313","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#CD3D12","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#C63710","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#BE310E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#B72B0C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#B0250B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#A91F09","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#A21807","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#9B1205","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#930C04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#8C0602","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Helmet"}''},count:1,id:"minecraft:paper"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_spear:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_spear",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10031.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F7621C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F05B1A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E85518","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E14E17","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#D94815","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D14113","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#CA3B11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#C2340F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#BA2E0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#B3270B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#AB2109","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#A41A08","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#9C1406","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴘ","underlined":false},{"bold":true,"color":"#940D04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#8D0702","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Spear"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_wing:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_wings",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10028.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F9631C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F25D1B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#EC5819","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E55218","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DF4D16","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F7611C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#EF5A1A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E75318","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#DE4C16","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#D64514","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#CE3E12","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#C63710","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#BE310E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#B62A0C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#AE230A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#A61C08","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#9D1506","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false},{"bold":true,"color":"#950E04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#8D0702","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Wing"}''},count:1,id:"minecraft:paper"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_axe:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_axe",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10004.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F9631C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F25D1B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#EC5819","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E55218","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DF4D16","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F6611C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#EE591A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E55218","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#DC4A15","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#D34313","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#CB3B11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#C2340F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#B92D0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#B1250B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#A81E09","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#9F1606","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#960F04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#8E0702","italic":false,"obfuscated":false,"strikethrough":false,"text":"x","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little Dragon Axe"}''},count:1,id:"minecraft:iron_axe"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_fishing_rod:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_fishing_rod",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10004.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F9631D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F35E1B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#EE591A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E85418","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#E24F17","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#DC4A15","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#D64514","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#D14013","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#CB3B11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#C53610","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#BF320E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#B92D0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#B3280B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#AE230A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#A81E09","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#A21907","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#9C1406","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#960F04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ
+              ","underlined":false},{"bold":true,"color":"#910A03","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#8B0501","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little Dragon Fishing Rod"}''},count:1,id:"minecraft:fishing_rod"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_boots:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragonboots",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10001.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F7621C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F05B1A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E85518","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E14E17","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#D94815","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D14113","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#CA3B11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#C2340F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#BA2E0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#B3270B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#AB2109","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#A41A08","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʙ","underlined":false},{"bold":true,"color":"#9C1406","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#940D04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#8D0702","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false}],"text":""}'',"minecraft:dyed_color":{rgb:16763716,show_in_tooltip:0b},"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Boots"}''},count:1,id:"minecraft:leather_boots"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_hoe:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_hoe",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10004.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F6611C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#EE591A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E55218","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#DC4A15","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#D34313","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#CB3B11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#C2340F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#B92D0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#B1250B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#A81E09","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#9F1606","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#960F04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#8E0702","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little Dragon Hoe"}''},count:1,id:"minecraft:iron_hoe"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_greatsword:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_greatsword",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10028.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F9631D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F35E1B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#EE591A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E85418","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#E24F17","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#DC4A15","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#D64514","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#D14013","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#CB3B11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#C53610","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#BF320E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#B92D0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#B3280B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#AE230A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#A81E09","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#A21907","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#9C1406","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#960F04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false},{"bold":true,"color":"#910A03","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#8B0501","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Greatsword"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_shovel:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_shovel",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10004.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F8621C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F15C1A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E95619","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E25017","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DB4915","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D44313","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#CD3D12","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#C63710","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#BE310E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#B72B0C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#B0250B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#A91F09","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#A21807","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#9B1205","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#930C04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴠ","underlined":false},{"bold":true,"color":"#8C0602","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Shovel"}''},count:1,id:"minecraft:iron_shovel"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_pickaxe:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_pickaxe",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10004.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F8621C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F15C1B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#EB5719","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E45117","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DD4B16","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D64514","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#D04012","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#C93A11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#C2340F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#BB2E0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#B4280C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#AE230A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴘ","underlined":false},{"bold":true,"color":"#A71D08","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#A01707","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#991105","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴋ","underlined":false},{"bold":true,"color":"#930C03","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#8C0602","italic":false,"obfuscated":false,"strikethrough":false,"text":"x","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Pickaxe"}''},count:1,id:"minecraft:iron_pickaxe"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10027.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F45F1B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#E95519","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#DE4C16","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#D34213","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#C83910","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#BC2F0E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#B1260B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#A61C08","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#9B1305","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#900903","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon"}''},count:1,id:"minecraft:paper"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_helmet_1:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragonhelmet",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10000.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F8621C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F15C1A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E95619","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E25017","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DB4915","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D44313","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#CD3D12","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#C63710","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#BE310E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#B72B0C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#B0250B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#A91F09","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#A21807","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#9B1205","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#930C04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#8C0602","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false}],"text":""}'',"minecraft:dyed_color":{rgb:16763716,show_in_tooltip:0b},"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Helmet"}''},count:1,id:"minecraft:leather_helmet"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_backpack:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_backpack",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10025.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F9631C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F25D1B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#EC5819","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E55218","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DF4D16","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D84715","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#D24213","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#CC3C11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#C53710","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#BF310E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#B82C0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#B2260B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʙ","underlined":false},{"bold":true,"color":"#AC2109","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#A51B08","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#9F1606","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴋ","underlined":false},{"bold":true,"color":"#981005","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴘ","underlined":false},{"bold":true,"color":"#920B03","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#8B0502","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴋ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Backpack"}''},count:1,id:"minecraft:paper"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_flag:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_flag",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10005.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F7611C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#EF5A1A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E75318","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#DE4C16","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#D64514","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#CE3E12","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#C63710","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#BE310E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#B62A0C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#AE230A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#A61C08","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#9D1506","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#950E04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#8D0702","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Flag"}''},count:1,id:"minecraft:sea_lantern"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_shield:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_shield",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10004.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F8621C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F15C1A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E95619","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E25017","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DB4915","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D44313","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#CD3D12","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#C63710","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#BE310E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#B72B0C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#B0250B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#A91F09","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#A21807","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#9B1205","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#930C04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#8C0602","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Shield"}''},count:1,id:"minecraft:shield"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_staff:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_staff",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10032.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F7621C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F05B1A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E85518","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E14E17","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#D94815","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D14113","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#CA3B11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#C2340F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#BA2E0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#B3270B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#AB2109","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#A41A08","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#9C1406","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#940D04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#8D0702","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜰ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Staff"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_bow:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_bow",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10004.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F6611C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#EE591A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E55218","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#DC4A15","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#D34313","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#CB3B11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#C2340F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#B92D0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#B1250B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#A81E09","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#9F1606","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#960F04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʙ","underlined":false},{"bold":true,"color":"#8E0702","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little Dragon Bow"}''},count:1,id:"minecraft:bow"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_crossbow:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_crossbow",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10004.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F9631C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F25D1B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#EC5819","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E55218","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DF4D16","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D84715","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#D24213","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#CC3C11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#C53710","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#BF310E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#B82C0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#B2260B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#AC2109","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#A51B08","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#9F1606","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#981005","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#920B03","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʙ","underlined":false},{"bold":true,"color":"#8B0502","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Crossbow"}''},count:1,id:"minecraft:crossbow"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_scythe:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_scythe",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10030.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F8621C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F15C1A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E95619","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E25017","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DB4915","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D44313","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#CD3D12","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#C63710","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#BE310E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#B72B0C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#B0250B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#A91F09","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#A21807","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#9B1205","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ","underlined":false},{"bold":true,"color":"#930C04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#8C0602","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Scythe"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_sword:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_sword",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10033.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F7621C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F05B1A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E85518","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E14E17","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#D94815","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D14113","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#CA3B11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#C2340F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#BA2E0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#B3270B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#AB2109","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#A41A08","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#9C1406","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false},{"bold":true,"color":"#940D04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#8D0702","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Sword"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_hammer:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_hammer",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10029.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F8621C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F15C1A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E95619","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E25017","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DB4915","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D44313","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#CD3D12","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#C63710","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#BE310E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#B72B0C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#B0250B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#A91F09","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#A21807","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#9B1205","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#930C04","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#8C0602","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Hammer"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_leggings:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragonleggings",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10001.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F9631C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F25D1B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#EC5819","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E55218","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DF4D16","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D84715","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#D24213","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#CC3C11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#C53710","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#BF310E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#B82C0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#B2260B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#AC2109","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#A51B08","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#9F1606","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#981005","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#920B03","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#8B0502","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false}],"text":""}'',"minecraft:dyed_color":{rgb:16763716,show_in_tooltip:0b},"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Leggings"}''},count:1,id:"minecraft:leather_leggings"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    little_dragon_trident:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_trident",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10034.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#FF681E","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#F8621C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#F15C1B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#EB5719","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#E45117","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#DD4B16","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ
+              ","underlined":false},{"bold":true,"color":"#D64514","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#D04012","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#C93A11","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#C2340F","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#BB2E0D","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#B4280C","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ
+              ","underlined":false},{"bold":true,"color":"#AE230A","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#A71D08","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#A01707","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#991105","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#930C03","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#8C0602","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#850000","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false}],"text":""}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little
+              Dragon Trident"}''},count:1,id:"minecraft:iron_sword"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189

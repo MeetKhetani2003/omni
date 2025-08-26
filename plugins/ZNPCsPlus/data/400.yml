@@ -1,0 +1,25 @@
+id: '400'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 13c6bb38-8407-48a2-9497-d474d16cbedb
+world: Spawn
+location:
+  x: 94.55990442758353
+  y: 84.0
+  z: 90.50163465033154
+  yaw: 89.13623
+  pitch: -0.8493292
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin: mirror
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines: []
+actions: []

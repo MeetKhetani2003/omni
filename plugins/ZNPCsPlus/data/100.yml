@@ -1,0 +1,26 @@
+id: '100'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 08b80200-39ea-481f-a35c-f9686ded08f2
+world: Spawn
+location:
+  x: 95.50171209248128
+  y: 84.0
+  z: 96.4956796995364
+  yaw: 89.6814
+  pitch: 0.028445363
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTc1NDkyMTczMjE0MCwKICAicHJvZmlsZUlkIiA6ICI3ZmM5M2ViMzU2MWI0Mzc3YmJiNDQ3ZDI3MDg3ZTE3OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaWthbl9qT0tEQ2g1VE50IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2YyMjQ4MWI2ZDE5MWZmYWY0MTkwMjQ3NTkzNjY5YmNjNzBkYzUxMjRkNzdkZmI0NjNhZjg4NGY0NzEzNzE2N2EiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzk5YWJhMDJlZjA1ZWM2YWE0ZDQyZGI4ZWU0Mzc5NmQ2Y2Q1MGU0YjI5NTRhYjI5ZjBjYWViODVmOTZiZjUyYTEiCiAgICB9CiAgfQp9;mlDuI5IjoIBgl3WIvgVZO+eAZ4wUmR3oNTA0yrhtNRRruVB7qZZZ009N2vy5XOacdCZ3r+hYN5eGTjlJCc8DzBp2STzC1zIGAafqWPi7kEmclrXXxYtu0XHLOVsNyQv0Nu7bSLb5aQyxlPwRCsjJdRxYuz6QdL3CKUubTiS3yF2ReeFKwkwGl+8mSVhyVl7rhghJ8fcXKKQcq4uoKMZhxTmKJy5OMnTsTtQS8IOdMRzCZAc9/ShgE+lN07+vh7KmyEvSu8WNneMNUDwFgHQHdCNxa0jzFGiMVLCkCJoinsCCj06UJ6vsZRw6k5ko3dXrOECII5mzGwt4mpEl6EKn408yvvPk+pA12NWLTGSnn3DuiIfx3NKD/vvHTmpujHbZC590xC3ju3edEiIpLsU6aM9uwRLRbqojqVKR/OqC796y5UgYVpGaXu2usdZd0lALT8HNqeVR/PgNJYvlfnVjO/i9KqPmIYA0QMs+gq56ZKkPeaHwnuQdnTLZztJ+6CwenH/TAI0fEJNuTA15vCfODRJk5EE3J9tFdZyYZFw8RWeUndYdwj+6C3Ndb1PIzCztp5DNTCuKx6CWayVlre373LvGNBIWA82Hbwzl27kWhYeYWoYJudwQclQImENEE2qTlIz/nNRSnIzjXYoNwTKyWcrgRTLBTNE3+C/uKgpUUE4=;
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  glow: DARK_RED
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines: []
+actions: []

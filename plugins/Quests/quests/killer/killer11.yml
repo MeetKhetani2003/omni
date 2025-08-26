@@ -1,0 +1,41 @@
+tasks:
+  quest:
+    type: "playerkilling"
+    amount: 550
+display:
+  name: "&4📖 &f| &cKiller #11"
+  lore-normal:
+    - ""
+    - " &4📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &c • &7Kill 550 players "
+    - ""
+    - " &4🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &c • 141,935.48 ⛃ "
+    - " &c • 35 EXP "
+  lore-started:
+    - ""
+    - " &4📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &c • &a{quest:progress}&7/550 players killed"
+  type: "NETHERITE_SWORD"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 141,935.48"
+  - "xp give {player} 35l"
+
+placeholders:
+  description: "&7Kill 550 players."
+  progress: " &8- &f{quest:progress}&7/550 players killed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/550 players killed"
+
+options:
+  category: "killer"
+  requires:
+    - "killer10"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 11

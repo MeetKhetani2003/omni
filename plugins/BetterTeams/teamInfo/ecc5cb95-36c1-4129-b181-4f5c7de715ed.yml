@@ -1,0 +1,13 @@
+name: OMNIKINGS
+description: ''
+open: false
+pvp: false
+home: world:-3763.079066726407:68.9375:4858.57226021375:171.87646:39.5661
+color: '6'
+chests: []
+players:
+- 07a52171-e715-3495-81b2-db6838d493de,DEFAULT
+- 2699dd35-efa7-38c5-892d-e2c7b8363c17,DEFAULT
+- fa635797-2832-3895-9438-2b422bd31ece,OWNER
+level: 1
+tag: ''

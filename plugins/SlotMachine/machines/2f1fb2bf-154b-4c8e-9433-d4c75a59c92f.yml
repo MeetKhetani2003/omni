@@ -1,0 +1,475 @@
+saveTime: Aug 19, 2025, 7:54:36 AM
+iVersion: 87
+machineType: BLOCK
+worldUID: ba90cb86-eca1-47f7-81ff-e53698922185
+blockX: 85
+blockY: 85
+blockZ: 74
+locked: true
+machineUUID: 2f1fb2bf-154b-4c8e-9433-d4c75a59c92f
+guiPermission: slotmachine.access.default
+slotMachineName: §2§lʟᴜᴄᴋ ʀᴏʏᴀʟᴇ
+visualType: SLOTMACHINE
+priceType: TOKEN
+tokenIdentifier: lucky
+pullPrice: 1.0
+chanceToWin: 0.4
+secondsBeforePrize: 3
+winMessage: ''
+hasWinMessage: true
+lossMessage: ''
+hasLossMessage: true
+displayItemNameInChat: true
+broadcastWonItem: true
+leverTitle: '&7 $machineName'
+leverDescription: '$newline&a • &fʏᴏᴜʀ ᴛᴏᴋᴇɴꜱ: &r&b$tkens$newline$newline&a • &fʙᴜʏ
+  ᴛᴏᴋᴇɴꜱ ɪɴ &a/ᴍᴏʙᴄᴏɪɴꜱ $newline$newline&e → &7((&eᴄʟɪᴄᴋ &fᴛᴏ ᴘʟᴀʏ ꜰᴏʀ &e$price ᴛᴏᴋᴇɴ&7))'
+customLever: true
+affectedByLuck: false
+allowContentPreview: true
+itemWeightOnPreview: false
+itemChanceOnPreview: false
+timesUsed: 763
+playMode: LIMITED_PLAYER
+cooldown: 3
+backgroundItem:
+  ==: org.bukkit.inventory.ItemStack
+  v: 4189
+  type: BLACK_STAINED_GLASS_PANE
+emphasisItem:
+  ==: org.bukkit.inventory.ItemStack
+  v: 4189
+  type: LIME_STAINED_GLASS_PANE
+leverItem:
+  ==: org.bukkit.inventory.ItemStack
+  v: 4189
+  type: TRIPWIRE_HOOK
+leverItemActivated:
+  ==: org.bukkit.inventory.ItemStack
+  v: 4189
+  type: TRIPWIRE_HOOK
+itemListItem:
+  ==: org.bukkit.inventory.ItemStack
+  v: 4189
+  type: ENDER_CHEST
+machineOpeningSound: ENTITY.EXPERIENCE_ORB.PICKUP
+leverSound: BLOCK.LAVA.POP
+slotmachineSpinSound: ENTITY.EXPERIENCE_ORB.PICKUP
+csgoSpinSound: ENTITY.HORSE.STEP_WOOD
+winSound: ENTITY.PLAYER.LEVELUP
+lossSound: BLOCK.ANVIL.LAND
+errorSound: ENTITY.VILLAGER.NO
+items:
+  '0':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"text":"","extra":[{"text":"Crate Keys LuckyBlock","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"aqua"}]}'
+        lore:
+        - '{"text":"","extra":[{"text":"Place me :D","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+        custom: H4sIAAAAAAAA/+NiYOBg4M8pTc6uTMrJT86OL6ksSGXgyslMzyiJT8opTWUAAOYA1F0iAAAA
+        skull-owner:
+          ==: PlayerProfile
+          uniqueId: 12345678-1234-1234-1234-000000000003
+          name: ''
+          properties:
+          - name: textures
+            value: e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjVmZWQ0NmIzOWM2YzM0ZDQ5MTE0M2I3MmNlNzI4Nzk3ZDE2ZjliNWFhNDBiYmRlYzYxNjY3ZjVmZjlkM2Q0NSJ9fX0=
+    weight: 1
+    rewards:
+      '0':
+        type: COMMAND
+        command: lb give $player LIGHT_BLUE 1
+    stats:
+      timesWon: 17
+  '1':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"text":"","extra":[{"text":"Exp LuckyBlock","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"green"}]}'
+        lore:
+        - '{"text":"","extra":[{"text":"Place me :D","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+        custom: H4sIAAAAAAAA/+NiYOBg4M8pTc6uTMrJT86OL6ksSGVgycnMTWUAAGO0TSscAAAA
+        skull-owner:
+          ==: PlayerProfile
+          uniqueId: 12345678-1234-1234-1234-000000000005
+          name: ''
+          properties:
+          - name: textures
+            value: e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjZmZjBhYTQ4NTQ0N2JiOGRjZjQ1OTkyM2I0OWY5MWM0M2IwNDBiZDU2ZTYzMTVkYWE4YjZmODNiNGMzZWI1MSJ9fX0=
+    weight: 1
+    rewards:
+      '0':
+        type: COMMAND
+        command: lb give $player LIME 1
+    stats:
+      timesWon: 7
+  '2':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"text":"","extra":[{"text":"Money LuckyBlock","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"green"}]}'
+        lore:
+        - '{"text":"","extra":[{"text":"Place me :D","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+        custom: H4sIAAAAAAAA/+NiYOBg4M8pTc6uTMrJT86OL6ksSGVgTS9KTc1jAAD5odjjHQAAAA==
+        skull-owner:
+          ==: PlayerProfile
+          uniqueId: 12345678-1234-1234-1234-00000000000d
+          name: ''
+          properties:
+          - name: textures
+            value: e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWI3YTFjNWRhMWQzNjJmYTM1N2RiOTg4OWZhNmEwNmE2MDMyZTI0NTA4NDgxZGFjYTkxNGU3NjI2NjBiOTQ4In19fQ==
+    weight: 1
+    rewards:
+      '0':
+        type: COMMAND
+        command: lb give $player GREEN 1
+    stats:
+      timesWon: 19
+  '3':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: COOKED_PORKCHOP
+      amount: 64
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: COOKED_PORKCHOP
+          amount: 64
+    stats:
+      timesWon: 13
+  '4':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ENCHANTED_GOLDEN_APPLE
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: ENCHANTED_GOLDEN_APPLE
+    stats:
+      timesWon: 7
+  '5':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GOLDEN_APPLE
+      amount: 5
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: GOLDEN_APPLE
+          amount: 5
+    stats:
+      timesWon: 9
+  '6':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: APPLE
+      amount: 64
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: APPLE
+          amount: 64
+    stats:
+      timesWon: 11
+  '7':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GLOW_ITEM_FRAME
+      amount: 8
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: GLOW_ITEM_FRAME
+          amount: 8
+    stats:
+      timesWon: 14
+  '8':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SPYGLASS
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: SPYGLASS
+    stats:
+      timesWon: 16
+  '9':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: NAME_TAG
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: NAME_TAG
+    stats:
+      timesWon: 13
+  '10':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ELYTRA
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: ELYTRA
+    stats:
+      timesWon: 14
+  '11':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SPONGE
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: SPONGE
+    stats:
+      timesWon: 11
+  '12':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ENCHANTED_BOOK
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: ENCHANTED_BOOK
+    stats:
+      timesWon: 5
+  '13':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: LAVA_BUCKET
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: LAVA_BUCKET
+    stats:
+      timesWon: 8
+  '14':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: STICK
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡","italic":false,"color":"#B1FF32"}'
+        lore:
+        - '{"text":"","italic":false,"color":"white"}'
+        - '{"text":" →  ","extra":[{"text":"ᴜꜱᴇᴅ ᴛᴏ ᴏʙᴛᴀɪɴ ᴜɴɪǫᴜᴇ ɪᴛᴇᴍꜱ  ","color":"white"}],"italic":false,"color":"#B1FF32"}'
+        - '{"text":"","italic":false,"color":"white"}'
+        - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/mobcoins
+          ","color":"#B1FF32"}],"color":"white"}],"italic":false,"color":"#B1FF32"}'
+        - '{"text":"","italic":false,"color":"white"}'
+        enchants:
+          minecraft:smite: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        PublicBukkitValues: |-
+          {
+              "mythicmobs:type": "super_stick"
+          }
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: STICK
+          amount: 64
+          meta:
+            ==: ItemMeta
+            meta-type: UNSPECIFIC
+            display-name: '{"text":"💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡","italic":false,"color":"#B1FF32"}'
+            lore:
+            - '{"text":"","italic":false,"color":"white"}'
+            - '{"text":" →  ","extra":[{"text":"ᴜꜱᴇᴅ ᴛᴏ ᴏʙᴛᴀɪɴ ᴜɴɪǫᴜᴇ ɪᴛᴇᴍꜱ  ","color":"white"}],"italic":false,"color":"#B1FF32"}'
+            - '{"text":"","italic":false,"color":"white"}'
+            - '{"text":" • ","extra":[{"text":"It can be found in ","extra":[{"text":"/mobcoins
+              ","color":"#B1FF32"}],"color":"white"}],"italic":false,"color":"#B1FF32"}'
+            - '{"text":"","italic":false,"color":"white"}'
+            enchants:
+              minecraft:smite: 1
+            ItemFlags:
+            - HIDE_ENCHANTS
+            PublicBukkitValues: |-
+              {
+                  "mythicmobs:type": "super_stick"
+              }
+    stats:
+      timesWon: 14
+  '15':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: DIAMOND_HORSE_ARMOR
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: DIAMOND_HORSE_ARMOR
+    stats:
+      timesWon: 14
+  '16':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SPECTRAL_ARROW
+      amount: 64
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: SPECTRAL_ARROW
+          amount: 64
+    stats:
+      timesWon: 12
+  '17':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: SADDLE
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: SADDLE
+    stats:
+      timesWon: 13
+  '18':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: ENDER_CHEST
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: ENDER_CHEST
+    stats:
+      timesWon: 13
+  '19':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: BREWING_STAND
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: BREWING_STAND
+    stats:
+      timesWon: 14
+  '20':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: LIGHTNING_ROD
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: LIGHTNING_ROD
+    stats:
+      timesWon: 22
+  '21':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: GLOWSTONE_DUST
+    weight: 1
+    rewards:
+      '0':
+        type: ITEM
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 4189
+          type: GLOWSTONE_DUST
+    stats:
+      timesWon: 13

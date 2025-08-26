@@ -1,0 +1,210 @@
+
+#decoration-example:
+#  slot: 10
+#  type: STONE
+#  name: "&eDecoration!"
+#  actions:
+#    - "[MENU] close"
+#    - "[MESSAGE] &#FF0000Message"
+# DOCUMENTATION: https://docs.artillex-studios.com/axplayerwarps.html
+# ITEM BUILDER: https://docs.artillex-studios.com/item-builder.html
+
+title: '&0☀ | ᴇᴅɪᴛɪɴɢ %warp%'
+# a gui can have 1-6 rows
+rows: 5
+
+# ----- ITEMS -----
+
+# you can add as many decorations as you wish
+filler:
+  name: ' '
+  slot:
+  - 1
+  - 10
+  - 19
+  - 28
+  - 37
+  type: BLACK_STAINED_GLASS_PANE
+
+delete:
+  slot: 27
+  name: '&#EE0000✘ ᴅᴇʟᴇᴛᴇ ᴡᴀʀᴘ'
+  type: TNT
+  lore:
+  - ' '
+  - ' &fClick here to remove the warp!'
+  - ' &e⚠ This is irreversible! ⚠'
+  - ' '
+  - '&#EE0000→ Shift + R-Click to delete warp ←' 
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+
+name-icon:
+  slot: 5
+  # this font is called 'small caps'
+  name: '&b🏷 ɴᴀᴍᴇ & ɪᴄᴏɴ'
+  type: ANVIL
+  lore:
+  - ' '
+  - '&b• &fCurrent name:'
+  - ' &b→ %name%'
+  - '&7If you rename a warp, other players'
+  - '&7will be able to take the old name!'
+  - ' '
+  - '&b• &fCurrent icon:'
+  - ' &b→ %icon%'
+  - '&7You can change the icon by clicking on'
+  - '&7an item in your bottom inventory!'
+  - ' '
+  - '&a → &7(&aClick &7to rename warp)' 
+  - '&e → &7(&eClick On Item &7to change icon)'
+  - '&6 → &7(&6Shift + R-Click &7to reset icon)'
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+
+back:
+  slot: 36
+  name: '&c← ʙᴀᴄᴋ'
+  type: BARRIER
+  lore:
+  - ' '
+  - ' &fClick here to go back'
+  - ' &fto the previous menu!'
+  - ' '
+  actions:
+  - '[BACK]'
+  - '[SOUND] ui.button.click|1|1'
+
+description:
+  slot: 21
+  name: '&e✉ ᴅᴇꜱᴄʀɪᴘᴛɪᴏɴ'
+  type: PAPER
+  lore:
+  - ' '
+  - '&e• &fCurrent description:'
+  - ' &e❙ %description%'
+  - ' '
+  - '&a → &7(&aClick &7to add line)' 
+  - '&e → &7(&eRight Click &7to remove last line)'
+  - '&6 → &7(&6Shift + R-Click &7to clear lines)'
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+
+category:
+  slot: 22
+  name: '&6📖 ᴄᴀᴛᴇɢᴏʀʏ'
+  type: HOPPER
+  lore:
+  - ' '
+  - '&6• &fCurrent category:'
+  - ' &6❙ %category%'
+  - ' '
+  - '&a → &7(&aClick &7to previous category)' 
+  - '&e → &7(&eRight Click &7to next category)'
+  - '&6 → &7(&6Shift + R-Click &7to unset category)'
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+
+location:
+  slot: 23
+  name: '&b🔍 ʟᴏᴄᴀᴛɪᴏɴ'
+  type: ENDER_PEARL
+  lore:
+  - ' '
+  - '&b• &fTeleport location:'
+  - ' &b❙ %world%, %x%, %y%, %z%'
+  - ' '
+  - '&a → &7(&aClick &7to update location)' 
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+
+access:
+  slot: 24
+  name: '&c🔔 ᴀᴄᴄᴇss'
+  type: TRIPWIRE_HOOK
+  lore:
+  - ' '
+  - '&c• &fCurrent status:'
+  - ' &c❙ %access%'
+  - ' '
+  - '&a → &7(&aClick &7to previous status)' 
+  - '&e → &7(&eRight Click &7to next status)'
+  - '&6 → &7(&6Shift + R-Click &7to reset acces)'
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+
+price:
+  slot: 25
+  name: '&b🔍 ᴛᴇʟᴇᴘᴏʀᴛ ᴘʀɪᴄᴇ'
+  type: GOLD_NUGGET
+  lore:
+  - ' '
+  - '&b• &fCurrent price:'
+  - ' &b❙ %price-full%'
+  - ' '
+  - '&a → &7(&aClick &7to previous currency)' 
+  - '&e → &7(&eRight Click &7to next currency)'
+  - '&b → &7(&bShift + L-Click &7to change price)'
+  - '&6 → &7(&6Shift + R-Click &7to make free)'
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+
+transfer:
+  slot: 18
+  name: '&c📩 ᴛʀᴀɴsғᴇʀ ᴏᴡɴᴇʀsʜɪᴘ'
+  type: DIAMOND
+  lore:
+  - ' '
+  - '&c• &fCurrent owner:'
+  - ' &c❙ %owner%'
+  - ' '
+  - ' &e⚠ This is irreversible! ⚠'
+  - ' '
+  - '&#EE0000→ Shift + R-Click to transfer ←' 
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+
+whitelist:
+  slot: 0
+  name: '&a✂ ᴡʜɪᴛᴇʟɪsᴛ'
+  type: WHITE_CANDLE
+  lore:
+  - '&7Whitelisted players can use your warp'
+  - '&7when it is set to the whitelisted access mode!'
+  - ' '
+  - ' &fThere are currently'
+  - ' &a%whitelisted% &fwhitelisted players!'
+  - ' '
+  - '&a → &7(&aClick &7to edit whitelist)' 
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+
+blacklist:
+  slot: 9
+  name: '&e🧿 ʙʟᴀᴄᴋʟɪsᴛ'
+  type: BLACK_CANDLE
+  lore:
+  - '&7Blacklisted players can'
+  - '&7never use your warp!'
+  - ' '
+  - ' &fThere are currently'
+  - ' &e%blacklisted% &fblacklisted players!'
+  - ' '
+  - '&a → &7(&aClick &7to edit blacklist)' 
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+
+bank:
+  slot: 32
+  name: '&e✉ ʙᴀɴᴋ'
+  type: RAW_GOLD
+  lore:
+  - '&7If you set a teleport price,'
+  - '&7money will be stored here!'
+  - ' '
+  - '&e• &fCurrent money:'
+  - ' &e❙ %earned_money%'
+  - ' '
+  - '&a → &7(&aClick &7to withdraw money)' 
+  actions:
+  - '[SOUND] ui.button.click|1|1'

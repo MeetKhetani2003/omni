@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 15000
+    block: BASALT
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #16"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 15,000 Basalt "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 103,225.81 ⛃ "
+    - " &#FFEEA9 • 20 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/15,000 Basalt mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 103,225.81"
+  - "xp give {player} 20l"
+
+placeholders:
+  description: "&7Mine 15,000 Basalt."
+  progress: " &8- &f{quest:progress}&7/15,000 Basalt mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/15,000 Basalt mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner15"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 16

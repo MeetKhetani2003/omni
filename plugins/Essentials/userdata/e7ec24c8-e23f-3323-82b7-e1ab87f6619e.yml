@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 106.194.48.81
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1755000525445
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755001155056
+  login: 1755000252718
+money: '0'
+last-account-name: Ogiconic613
+logoutlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: 3866.3571950559403
+  y: 72.0
+  z: 2528.699999988079
+  yaw: -163.9810333251953
+  pitch: 3.6734578609466553
+lastlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: 3867.756205432873
+  y: 73.0
+  z: 2559.708534982731
+  yaw: 132.52630615234375
+  pitch: 30.570486068725586

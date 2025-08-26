@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 27.60.17.140
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1755534137728
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755536115488
+  login: 1755532648844
+money: '4.0'
+last-account-name: MVM_OGICONIC
+lastlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: -5310.2903159775105
+  y: 72.0
+  z: -3787.873028933708
+  yaw: 91.30502319335938
+  pitch: 3.493319034576416
+logoutlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: -5314.714735947691
+  y: 72.0
+  z: -3263.245718733627
+  yaw: -97.8475341796875
+  pitch: 1.095404028892517

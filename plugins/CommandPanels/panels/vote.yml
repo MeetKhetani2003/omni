@@ -1,0 +1,89 @@
+panels:
+  vote:
+    perm: default
+    rows: 4
+    title: '&0☀ | ᴠᴏᴛᴇ ꜰᴏʀ ᴜꜱ'
+    empty: BLACK_STAINED_GLASS_PANE
+    panelType:
+    - static
+    commands: 
+    - vote
+    item:
+      '13':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTk4ODQxOWRkNWIzODZmNjk4YTk2OTEzZGIxZDk3YzI0MThlMTZkNDE2ZDdmNDM5ZDQ4YWNkNDFlM2E0MzZjZSJ9fX0=
+        stack: 1
+        name: '&b🔔 &f| &bɪɴꜰᴏʀᴍᴀᴛɪᴏɴ'
+        lore:
+        - ''
+        - ' &b• &fYou voted &e%zvoteparty_player_votes% &ftimes '
+        - ''
+        - '   &b↓ ᴠᴏᴛᴇ ᴘᴀʀᴛʏ ↓'
+        - ' &b• &e%zvoteparty_votes_recorded%&7/%zvoteparty_votes_required_total% &f- %zvoteparty_votes_progressbar% '
+        - ''
+        - '  &6%zvoteparty_votes_required_party% &fvotes left to '
+        - ' &fstart the voteparty. '
+        - ''
+      '19':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjliODIzMzQ5ZWFjNjkyNGNiYzY2MWE3MGQzMzEzMWU0ODkwZjY0YTRiMzI0ODA5MGUwNjY3ODA4ZjE5OTk4YSJ9fX0=
+        stack: 1
+        name: '&6• &eVote Link #1 &6• '
+        lore:
+        - ''
+        - ' &6• &eRewards: '
+        - ' &6- &fx1 Vote Key '
+        - ' &6- &fx500 Coins'
+        - ''
+        - ' &e[!] Click to vote '
+        - ''
+        commands:
+        - 'sound= ENTITY_ARROW_HIT_PLAYER'
+        - 'msg= &e&lVOTE &6▶ &fhttps://minecraftservers.org/vote/677696'
+        - 'cpc'
+      '21':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjliODIzMzQ5ZWFjNjkyNGNiYzY2MWE3MGQzMzEzMWU0ODkwZjY0YTRiMzI0ODA5MGUwNjY3ODA4ZjE5OTk4YSJ9fX0=
+        stack: 1
+        name: '&6• &eVote Link #2 &6• '
+        lore:
+        - ''
+        - ' &6• &eRewards: '
+        - ' &6- &fx1 Vote Key '
+        - ' &6- &fx500 Coins'
+        - ''
+        - ' &e[!] Click to vote '
+        - ''
+        commands:
+        - 'sound= ENTITY_ARROW_HIT_PLAYER'
+        - 'msg= &e&lVOTE &6▶ &fhttps://minecraft-mp.com/server/347602/vote/'
+        - 'cpc'
+      '23':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjliODIzMzQ5ZWFjNjkyNGNiYzY2MWE3MGQzMzEzMWU0ODkwZjY0YTRiMzI0ODA5MGUwNjY3ODA4ZjE5OTk4YSJ9fX0=
+        stack: 1
+        name: '&6• &eVote Link #3 &6• '
+        lore:
+        - ''
+        - ' &6• &eRewards: '
+        - ' &6- &fx1 Vote Key '
+        - ' &6- &fx500 Coins'
+        - ''
+        - ' &e[!] Click to vote '
+        - ''
+        commands:
+        - 'sound= ENTITY_ARROW_HIT_PLAYER'
+        - 'msg= &e&lVOTE &6▶ &fhttps://servers-minecraft.net/server-omnicraft-survival.41885'
+        - 'cpc'
+      '25':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjliODIzMzQ5ZWFjNjkyNGNiYzY2MWE3MGQzMzEzMWU0ODkwZjY0YTRiMzI0ODA5MGUwNjY3ODA4ZjE5OTk4YSJ9fX0=
+        stack: 1
+        name: '&6• &eVote Link #4 &6• '
+        lore:
+        - ''
+        - ' &6• &eRewards: '
+        - ' &6- &fx1 Vote Key '
+        - ' &6- &fx500 Coins'
+        - ''
+        - ' &e[!] Click to vote '
+        - ''
+        commands:
+        - 'sound= ENTITY_ARROW_HIT_PLAYER'
+        - 'msg= &e&lVOTE &6▶ &fhttps://best-minecraft-servers.co/server-omnicraft-survival.30511/vote'
+        - 'cpc'

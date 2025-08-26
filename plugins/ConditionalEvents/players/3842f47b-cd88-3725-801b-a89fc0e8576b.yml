@@ -1,0 +1,5 @@
+name: MvM_SPIKE
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

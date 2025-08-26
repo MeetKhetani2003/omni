@@ -1,0 +1,272 @@
+purple:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -227.5
+    y: 44.0
+    z: -188.5
+    pitch: -2.1000285
+    yaw: -85.49912
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -184.5
+    y: 45.0
+    z: -185.5
+    pitch: -1.8000199
+    yaw: 93.30094
+cyan:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -98.5
+    y: 44.0
+    z: -188.5
+    pitch: -4.350023
+    yaw: -83.998764
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -55.5
+    y: 45.0
+    z: -185.5
+    pitch: -2.2500079
+    yaw: 93.45125
+magenta:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 30.5
+    y: 44.0
+    z: -188.5
+    pitch: -5.2500186
+    yaw: -85.04839
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 73.5
+    y: 45.0
+    z: -185.5
+    pitch: -2.7000422
+    yaw: 92.40137
+orange:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 159.5
+    y: 44.0
+    z: -188.5
+    pitch: -4.800072
+    yaw: -85.4987
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 202.5
+    y: 45.0
+    z: -185.5
+    pitch: -3.1501067
+    yaw: 93.151344
+yellow:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 159.5
+    y: 44.0
+    z: -59.5
+    pitch: -5.400025
+    yaw: -83.09872
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 202.5
+    y: 45.0
+    z: -56.5
+    pitch: -1.3500476
+    yaw: 94.05121
+lblue:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 30.5
+    y: 44.0
+    z: -59.5
+    pitch: -3.4500062
+    yaw: -85.798836
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 73.5
+    y: 45.0
+    z: -56.5
+    pitch: -3.4500105
+    yaw: 93.60117
+brown:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -98.5
+    y: 44.0
+    z: -59.5
+    pitch: -5.700025
+    yaw: -85.64894
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -55.5
+    y: 45.0
+    z: -56.5
+    pitch: -1.8000057
+    yaw: 92.85109
+blue:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -227.5
+    y: 44.0
+    z: -59.5
+    pitch: -4.4999986
+    yaw: -85.798965
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -184.5
+    y: 45.0
+    z: -56.5
+    pitch: -1.800025
+    yaw: 93.75114
+red:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -227.5
+    y: 44.0
+    z: 69.5
+    pitch: -5.4000063
+    yaw: -85.348465
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -184.5
+    y: 45.0
+    z: 72.5
+    pitch: -1.0500141
+    yaw: 93.45162
+green:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -98.5
+    y: 44.0
+    z: 69.5
+    pitch: -4.200012
+    yaw: -84.59845
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -55.5
+    y: 45.0
+    z: 72.5
+    pitch: -3.899998
+    yaw: 93.30136
+pink:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 30.5
+    y: 44.0
+    z: 69.5
+    pitch: -4.0499954
+    yaw: -86.84876
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 73.5
+    y: 45.0
+    z: 72.5
+    pitch: -2.1000078
+    yaw: 92.101364
+lime:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 159.5
+    y: 44.0
+    z: 69.5
+    pitch: -4.6500387
+    yaw: -86.69866
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 202.5
+    y: 45.0
+    z: 72.5
+    pitch: -0.9000482
+    yaw: 93.151276
+lgray:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 159.5
+    y: 44.0
+    z: 198.5
+    pitch: -9.600001
+    yaw: -86.39934
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 202.5
+    y: 45.0
+    z: 201.5
+    pitch: -2.7000191
+    yaw: 93.450676
+gray:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 30.5
+    y: 44.0
+    z: 198.5
+    pitch: -3.7500083
+    yaw: -82.19928
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: 73.5
+    y: 45.0
+    z: 201.5
+    pitch: -2.700009
+    yaw: 94.05086
+black:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -98.5
+    y: 44.0
+    z: 198.5
+    pitch: -2.700045
+    yaw: -83.24913
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -55.5
+    y: 45.0
+    z: 201.5
+    pitch: -2.1000438
+    yaw: 93.450874
+white:
+  pos1:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -227.5
+    y: 44.0
+    z: 198.5
+    pitch: -2.5499833
+    yaw: -86.39924
+  pos2:
+    ==: org.bukkit.Location
+    world: Duels
+    x: -184.5
+    y: 45.0
+    z: 201.5
+    pitch: -3.5999706
+    yaw: 93.45081

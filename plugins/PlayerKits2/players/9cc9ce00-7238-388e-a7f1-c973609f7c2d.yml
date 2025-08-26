@@ -1,0 +1,10 @@
+name: iamhelio
+kits:
+  user:
+    cooldown: 1755495410366
+    one_time: false
+    bought: false
+  media:
+    cooldown: 1755497466008
+    one_time: false
+    bought: false

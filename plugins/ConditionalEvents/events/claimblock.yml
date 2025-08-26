@@ -1,0 +1,7 @@
+Events:
+  claimblock:
+    type: call
+    one_time: true
+    actions:
+      default:
+      - 'console_command: ps give 16 %player_name%'

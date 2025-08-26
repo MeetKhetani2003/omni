@@ -1,0 +1,18 @@
+location: Spawn:108.895:85.000:134.642
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e&lᴡᴀʀᴘ ᴛʀᴀᴅᴇ'
+    height: 0.5
+  - content: '&e• ᴛʀᴀᴅᴇ &fᴅᴜɴɢᴇᴏɴ &eᴅʀᴏᴘꜱ &fꜰᴏʀ &eʙʟᴏᴄᴋꜱ'
+    height: 0.3
+  - content: '&e• ᴜꜱᴇ &fᴛʜᴇ &eʙʟᴏᴄᴋꜱ &fᴛᴏ &eᴛʀᴀᴅᴇ &fꜰᴏʀ ᴠᴀʀɪᴏᴜꜱ &eɪᴛᴇᴍꜱ'
+    height: 0.3
+  - content: '#ICON: CRAFTING_TABLE'
+    height: 0.3
+  actions: {}

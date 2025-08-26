@@ -1,0 +1,40 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 500
+    block: STONE
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 500 stone "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 6,451.61 ⛃ "
+    - " &#FFEEA9 • 15 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/500 stones mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 6,451.61"
+  - "xp give {player} 15l"
+
+placeholders:
+  description: "&7Mine 500 stone."
+  progress: " &8- &f{quest:progress}&7/500 stones mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/500 stones mined"
+
+options:
+  category: "miner"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 1

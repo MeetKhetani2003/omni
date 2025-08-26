@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 182.69.143.51
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754923618388
+  login: 1754922813029
+money: '5000'
+last-account-name: LostSoul07
+lastlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 70.61944631925849
+  y: 83.5
+  z: 106.13701032614729
+  yaw: 1.169830322265625
+  pitch: 43.385066986083984
+logoutlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: 1299.0135923274156
+  y: 66.0
+  z: 3649.386036561024
+  yaw: -83.98453521728516
+  pitch: 9.215678215026855

@@ -1,0 +1,146 @@
+---
+shopItems:
+  "1":
+    cost: 6969
+    item:
+      material: "TRIDENT"
+      amount: 1
+      displayName: "&6&lTrident"
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - "&7$Trident"
+      - "&7Cost: &6969 MobCoins"
+      - ""
+      - "&6&l[!] &6Left click to Purchase"
+      slot: 30
+    commands:
+    - "give %player% trident{Enchantments:[{id:"minecraft:riptide",lvl:3s},{id:"minecraft:unbreaking",lvl:3s}]} 1"
+  "2":
+    cost: 100
+    item:
+      material: "GOLD_INGOT"
+      amount: 1
+      displayName: "&6&l$50,000"
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - "&7$50,000"
+      - "&7Cost: &6100 MobCoins"
+      - ""
+      - "&6&l[!] &6Left click to Purchase"
+      slot: 31
+    commands:
+    - "eco give %player% 50000"
+  "3":
+    cost: 150
+    item:
+      material: "GOLD_INGOT"
+      amount: 1
+      displayName: "&6&l$100,000"
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - "&7$100,000"
+      - "&7Cost: &6150 MobCoins"
+      - ""
+      - "&6&l[!] &6Left click to Purchase"
+      slot: 32
+    commands:
+    - "eco give %player% 150000"
+  "4":
+    cost: 100
+    item:
+      material: "NETHER_STAR"
+      amount: 1
+      displayName: "&9&lVote Crate Key"
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - "&7Cost: &6100 MobCoins"
+      - ""
+      - "&6&l[!] &6Left click to Purchase"
+      slot: 29
+    commands:
+    - "crate give %player% vote 1"
+  "5":
+    cost: 250
+    item:
+      material: "NETHER_STAR"
+      amount: 1
+      displayName: "&5&lMythical Crate Key"
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - "&7Cost: &6250 MobCoins"
+      - ""
+      - "&6&l[!] &6Left click to Purchase"
+      slot: 33
+    commands:
+    - "crate give %player% mythical 1"
+  "6":
+    cost: 1000
+    item:
+      material: "PAPER"
+      amount: 1
+      displayName: "&6&lMobCoins Rank"
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - "&7Cost: &61000 MobCoins"
+      - ""
+      - "&6&l[!] &6Left click to Purchase"
+      slot: 22
+    commands:
+    - "lp user %player% group add mobcoins"
+  "7":
+    cost: 250
+    item:
+      material: "NAME_TAG"
+      amount: 1
+      displayName: "&6&lMobCoins Prefix"
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - "&7Cost: &7250 MobCoins"
+      - ""
+      - "&6&l[!] &6Left click to Purchase"
+      slot: 21
+    commands:
+    - "tags give %player% mobcoins"
+  "8":
+    cost: 250
+    item:
+      material: "NAME_TAG"
+      amount: 1
+      displayName: "&6&lMVP Prefix"
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - "&7Cost: &6250 MobCoins"
+      - ""
+      - "&6&l[!] &6Left click to Purchase"
+      slot: 23
+    commands:
+    - "tags give %player% mvp"

@@ -1,0 +1,559 @@
+panels:
+  jobs:
+    perm: default
+    rows: 5
+    title: '&0☀ | ᴘɪᴄᴋ ʏᴏᴜʀ ᴊᴏʙ'
+    empty: BLACK_STAINED_GLASS_PANE
+    commands: 
+    - jobs
+    - jobs browse
+    item:
+      '10':
+        material: cps= self
+        stack: 1
+        name: '&b📖 &f| &bʏᴏᴜʀ ᴘʀᴏғɪʟᴇ'
+        lore:
+        - ''
+        - ' &b• &fᴄᴜʀʀᴇɴᴛ ᴊᴏʙꜱ:  '
+        - ' &b→ %jobsr_user_jobs%'
+        - ''
+        - ' &b• &fᴍᴀx ᴊᴏʙꜱ: &a%jobsr_user_joinedjobcount%&7/%jobsr_maxjobs% '
+        - '  '
+        #- ' &b• &fᴘᴏɪɴᴛꜱ: &e%jobsr_user_points_fixed% '
+        #- ''
+      '28':
+        material: LECTERN
+        stack: 1
+        name: '&b✉ &f| &bɪɴꜰᴏʀᴍᴀᴛɪᴏɴ'
+        lore:
+        - ''
+        - ' #E7E7E7 ᴇᴀʀɴ ᴍᴏɴᴇʏ, ᴘᴏɪɴᴛꜱ ᴀɴᴅ  '
+        - ' #E7E7E7ᴇxᴘ ʙʏ ᴄᴏᴍᴘʟᴇᴛɪɴɢ ᴊᴏʙꜱ. '
+        - ''
+
+      '13':
+        material: BREWING_STAND
+        stack: 1
+        name: '&e🔔 &f| &eʙʀᴇᴡᴇʀ '
+        lore:
+        - ''
+        - ' &7%jobsr_description_brewer% '
+        - ''
+        - '  &e• &fMax level: &e%jobsr_maxlvl_brewer%'
+        - '  &e• &fWorkers: &e%jobsr_totalplayers_brewer%'
+        - ''
+        - ' &a→ Left Click to join job ←'
+        - ' &e→ Right Click for more info ←'
+        - ''
+        commands:
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'right= sudo= jobs info brewer'
+        - 'right= cpc'
+        - 'left= sudo= jobs join brewer'
+        - 'left= cpc'
+        has0: 
+          value0: '%jobsr_user_isin_brewer%' 
+          compare0: 'True'
+          material: BREWING_STAND
+          enchanted:
+          - true
+          name: "&e🔔 &f| &eʙʀᴇᴡᴇʀ "
+          lore:
+          - ''
+          - ' &7%jobsr_description_brewer% '
+          - ''
+          - '  &e• &fCurrent Level: &e%jobsr_user_jlevel_brewer%&7/%jobsr_maxlvl_brewer%'
+          - '  &e• &fNext Level: &b%jobsr_user_jexp_brewer%&7/%jobsr_user_jmaxexp_brewer% EXP'
+          - ""
+          - '  &e• &fWorkers: &e%jobsr_totalplayers_brewer%'
+          - ''
+          - ' &e→ Left Click for more info ←'
+          - ' &c→ Right Click to leave job ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'right= sudo= jobs leave brewer'
+          - 'right= cpc'
+          - 'left= sudo= jobs info brewer'
+          - 'left= cpc'
+      '14':
+        material: BRICKS
+        stack: 1
+        name: ''
+        name: '&a🔔 &f| &aʙᴜɪʟᴅᴇʀ '
+        lore:
+        - ''
+        - ' &7%jobsr_description_builder% '
+        - ''
+        - '  &a• &fMax level: &a%jobsr_maxlvl_builder%'
+        - '  &a• &fWorkers: &a%jobsr_totalplayers_builder%'
+        - ''
+        - ' &a→ Left Click to join job ←'
+        - ' &e→ Right Click for more info ←'
+        - ''
+        commands:
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'right= sudo= jobs info builder'
+        - 'right= cpc'
+        - 'left= sudo= jobs join builder'
+        - 'left= cpc'
+        has0: 
+          value0: '%jobsr_user_isin_builder%' 
+          compare0: 'True'
+          material: BRICKS
+          enchanted:
+          - true
+          name: "&a🔔 &f| &aʙᴜɪʟᴅᴇʀ "
+          lore:
+          - ''
+          - ' &7%jobsr_description_builder% '
+          - ''
+          - '  &a• &fCurrent Level: &a%jobsr_user_jlevel_builder%&7/%jobsr_maxlvl_builder%'
+          - '  &a• &fNext Level: &b%jobsr_user_jexp_builder%&7/%jobsr_user_jmaxexp_builder% EXP'
+          - ""
+          - '  &a• &fWorkers: &a%jobsr_totalplayers_builder%'
+          - ''
+          - ' &e→ Left Click for more info ←'
+          - ' &c→ Right Click to leave job ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'right= sudo= jobs leave builder'
+          - 'right= cpc'
+          - 'left= sudo= jobs info builder'
+          - 'left= cpc'
+   
+      '15':
+        material: IRON_SHOVEL
+        itemType:
+        - noAttributes 
+        name: '&b🔔 &f| &bᴅɪɢɢᴇʀ '
+        lore:
+        - ''
+        - ' &7%jobsr_description_digger% '
+        - ''
+        - '  &b• &fMax level: &b%jobsr_maxlvl_digger%'
+        - '  &b• &fWorkers: &b%jobsr_totalplayers_digger%'
+        - ''
+        - ' &a→ Left Click to join job ←'
+        - ' &e→ Right Click for more info ←'
+        - ''
+        commands:
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'right= sudo= jobs info digger'
+        - 'right= cpc'
+        - 'left= sudo= jobs join digger'
+        - 'left= cpc'
+        has0: 
+          value0: '%jobsr_user_isin_digger%' 
+          compare0: 'True'
+          material: IRON_SHOVEL
+          enchanted:
+          - true
+          itemType:
+          - noAttributes 
+          name: "&b🔔 &f| &bᴅɪɢɢᴇʀ "
+          lore:
+          - ''
+          - ' &7%jobsr_description_digger% '
+          - ''
+          - '  &b• &fCurrent Level: &b%jobsr_user_jlevel_digger%&7/%jobsr_maxlvl_digger%'
+          - '  &b• &fNext Level: &a%jobsr_user_jexp_digger%&7/%jobsr_user_jmaxexp_digger% EXP'
+          - ""
+          - '  &b• &fWorkers: &b%jobsr_totalplayers_digger%'
+          - ''
+          - ' &e→ Left Click for more info ←'
+          - ' &c→ Right Click to leave job ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'right= sudo= jobs leave digger'
+          - 'right= cpc'
+          - 'left= sudo= jobs info digger'
+          - 'left= cpc'
+      '22':
+        material: ENCHANTING_TABLE
+        stack: 1
+        name: '&d🔔 &f| &dᴇɴᴄʜᴀɴᴛᴇʀ '
+        lore:
+        - ''
+        - ' &7%jobsr_description_enchanter% '
+        - ''
+        - '  &d• &fMax level: &d%jobsr_maxlvl_enchanter%'
+        - '  &d• &fWorkers: &d%jobsr_totalplayers_enchanter%'
+        - ''
+        - ' &a→ Left Click to join job ←'
+        - ' &e→ Right Click for more info ←'
+        - ''
+        commands:
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'right= sudo= jobs info enchanter'
+        - 'right= cpc'
+        - 'left= sudo= jobs join enchanter'
+        - 'left= cpc'
+        has0: 
+          value0: '%jobsr_user_isin_enchanter%' 
+          compare0: 'True'
+          material: ENCHANTING_TABLE
+          enchanted:
+          - true
+          name: "&d🔔 &f| &dᴇɴᴄʜᴀɴᴛᴇʀ "
+          lore:
+          - ''
+          - ' &7%jobsr_description_enchanter% '
+          - ''
+          - '  &d• &fCurrent Level: &d%jobsr_user_jlevel_enchanter%&7/%jobsr_maxlvl_enchanter%'
+          - '  &d• &fNext Level: &a%jobsr_user_jexp_enchanter%&7/%jobsr_user_jmaxexp_enchanter% EXP'
+          - ""
+          - '  &d• &fWorkers: &d%jobsr_totalplayers_enchanter%'
+          - ''
+          - ' &e→ Left Click for more info ←'
+          - ' &c→ Right Click to leave job ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'right= sudo= jobs leave enchanter'
+          - 'right= cpc'
+          - 'left= sudo= jobs info enchanter'
+          - 'left= cpc'
+      '23':
+        material: SPYGLASS
+        stack: 1
+        name: '&2🔔 &f| &2ᴇxᴘʟᴏʀᴇʀ '
+        lore:
+        - ''
+        - ' &7%jobsr_description_explorer% '
+        - ''
+        - '  &2• &fMax level: &2%jobsr_maxlvl_explorer%'
+        - '  &2• &fWorkers: &2%jobsr_totalplayers_explorer%'
+        - ''
+        - ' &a→ Left Click to join job ←'
+        - ' &e→ Right Click for more info ←'
+        - ''
+        commands:
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'right= sudo= jobs info explorer'
+        - 'right= cpc'
+        - 'left= sudo= jobs join explorer'
+        - 'left= cpc'
+        has0: 
+          value0: '%jobsr_user_isin_explorer%' 
+          compare0: 'True'
+          material: SPYGLASS
+          enchanted:
+          - true
+          name: "&2🔔 &f| &2ᴇxᴘʟᴏʀᴇʀ "
+          lore:
+          - ''
+          - ' &7%jobsr_description_explorer% '
+          - ''
+          - '  &2• &fCurrent Level: &2%jobsr_user_jlevel_explorer%&7/%jobsr_maxlvl_explorer%'
+          - '  &2• &fNext Level: &a%jobsr_user_jexp_explorer%&7/%jobsr_user_jmaxexp_explorer% EXP'
+          - ""
+          - '  &2• &fWorkers: &2%jobsr_totalplayers_explorer%'
+          - ''
+          - ' &e→ Left Click for more info ←'
+          - ' &c→ Right Click to leave job ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'right= sudo= jobs leave explorer'
+          - 'right= cpc'
+          - 'left= sudo= jobs info explorer'
+          - 'left= cpc'
+      '24':
+        material: GOLDEN_HOE
+        itemType:
+        - noAttributes 
+        name: '#ffae40🔔 &f| #ffae40ꜰᴀʀᴍᴇʀ '
+        lore:
+        - ''
+        - ' &7%jobsr_description_farmer% '
+        - ''
+        - '  #ffae40• &fMax level: #ffae40%jobsr_maxlvl_farmer%'
+        - '  #ffae40• &fWorkers: #ffae40%jobsr_totalplayers_farmer%'
+        - ''
+        - ' &a→ Left Click to join job ←'
+        - ' &e→ Right Click for more info ←'
+        - ''
+        commands:
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'right= sudo= jobs info farmer'
+        - 'right= cpc'
+        - 'left= sudo= jobs join farmer'
+        - 'left= cpc'
+        has0: 
+          value0: '%jobsr_user_isin_farmer%' 
+          compare0: 'True'
+          material: GOLDEN_HOE
+          itemType:
+          - noAttributes 
+          enchanted:
+          - true
+          name: "#ffae40🔔 &f| #ffae40ꜰᴀʀᴍᴇʀ "
+          lore:
+          - ''
+          - ' &7%jobsr_description_farmer% '
+          - ''
+          - '  #ffae40• &fCurrent Level: #ffae40%jobsr_user_jlevel_farmer%&7/%jobsr_maxlvl_farmer%'
+          - '  #ffae40• &fNext Level: &a%jobsr_user_jexp_farmer%&7/%jobsr_user_jmaxexp_farmer% EXP'
+          - ""
+          - '  #ffae40• &fWorkers: &2%jobsr_totalplayers_farmer%'
+          - ''
+          - ' &e→ Left Click for more info ←'
+          - ' &c→ Right Click to leave job ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'right= sudo= jobs leave farmer'
+          - 'right= cpc'
+          - 'left= sudo= jobs info farmer'
+          - 'left= cpc'
+
+
+      '25':
+        material: FISHING_ROD
+        stack: 1
+        name: '#40b4ff🔔 &f| #40b4ffꜰɪꜱʜᴇʀᴍᴀɴ '
+        lore:
+        - ''
+        - ' &7%jobsr_description_fisherman% '
+        - ''
+        - '  #40b4ff• &fMax level: #40b4ff%jobsr_maxlvl_fisherman%'
+        - '  #40b4ff• &fWorkers: #40b4ff%jobsr_totalplayers_fisherman%'
+        - ''
+        - ' &a→ Left Click to join job ←'
+        - ' &e→ Right Click for more info ←'
+        - ''
+        commands:
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'right= sudo= jobs info fisherman'
+        - 'right= cpc'
+        - 'left= sudo= jobs join fisherman'
+        - 'left= cpc'
+        has0: 
+          value0: '%jobsr_user_isin_fisherman%' 
+          compare0: 'True'
+          material: FISHING_ROD
+          enchanted:
+          - true
+          name: "#40b4ff🔔 &f| #40b4ffꜰɪꜱʜᴇʀᴍᴀɴ "
+          lore:
+          - ''
+          - ' &7%jobsr_description_fisherman% '
+          - ''
+          - '  #40b4ff• &fCurrent Level: #40b4ff%jobsr_user_jlevel_fisherman%&7/%jobsr_maxlvl_fisherman%'
+          - '  #40b4ff• &fNext Level: &a%jobsr_user_jexp_fisherman%&7/%jobsr_user_jmaxexp_fisherman% EXP'
+          - ""
+          - '  #40b4ff• &fWorkers: #40b4ff%jobsr_totalplayers_fisherman%'
+          - ''
+          - ' &e→ Left Click for more info ←'
+          - ' &c→ Right Click to leave job ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'right= sudo= jobs leave fisherman'
+          - 'right= cpc'
+          - 'left= sudo= jobs info fisherman'
+          - 'left= cpc'
+
+
+
+      '31':
+        material: CROSSBOW
+        itemType:
+        - noAttributes 
+        name: '#f94d2b🔔 &f| #f94d2bʜᴜɴᴛᴇʀ '
+        lore:
+        - ''
+        - ' &7%jobsr_description_hunter% '
+        - ''
+        - '  #f94d2b• &fMax level: #f94d2b%jobsr_maxlvl_hunter%'
+        - '  #f94d2b• &fWorkers: #f94d2b%jobsr_totalplayers_hunter%'
+        - ''
+        - ' &a→ Left Click to join job ←'
+        - ' &e→ Right Click for more info ←'
+        - ''
+        commands:
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'right= sudo= jobs info hunter'
+        - 'right= cpc'
+        - 'left= sudo= jobs join hunter'
+        - 'left= cpc'
+        has0: 
+          value0: '%jobsr_user_isin_hunter%' 
+          compare0: 'True'
+          material: CROSSBOW
+          itemType:
+          - noAttributes 
+          enchanted:
+          - true
+          name: "#f94d2b🔔 &f| #f94d2bʜᴜɴᴛᴇʀ "
+          lore:
+          - ''
+          - ' &7%jobsr_description_hunter% '
+          - ''
+          - '  #f94d2b• &fCurrent Level: #f94d2b%jobsr_user_jlevel_hunter%&7/%jobsr_maxlvl_hunter%'
+          - '  #f94d2b• &fNext Level: &a%jobsr_user_jexp_hunter%&7/%jobsr_user_jmaxexp_hunter% EXP'
+          - ""
+          - '  #f94d2b• &fWorkers: #f94d2b%jobsr_totalplayers_hunter%'
+          - ''
+          - ' &e→ Left Click for more info ←'
+          - ' &c→ Right Click to leave job ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'right= sudo= jobs leave hunter'
+          - 'right= cpc'
+          - 'left= sudo= jobs info hunter'
+          - 'left= cpc'
+
+
+
+      '32':
+        material: DIAMOND_PICKAXE
+        itemType:
+        - noAttributes 
+        name: '#23ecc7🔔 &f| #23ecc7ᴍɪɴᴇʀ '
+        lore:
+        - ''
+        - ' &7%jobsr_description_miner% '
+        - ''
+        - '  #23ecc7• &fMax level: #23ecc7%jobsr_maxlvl_miner%'
+        - '  #23ecc7• &fWorkers: #23ecc7%jobsr_totalplayers_miner%'
+        - ''
+        - ' &a→ Left Click to join job ←'
+        - ' &e→ Right Click for more info ←'
+        - ''
+        commands:
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'right= sudo= jobs info miner'
+        - 'right= cpc'
+        - 'left= sudo= jobs join miner'
+        - 'left= cpc'
+        has0: 
+          value0: '%jobsr_user_isin_miner%' 
+          compare0: 'True'
+          material: DIAMOND_PICKAXE
+          itemType:
+          - noAttributes 
+          enchanted:
+          - true
+          name: "#23ecc7🔔 &f| #23ecc7ᴍɪɴᴇʀ "
+          lore:
+          - ''
+          - ' &7%jobsr_description_miner% '
+          - ''
+          - '  #23ecc7• &fCurrent Level: #23ecc7%jobsr_user_jlevel_miner%&7/%jobsr_maxlvl_miner%'
+          - '  #23ecc7• &fNext Level: &a%jobsr_user_jexp_miner%&7/%jobsr_user_jmaxexp_miner% EXP'
+          - ""
+          - '  #23ecc7• &fWorkers: #23ecc7%jobsr_totalplayers_miner%'
+          - ''
+          - ' &e→ Left Click for more info ←'
+          - ' &c→ Right Click to leave job ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'right= sudo= jobs leave miner'
+          - 'right= cpc'
+          - 'left= sudo= jobs info miner'
+          - 'left= cpc'
+
+
+      '33':
+        material: ANVIL
+        stack: 1
+        name: '#c259ff🔔 &f| #c259ffᴡᴇᴀᴘᴏɴꜱᴍɪᴛʜ '
+        lore:
+        - ''
+        - ' &7%jobsr_description_weaponsmith% '
+        - ''
+        - '  #c259ff• &fMax level: #c259ff%jobsr_maxlvl_weaponsmith%'
+        - '  #c259ff• &fWorkers: #c259ff%jobsr_totalplayers_weaponsmith%'
+        - ''
+        - ' &a→ Left Click to join job ←'
+        - ' &e→ Right Click for more info ←'
+        - ''
+        commands:
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'right= sudo= jobs info weaponsmith'
+        - 'right= cpc'
+        - 'left= sudo= jobs join weaponsmith'
+        - 'left= cpc'
+        has0: 
+          value0: '%jobsr_user_isin_weaponsmith%' 
+          compare0: 'True'
+          material: ANVIL
+          enchanted:
+          - true
+          name: "#c259ff🔔 &f| #c259ffᴡᴇᴀᴘᴏɴꜱᴍɪᴛʜ "
+          lore:
+          - ''
+          - ' &7%jobsr_description_weaponsmith% '
+          - ''
+          - '  #c259ff• &fCurrent Level: #c259ff%jobsr_user_jlevel_weaponsmith%&7/%jobsr_maxlvl_weaponsmith%'
+          - '  #c259ff• &fNext Level: &a%jobsr_user_jexp_weaponsmith%&7/%jobsr_user_jmaxexp_weaponsmith% EXP'
+          - ""
+          - '  #c259ff• &fWorkers: #c259ff%jobsr_totalplayers_weaponsmith%'
+          - ''
+          - ' &e→ Left Click for more info ←'
+          - ' &c→ Right Click to leave job ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'right= sudo= jobs leave weaponsmith'
+          - 'right= cpc'
+          - 'left= sudo= jobs info weaponsmith'
+          - 'left= cpc'
+
+
+
+
+      '34':
+        material: IRON_AXE
+        itemType:
+        - noAttributes 
+        name: '#ff598d🔔 &f| #ff598dᴡᴏᴏᴅᴄᴜᴛᴛᴇʀ '
+        lore:
+        - ''
+        - ' &7%jobsr_description_woodcutter% '
+        - ''
+        - '  #ff598d• &fMax level: #ff598d%jobsr_maxlvl_woodcutter%'
+        - '  #ff598d• &fWorkers: #ff598d%jobsr_totalplayers_woodcutter%'
+        - ''
+        - ' &a→ Left Click to join job ←'
+        - ' &e→ Right Click for more info ←'
+        - ''
+        commands:
+        - 'sound= ENTITY_PLAYER_LEVELUP'
+        - 'right= sudo= jobs info woodcutter'
+        - 'right= cpc'
+        - 'left= sudo= jobs join woodcutter'
+        - 'left= cpc'
+        has0: 
+          value0: '%jobsr_user_isin_woodcutter%' 
+          compare0: 'True'
+          material: IRON_AXE
+          itemType:
+          - noAttributes
+          enchanted:
+          - true
+          name: "#ff598d🔔 &f| #ff598dᴡᴏᴏᴅᴄᴜᴛᴛᴇʀ "
+          lore:
+          - ''
+          - ' &7%jobsr_description_woodcutter% '
+          - ''
+          - '  #ff598d• &fCurrent Level: #ff598d%jobsr_user_jlevel_woodcutter%&7/%jobsr_maxlvl_woodcutter%'
+          - '  #ff598d• &fNext Level: &a%jobsr_user_jexp_woodcutter%&7/%jobsr_user_jmaxexp_woodcutter% EXP'
+          - ""
+          - '  #ff598d• &fWorkers: #ff598d%jobsr_totalplayers_woodcutter%'
+          - ''
+          - ' &e→ Left Click for more info ←'
+          - ' &c→ Right Click to leave job ←'
+          - ''
+          commands:
+          - 'sound= ENTITY_PLAYER_LEVELUP'
+          - 'right= sudo= jobs leave woodcutter'
+          - 'right= cpc'
+          - 'left= sudo= jobs info woodcutter'
+          - 'left= cpc'

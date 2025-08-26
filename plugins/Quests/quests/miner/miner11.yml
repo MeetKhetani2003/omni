@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 1500
+    block: SANDSTONE
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #11"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 1500 sandstone "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 70,967.74 ⛃ "
+    - " &#FFEEA9 • 20 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/1500 sandstone mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 70,967.74"
+  - "xp give {player} 20l"
+
+placeholders:
+  description: "&7Mine 1500 sandstone."
+  progress: " &8- &f{quest:progress}&7/1500 sandstone mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/1500 sandstone mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner10"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 11

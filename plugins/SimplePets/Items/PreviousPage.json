@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "item": {
+    "material": "PLAYER_HEAD",
+    "meta": {
+      "texture": "http://textures.minecraft.net/texture/ee79665a21e660648990505a9667589325da403813bc9d8dbd180afef4d989f0"
+    },
+    "name": "&c← ᴘʀᴇᴠɪᴏᴜꜱ ᴘᴀɢᴇ"
+  }
+}

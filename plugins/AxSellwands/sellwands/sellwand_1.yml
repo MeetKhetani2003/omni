@@ -1,0 +1,31 @@
+# DOCUMENTATION: https://docs.artillex-studios.com/axsellwands.html
+# ITEM BUILDER: https://docs.artillex-studios.com/item-builder.html
+
+name: "&#ffaf1bSellwand x1.0"
+
+item:
+  material: STICK
+  glow: true
+  name: "&#ffaf1b&lsᴇʟʟᴡᴀɴᴅ &f[x1.0]"
+  lore:
+    - ""
+    - "&#ffaf1bɪɴғᴏ"
+    - " &#ffaf1b❙ &fᴍᴜʟᴛɪᴘʟɪᴇʀ: &#ffaf1b%multiplier%x"
+    - " &#ffaf1b❙ &fᴜꜱᴇꜱ: &a%uses%&7/%max-uses%"
+    - ""
+    - "&#ffaf1bsᴛᴀᴛs"
+    - " &#ffaf1b❙ &fꜱᴏʟᴅ ɪᴛᴇᴍꜱ: &#ffaf1b%sold-amount%"
+    - " &#ffaf1b❙ &fᴍᴏɴᴇʏ ᴍᴀᴅᴇ: &#ffaf1b%sold-price% ⛃"
+    - ""
+    - "&a→ &7(&aLeft Click &7to Inspect)"
+    - "&6→ &7(&6Right Click &7to Sell)"
+
+# 1.0 is 100%, 1.5 is 150% and so on...
+multiplier: 1.0
+
+# set to -1 to make it infinite
+uses: 200
+
+# how often should the player be able to sell
+# set to 0 to disable
+cooldown-milliseconds: 0

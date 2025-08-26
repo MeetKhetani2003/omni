@@ -1,0 +1,26 @@
+name: Parth_N
+kits:
+  vip:
+    cooldown: 1755431799543
+    one_time: true
+    bought: false
+  elite:
+    cooldown: 1755432284025
+    one_time: true
+    bought: false
+  ultra:
+    cooldown: 1755432436910
+    one_time: true
+    bought: false
+  famous:
+    cooldown: 1755432766404
+    one_time: true
+    bought: false
+  miner:
+    cooldown: 1755432941247
+    one_time: false
+    bought: false
+  user:
+    cooldown: 1755559056365
+    one_time: false
+    bought: false

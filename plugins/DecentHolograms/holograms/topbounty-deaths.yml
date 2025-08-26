@@ -1,0 +1,49 @@
+location: Spawn:48.568:87.000:62.572
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&b🔍 &lʙᴏᴜɴᴛɪᴇꜱ &f• &#ff4600&lᴛᴏᴘ ᴅᴇᴀᴛʜꜱ &#ff4600☠'
+    height: 0.3
+  - content: '&#ff4600⭐ %ajlb_lb_notbounties_deaths_1_alltime_name% &a→ &#ff4600%ajlb_lb_notbounties_deaths_1_alltime_value%
+      ☠'
+    height: 0.3
+  - content: '#ff8668#2 &f%ajlb_lb_notbounties_deaths_2_alltime_name% &a→ #ff8668%ajlb_lb_notbounties_deaths_2_alltime_value%
+      ☠'
+    height: 0.3
+  - content: '#ff8668#3 &f%ajlb_lb_notbounties_deaths_3_alltime_name% &a→ #ff8668%ajlb_lb_notbounties_deaths_3_alltime_value%
+      ☠'
+    height: 0.3
+  - content: '#ff8668#4 &f%ajlb_lb_notbounties_deaths_4_alltime_name% &a→ #ff8668%ajlb_lb_notbounties_deaths_4_alltime_value%
+      ☠'
+    height: 0.3
+  - content: '#ff8668#5 &f%ajlb_lb_notbounties_deaths_5_alltime_name% &a→ #ff8668%ajlb_lb_notbounties_deaths_5_alltime_value%
+      ☠'
+    height: 0.3
+  - content: '#ff8668#6 &f%ajlb_lb_notbounties_deaths_6_alltime_name% &a→ #ff8668%ajlb_lb_notbounties_deaths_6_alltime_value%
+      ☠'
+    height: 0.3
+  - content: '#ff8668#7 &f%ajlb_lb_notbounties_deaths_7_alltime_name% &a→ #ff8668%ajlb_lb_notbounties_deaths_7_alltime_value%
+      ☠'
+    height: 0.3
+  - content: '#ff8668#8 &f%ajlb_lb_notbounties_deaths_8_alltime_name% &a→ #ff8668%ajlb_lb_notbounties_deaths_8_alltime_value%
+      ☠'
+    height: 0.3
+  - content: '#ff8668#9 &f%ajlb_lb_notbounties_deaths_9_alltime_name% &a→ #ff8668%ajlb_lb_notbounties_deaths_9_alltime_value%
+      ☠'
+    height: 0.3
+  - content: '#ff8668#10 &f%ajlb_lb_notbounties_deaths_10_alltime_name% &a→ #ff8668%ajlb_lb_notbounties_deaths_10_alltime_value%
+      ☠'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&b• ʏᴏᴜʀ ᴘᴏꜱɪᴛɪᴏɴ:'
+    height: 0.3
+  - content: '#ff8668#%ajlb_position_notbounties_deaths_alltime% &f%player_name% &a→
+      #ff8668%ajlb_value_notbounties_deaths_alltime% ☠'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,44 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 900
+    blocks: 
+     - CHERRY_LOG
+     - CHERRY_WOOD
+display:
+  name: "&#AACB73📖 &f| &#CDE990Lumberjack #22"
+  lore-normal:
+    - ""
+    - " &#AACB73📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#CDE990 • &7Chop 900 cherry logs "
+    - ""
+    - " &#AACB73🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#CDE990 • 94,623.66 ⛃ "
+    - " &#CDE990 • 45 EXP "
+  lore-started:
+    - ""
+    - " &#AACB73📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#CDE990 • &a{quest:progress}&7/900 cherry logs chopped"
+  type: "IRON_AXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 94,623.66"
+  - "xp give {player} 45l"
+
+placeholders:
+  description: "&7Chop 900 cherry logs."
+  progress: " &8- &f{quest:progress}&7/900 cherry logs chopped"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/900 cherry logs chopped"
+
+options:
+  category: "lumberjack"
+  requires:
+    - "lumberjack21"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 22

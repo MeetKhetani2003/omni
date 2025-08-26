@@ -1,0 +1,44 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 600
+    blocks: 
+     - SPRUCE_LOG
+     - SPRUCE_WOOD
+display:
+  name: "&#AACB73📖 &f| &#CDE990Lumberjack #4"
+  lore-normal:
+    - ""
+    - " &#AACB73📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#CDE990 • &7Chop 600 spruce logs "
+    - ""
+    - " &#AACB73🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#CDE990 • 17,204.30 ⛃ "
+    - " &#CDE990 • 25 EXP "
+  lore-started:
+    - ""
+    - " &#AACB73📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#CDE990 • &a{quest:progress}&7/600 spruce logs chopped"
+  type: "IRON_AXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 17,204.30"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Chop 600 spruce logs."
+  progress: " &8- &f{quest:progress}&7/600 spruce logs chopped"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/600 spruce logs chopped"
+
+options:
+  category: "lumberjack"
+  requires:
+    - "lumberjack3"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 4

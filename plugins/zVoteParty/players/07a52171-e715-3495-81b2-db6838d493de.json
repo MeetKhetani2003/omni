@@ -1,0 +1,8 @@
+{
+  "uniqueId": "07a52171-e715-3495-81b2-db6838d493de",
+  "votes": [
+    "{\n  \"reward\": {\n    \"percent\": 100.0,\n    \"commands\": [\n      \"eco give %player% 500\",\n      \"crates key give %player% vote 1\"\n    ],\n    \"needToBeOnline\": false,\n    \"messages\": [\n      \"§f\",\n      \"§e %player% §fhas voted and §ewon rewards§f! §a(Vote with /vote)\",\n      \"§e → §a%zvoteparty_votes_required_party% §fvotes left to start the §evoteparty.\",\n      \"§f\",\n      \"§f\"\n    ]\n  },\n  \"is_give\": true,\n  \"created_at\": 1755517352248,\n  \"servicename\": \"MinecraftServers.org\"\n}",
+    "{\n  \"reward\": {\n    \"percent\": 100.0,\n    \"commands\": [\n      \"eco give %player% 500\",\n      \"crates key give %player% vote 1\"\n    ],\n    \"needToBeOnline\": false,\n    \"messages\": [\n      \"§f\",\n      \"§e %player% §fhas voted and §ewon rewards§f! §a(Vote with /vote)\",\n      \"§e → §a%zvoteparty_votes_required_party% §fvotes left to start the §evoteparty.\",\n      \"§f\",\n      \"§f\"\n    ]\n  },\n  \"is_give\": true,\n  \"created_at\": 1755517403897,\n  \"servicename\": \"Minecraft-MP.com\"\n}",
+    "{\n  \"reward\": {\n    \"percent\": 100.0,\n    \"commands\": [\n      \"eco give %player% 500\",\n      \"crates key give %player% vote 1\"\n    ],\n    \"needToBeOnline\": false,\n    \"messages\": [\n      \"§f\",\n      \"§e %player% §fhas voted and §ewon rewards§f! §a(Vote with /vote)\",\n      \"§e → §a%zvoteparty_votes_required_party% §fvotes left to start the §evoteparty.\",\n      \"§f\",\n      \"§f\"\n    ]\n  },\n  \"is_give\": true,\n  \"created_at\": 1755517497397,\n  \"servicename\": \"Best Minecraft Servers\"\n}"
+  ]
+}

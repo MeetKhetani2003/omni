@@ -1,0 +1,185 @@
+
+#decoration-example:
+#  slot: 10
+#  type: STONE
+#  name: "&eDecoration!"
+#  actions:
+#    - "[MENU] close"
+#    - "[MESSAGE] &#FF0000Message"
+# DOCUMENTATION: https://docs.artillex-studios.com/axplayerwarps.html
+# ITEM BUILDER: https://docs.artillex-studios.com/item-builder.html
+
+title: '&0☀ | ᴘʟᴀʏᴇʀ ᴡᴀʀᴘꜱ'
+# a gui can have 1-6 rows
+rows: 6
+
+# ----- ITEMS -----
+
+# you can add as many decorations as you wish
+filler:
+  name: ' '
+  slot:
+  - 0-10
+  - 12
+  - 14
+  - 16-29
+  - 33-37
+  - 43-53
+  #- 35-36
+  #- 44-53
+  type: BLACK_STAINED_GLASS_PANE
+
+favorites:
+  slot: 11
+  # this font is called 'small caps'
+  name: '&d🔔 ꜰᴀᴠᴏᴜʀɪᴛᴇ'
+  type: ENDER_PEARL
+  lore:
+  - ' '
+  - ' &fClick here to view the &d%favorite_warps% &fwarps that '
+  - ' &fyou have added to your favorites! '
+  - ' '
+  - '&d          → Click to view ← '
+  actions:
+  - '[MENU] favorites'
+  - '[SOUND] ui.button.click|1|1'
+
+category-all:
+  slot: 13
+  name: '&b🔍 ᴀʟʟ ᴡᴀʀᴘꜱ'
+  type: BOOK
+  lore:
+  - ' '
+  - ' &fClick here to view all the &b%total_warps% &fplayer warps'
+  - ' &fthat are available on the server!'
+  - ' '
+  - '&b              → Click to view ←'
+  actions:
+  - '[CATEGORY] all'
+  - '[SOUND] ui.button.click|1|1'
+
+recents:
+  slot: 15
+  name: '&b💎 ᴠɪꜱɪᴛᴇᴅ ᴡᴀʀᴘꜱ'
+  type: CLOCK
+  lore:
+  - ' '
+  - ' &fClick here to view the warps where '
+  - ' &fyou have teleported previously!'
+  - ' '
+  - '&b           → Click to view ←'
+  actions:
+  - '[MENU] recents'
+  - '[SOUND] ui.button.click|1|1'
+
+category-building:
+  slot: 30
+  name: '&a✂ ʙᴜɪʟᴅɪɴɢ'
+  type: OAK_PLANKS
+  lore:
+  - ' '
+  - ' &fClick here to view all the player'
+  - ' &f  warps in this category!'
+  - ' '
+  - '&a       → Click to view ←'
+  actions:
+  - '[CATEGORY] building'
+  - '[SOUND] ui.button.click|1|1'
+
+category-shop:
+  slot: 31
+  name: '&6💰 ꜱʜᴏᴘ'
+  type: CHEST
+  lore:
+  - ' '
+  - ' &fClick here to view all the player'
+  - ' &f  warps in this category!'
+  - ' '
+  - '&6       → Click to view ←'
+  actions:
+  - '[CATEGORY] shop'
+  - '[SOUND] ui.button.click|1|1'
+
+category-farm:
+  slot: 32
+  name: '&e🏜 ꜰᴀʀᴍꜱ'
+  type: WHEAT
+  lore:
+  - ' '
+  - ' &fClick here to view all the player'
+  - ' &f  warps in this category!'
+  - ' '
+  - '&e       → Click to view ←'
+  actions:
+  - '[CATEGORY] farm'
+  - '[SOUND] ui.button.click|1|1'
+
+category-pvp:
+  slot: 38
+  name: '&c🗡 ᴘᴠᴘ'
+  type: TARGET
+  lore:
+  - ' '
+  - ' &fClick here to view all the player'
+  - ' &f  warps in this category!'
+  - ' '
+  - '&c       → Click to view ←'
+  actions:
+  - '[CATEGORY] pvp'
+  - '[SOUND] ui.button.click|1|1'
+
+category-event:
+  slot: 39
+  name: '&d🎉 ᴇᴠᴇɴᴛ'
+  type: BELL
+  lore:
+  - ' '
+  - ' &fClick here to view all the player'
+  - ' &f  warps in this category!'
+  - ' '
+  - '&d       → Click to view ←'
+  actions:
+  - '[CATEGORY] event'
+  - '[SOUND] ui.button.click|1|1'
+
+category-fun:
+  slot: 40
+  name: '&b🎈 ғᴜɴ'
+  type: FIREWORK_ROCKET
+  lore:
+  - ' '
+  - ' &fClick here to view all the player'
+  - ' &f  warps in this category!'
+  - ' '
+  - '&b       → Click to view ←'
+  actions:
+  - '[CATEGORY] fun'
+  - '[SOUND] ui.button.click|1|1'
+
+category-special:
+  slot: 41
+  name: '&3🎁 sᴘᴇᴄɪᴀʟ'
+  type: NETHER_STAR
+  lore:
+  - ' '
+  - ' &fClick here to view all the player'
+  - ' &f  warps in this category!'
+  - ' '
+  - '&3       → Click to view ←'
+  actions:
+  - '[CATEGORY] special'
+  - '[SOUND] ui.button.click|1|1'
+
+category-other:
+  slot: 42
+  name: '&2🏝 ᴏᴛʜᴇʀ'
+  type: MAP
+  lore:
+  - ' '
+  - ' &fClick here to view all the player'
+  - ' &f  warps in this category!'
+  - ' '
+  - '&2       → Click to view ←'
+  actions:
+  - '[CATEGORY] other'
+  - '[SOUND] ui.button.click|1|1'

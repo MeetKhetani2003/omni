@@ -1,0 +1,470 @@
+# To simplify the customisation and the translation process please check out the editor: https://ptp.pcgamingfreaks.at
+Language:
+  NotFromConsole: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThis command can't be used from the console!" # &x&c&7&7&d&f&f &x&e&0&a&a&f&f
+  # Global Wildcards: <heart> and <smallheart>
+  Ingame:
+    NoPermission: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou don't have the permission to do that."
+    NaN: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThe entered value is not a number!"
+    NotMarried: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou are not married."
+    PartnerOffline: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner is offline."
+    PartnerNotInRange: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner is too far away."
+    TargetPartnerNotFound: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour targeted partner was not found!"
+    PlayerNotMarried: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &f\"{PlayerName}\" &x&e&0&a&a&f&fis not married!"
+    PlayerNotFound: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &cCouldn't find \"{PlayerName}\"!"
+    PlayerNotOnline: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &c\"{PlayerName}\" is offline!"
+    PlayersNotMarried: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &cThe players aren't married!"
+    MarriageNotExact: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &cWe are sorry, but there is more than one marriage matching your request!"
+    JoinLeaveInfo:
+      # Only used for players with 1 partner
+      PartnerOnline: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner is online."
+      # Only used for players with 1 partner
+      PartnerOffline: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner is offline."
+      # Only used for players with more than 1 partner
+      AllPartnersOffline: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fAll your partners are offline."
+      # Only used for players with more than 1 partner
+      PartnerOnlineMulti: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fFollowing partners are online: &r&f{OnlinePartners}"
+      # Placeholders: {Name}, {DisplayName}.    Keep in mind display names can contain colors!  No JSON!!!
+      MultiOnlineFormat: "{DisplayName}"
+      # No JSON!!!
+      MultiOnlineSeparator: "&r, "
+      # Placeholders: {Name}, {DisplayName}
+      PartnerNowOnline: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner is now online."
+      # Placeholders: {Name}, {DisplayName}
+      PartnerNowOffline: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner is now offline."
+    Backpack:
+      OnlyInSurvival: "&cYou can only access your partner's backpack when you are in survival mode."
+      ShareOn: "&aYou now share your backpack with your partner."
+      ShareOff: "&cYou are no longer sharing your backpack with your partner."
+      Opened: "&aYour partner has opened your backpack."
+      ShareDenied: "&cYour partner doesn't give you access to their backpack."
+    Chat:
+      Joined: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fMarry chat enabled."
+      Left: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &cMarry chat disabled."
+      ListeningStarted: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou are now listening to the marry chat."
+      ListeningStopped: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &cYou are no longer listening to the marry chat."
+      TargetSet: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fPrivate chat target set."
+      DisplayNameAll: "All Partners"
+      # Placeholders: {SenderDisplayName}, {SenderName}, {ReceiverDisplayName}, {ReceiverName}, {Message}, {MagicHeart}
+      Format: "&a✉ &f| &x&F&F&2&E&F&6❥ {SenderDisplayName} &a→ &b{ReceiverDisplayName}&7: &f{Message}"
+    Gift:
+      # Placeholders: {AllowedGameModes}, {CurrentGameMode}
+      GameModeNotAllowedSender: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou are not allowed to send gifts in your current game mode."
+      # Placeholders: {AllowedGameModes}, {CurrentGameMode}
+      GameModeNotAllowedReceiver: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner can not receive gifts in their current game mode."
+      NoItemInHand: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou are not holding an item."
+      PartnerInvFull: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner has no empty space in their inventory."
+      # Placeholders: {Name}, {DisplayName}, {ItemAmount}, {ItemName}, {ItemMetaJSON} = Item as JSON for hover event
+      ItemSent: "[{\"text\":\"You have sent your partner \",\"color\":\"green\"},{\"text\":\"{ItemAmount} {ItemName}\",\"hoverEvent\":{\"action\":\"show_item\",\"value\":\"{ItemMetaJSON}\"}},{\"text\":\".\"}]"
+      # Placeholders: {Name}, {DisplayName}, {ItemAmount}, {ItemName}, {ItemMetaJSON} = Item as JSON for hover event
+      ItemReceived: "[{\"text\":\"Your \",\"color\":\"green\"},{\"text\":\"partner\",\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"{DisplayName}\"}},{\"text\":\" has sent you \"},{\"text\":\"{ItemAmount} {ItemName}\",\"hoverEvent\":{\"action\":\"show_item\",\"value\":\"{ItemMetaJSON}\"}},{\"text\":\".\"}]"
+      WorldNotAllowed: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner is in a world where it is not allowed to receive gifts."
+      ItemNotAllowed: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou are not allowed to gift &f{ItemName} &x&e&0&a&a&f&fto your partner!"
+      # Placeholders: {ItemAmount}, {ItemName}, {ItemMetaJSON} = Item as JSON for hover event
+      Request:
+        Notification: "[\"\",{\"text\":\"{DisplayName}&r wants to gift you \"},{\"text\":\"{ItemAmount} {ItemName}\",\"hoverEvent\":{\"action\":\"show_item\",\"value\":\"{ItemMetaJSON}\"}},{\"text\":\". Accept the gift with \"},{\"text\":\"/marry accept\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/marry accept\"}},{\"text\":\" or deny it with \"},{\"text\":\"/marry deny\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/marry deny\"}},{\"text\":\".\"}]"
+        WaitForConfirmation: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fGift request sent to your partner."
+        Denied: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou denied the gift of your partner."
+        DeniedPartner: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner denied the gift. Your item has been refunded."
+        Canceled: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou canceled your gift request."
+        CanceledPartner: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner canceled the gift request. Your item has been refunded."
+        CanceledDisconnectRequester: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner went offline. Gift request canceled. Your item has been refunded."
+        CanceledDisconnectTarget: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner went offline. Gift request canceled."
+        RefundInvFull: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour inventory is full, dropped leftover gift items on the ground!"
+        PartnerAlreadyHasAnOpenRequest: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner already has an open request. Please wait from them to accept or deny it first."
+    Home:
+      Deleted: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fHome successfully deleted."
+      PlayerNoHome: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThe player doesn't have a home yet."
+      NoHome: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have no home yet."
+      TPed: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have been teleported to your home."
+      Set: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fHome has been saved."
+      BlockedFrom: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou are not allowed to teleport home from here."
+      BlockedTo: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou are not allowed to teleport to your home. Please move it."
+    Kiss:
+      Kissed: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have kissed your partner!"
+      Kissed_SendMethod: "action_bar"
+      GotKissed: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner has kissed you!"
+      GotKissed_SendMethod: "action_bar"
+      TooFarAway: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou are too far away to kiss your partner. (Max {Distance} blocks)"
+      # Placeholders: {Time}, {TimeLeft} in seconds
+      Wait: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have to wait &f{Time} seconds &x&e&0&a&a&f&fto kiss your partner again."
+    Hug:
+      Hugged: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have hugged your partner!"
+      Hugged_SendMethod: "action_bar"
+      GotHugged: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner has hugged you!"
+      GotHugged_SendMethod: "action_bar"
+      TooFarAway: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou are too far away to hug your partner. (Max {Distance} blocks)"
+      # Placeholders: {Time}, {TimeLeft} in seconds
+      Wait: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have to wait {Time} seconds to hug your partner again."
+    Seen:
+      # Placeholders: {Name}, {DisplayName}
+      CurrentlyOnline: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &f{DisplayName}&x&e&0&a&a&f&f is currently &aonline&r."
+      # Placeholders: {Name}, {Date}, {Count}, {CountTotalDays}
+      LastSeen: "[\"\",{\"text\":\"{Name} was last seen on \",\"extra\":[{\"text\":\"{Date}\",\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"{Count} ago\"}},{\"text\":\".\"}]}]"
+      # No Json!!!
+      DateFormat: "yyyy-MM-dd 'at' HH:mm:ss"
+    List:
+      # Placeholders: {Player1Name}, {Player1DisplayName}, {Player2Name}, {Player2DisplayName}, {Surname}, {MagicHeart}
+      Format: "&f{Player1DisplayName} &x&F&F&2&E&F&6❥ &f{Player2DisplayName}"
+      NoMarriedPlayers: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThere are no married players."
+      Headline: "&x&c&7&7&d&f&fMarried players list&r&f - &x&e&0&a&a&f&fshowing page &7{CurrentPage}/{MaxPage}"
+      Footer: "[\"\",{\"text\":\"<<< Previous <<<\",\"color\":\"gray\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/{MainCommand} {SubCommand} {PrevPage}\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"/{MainCommand} {SubCommand} {PrevPage}\"}},{\"text\":\" Showing page {CurrentPage}/{MaxPage} \",\"color\":\"gold\"},{\"text\":\">>> Next >>>\",\"color\":\"gray\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/{MainCommand} {SubCommand} {NextPage}\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"/{MainCommand} {SubCommand} {NextPage}\"}}]"
+    Partners:
+      Headline: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fPartner list of &f{DisplayName}:"
+      Footer: ""
+      NotMarried: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &f{DisplayName}&x&e&0&a&a&f&f is not married."
+      # Player1 is the player that was queried. Player2 is the partner
+      Format: "&f{Player1DisplayName} &x&F&F&2&E&F&6❥ &f{Player2DisplayName}"
+    ListPriests:
+      Format: "&2{PriestDisplayName}"
+      NoPriestsOnline: "&cThere are no priests online."
+      Headline: "&eOnline priests&r&f - &r&6showing page {CurrentPage}/{MaxPage}"
+      Footer: "[\"\",{\"text\":\"<<< Previous <<<\",\"color\":\"gray\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/{MainCommand} {SubCommand} {PrevPage}\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"/{MainCommand} {SubCommand} {PrevPage}\"}},{\"text\":\" Showing page {CurrentPage}/{MaxPage} \",\"color\":\"gold\"},{\"text\":\">>> Next >>>\",\"color\":\"gray\",\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/{MainCommand} {SubCommand} {NextPage}\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"/{MainCommand} {SubCommand} {NextPage}\"}}]"
+    PvP:
+      IsDisabled: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou can't hurt your partner if you have PvP disabled."
+      IsDisabled_SendMethod: "action_bar"
+      On: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have now &fenabled PvP &x&e&0&a&a&f&fwith your partner."
+      Off: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have now &fdisabled PvP &x&e&0&a&a&f&fwith your partner."
+    TP:
+      PartnerVanished: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou can't use teleport if your partner is vanished."
+      Teleport: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fTeleporting to partner..."
+      TeleportTo: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner is teleporting to you..."
+      Unsafe: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fTeleport cancelled! You would not survive it!"
+      ToUnsafe: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner was about to teleport to you, but would not survive it!"
+      WorldNotAllowed: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner is in a world where tp is not allowed."
+      Moved: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fTeleport canceled! You have moved!"
+      DontMove: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fTeleport in &f{Time} sec! &x&e&0&a&a&f&fDon't Move!"
+      BlockedFrom: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou are not allowed to teleport to your partner from here."
+      BlockedTo: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou are not allowed to teleport to where your partner is."
+      Request:
+        Notification: "[\"\",{\"text\":\"{DisplayName}&r wants teleport to you. Accept the teleport with \"},{\"text\":\"/marry accept\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/marry accept\"}},{\"text\":\" or deny it with \"},{\"text\":\"/marry deny\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/marry deny\"}},{\"text\":\".\"}]"
+        WaitForConfirmation: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fPlease wait till your partner accepts the teleport."
+        Denied: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou denied the teleport request of your partner."
+        DeniedPartner: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner denied the teleport request."
+        Canceled: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou canceled your teleport request."
+        CanceledPartner: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner canceled the teleport request."
+        CanceledDisconnectRequester: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner went offline. Teleport request canceled."
+        CanceledDisconnectTarget: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner went offline. Teleport request canceled."
+    SetColor:
+      UnknownColor: "&cUnable to identify color '{Input}'!"
+      Set: "Color set."
+      Selection: '["",{"text":"Please click on how you would like the heart for your marriage to look like:"},{"text":"\n"},{"text":" ❤ ","color":"dark_red","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} dark_red"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &4dark red&r."}},{"text":" ❤ ","color":"red","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} red"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &cred&r."}},{"text":" ❤ ","color":"gold","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} gold"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &6gold&r."}},{"text":" ❤ ","color":"yellow","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} yellow"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &eyellow&r."}},{"text":" ❤ ","color":"dark_green","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} dark_green"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &2dark green&r."}},{"text":" ❤ ","color":"green","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} green"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &agreen&r."}},{"text":" ❤ ","color":"aqua","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} aqua"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &baqua&r."}},{"text":" ❤ ","color":"dark_aqua","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} dark_aqua"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &3dark aqua&r."}},{"text":" ❤ ","color":"dark_blue","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} dark_blue"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &1dark blue&r."}},{"text":" ❤ ","color":"blue","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} blue"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &9blue&r."}},{"text":" ❤ ","color":"light_purple","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} light_purple"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &dlight purple&r."}},{"text":" ❤ ","color":"dark_purple","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} dark_purple"},"hoverEvent":{"action":"show_text","value":"Sets the text of the heart to &5dark purple&r."}},{"text":" ❤ ","color":"white","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} white"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &fwhite&r."}},{"text":" ❤ ","color":"gray","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} gray"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &7gray&r."}},{"text":" ❤ ","color":"dark_gray","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} dark_gary"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to &8dark gray&r."}},{"text":" ❤ ","color":"black","clickEvent":{"action":"run_command","value":"/{MainCmdAlias} {SubCmdAlias} black"},"hoverEvent":{"action":"show_text","value":"Sets the color of the heart to black."}}]'
+    SetPriest:
+      # Placeholders: {Name}, {DisplayName}.    Keep in mind display names contain colors!
+      MadeYouAPriest: "{DisplayName}&r&a has made you a priest."
+      YouMadeAPriest: "{DisplayName}&r&a now is a priest."
+      FiredYou: "{DisplayName}&r&c has fired you as a priest."
+      YouFiredAPriest: "{DisplayName}&r&a is no longer a priest."
+      PerPermission: "{DisplayName}&r&c is set as a priest per permission and can't be fired by command."
+    Surname:
+      SetSuccessful: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fSurname changed."
+      SetFailed: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fFailed changing surname."
+      ToShort: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThe given surname is too short. It has to be at least {MinLength} characters long."
+      ToLong: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThe given surname is too long. It can't be more than {MaxLength} characters long."
+      AlreadyUsed: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThe given surname is already in use!"
+    Requests:
+      NothingToAccept: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThere is no open request to accept."
+      NothingToDeny: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThere is no open request to deny."
+      NothingToCancel: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThere is no open request to cancel."
+    Marry:
+      # Placeholders: {Name}, {DisplayName}.    Keep in mind display names contain colors!
+      NotWithHimself: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou can't marry &f{DisplayName}&x&e&0&a&a&f&f with himself."
+      AlreadySamePair: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou can't marry players that are already married to each other. &r&c{Player1DisplayName}&r&c is already married with &r&c{Player2DisplayName}&r&c."
+      AlreadyMarried: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou can't marry players that are already married. &r&c{DisplayName}&r&c is already married."
+      SurnameNeeded: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou need a surname for the couple to marry."
+      Married: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have married &f{Player1DisplayName}&x&e&0&a&a&f&f with &f{Player2DisplayName}"
+      HasMarried: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &f{PriestDisplayName}&x&e&0&a&a&f&f has married you with &f{PartnerDisplayName}"
+      Broadcast: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &f{PriestDisplayName}&x&e&0&a&a&f&f has married &f{Player1DisplayName}&x&e&0&a&a&f&f with &f{Player2DisplayName}"
+      NotInRange: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThe players are not in range! They need to be within &f{Range} &x&e&0&a&a&f&fblocks!"
+      AlreadyOpenRequest: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &f{DisplayName}&x&e&0&a&a&f&f has already one not answered marry request."
+      YouCalledOff: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have called the wedding off."
+      PlayerCalledOff: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &f{DisplayName}&x&e&0&a&a&f&f called the wedding off."
+      Confirm: "[\"\",{\"text\":\"{PriestDisplayName}&r\"},{\"text\":\" wants to marry you with \",\"color\":\"white\"},{\"text\":\"{PlayerDisplayName}&r\"},{\"text\":\". Accept the marriage with \",\"color\":\"white\"},{\"text\":\"/marry accept\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/marry accept\"}},{\"text\":\" or deny it with \",\"color\":\"white\"},{\"text\":\"/marry deny\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/marry deny\"}},{\"text\":\".\",\"color\":\"white\"}]"
+      PriestOff: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fPriest &f{DisplayName}&x&e&0&a&a&f&f is now offline, wedding called off."
+      PlayerOff: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &f{DisplayName}&x&e&0&a&a&f&f is now offline, wedding called off."
+      MaxPartnersReached: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f•{DisplayName}&x&e&0&a&a&f&f has already reached the maximum allowed amount of partners &f({MaxPartnerCount})."
+      Self:
+        NotYourself: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou can't marry yourself."
+        NotInRange: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThe player is not in range! They need to be within &f{Range} &x&e&0&a&a&f&fblocks!"
+        AlreadySamePair: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fWe are already married with &f{DisplayName}"
+        AlreadyMarried: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou are already married with &r&c{DisplayName}&r&c!"
+        OtherAlreadyMarried: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &f{DisplayName}&x&e&0&a&a&f&f is already married!"
+        AlreadyOpenRequest: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have already one not answered marry request."
+        Married: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have married &f{DisplayName}"
+        Broadcast: "\n\n&x&F&F&2&E&F&6       ❤ &lɴᴇᴡ ᴍᴀʀʀɪᴀɢᴇ &x&F&F&2&E&F&6❤\n\n&x&e&0&a&a&f&f  • &f{Player1DisplayName}&x&e&0&a&a&f&f has married &f{Player2DisplayName}&x&e&0&a&a&f&f.\n\n"
+        YouCalledOff: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have called the wedding off."
+        PlayerCalledOff: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &f{DisplayName}&x&e&0&a&a&f&f called the wedding off."
+        Confirm: "[\"\",{\"text\":\"{DisplayName}&r\"},{\"text\":\" wants to marry you. Accept the marriage with \",\"color\":\"white\"},{\"text\":\"/marry accept\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/marry accept\"}},{\"text\":\" or deny it with \",\"color\":\"white\"},{\"text\":\"/marry deny\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/marry deny\"}},{\"text\":\".\",\"color\":\"white\"}]"
+        RequestSent: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fMarriage request sent."
+        PlayerOff: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &f{DisplayName}&x&e&0&a&a&f&f is now offline, wedding called off."
+        NotOnYourOwn: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou can't perform your own wedding. Please ask a priest to perform the wedding for you."
+        MaxPartnersReached: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have already reached the maximum allowed amount of partners &f({MaxPartnerCount})."
+        MaxPartnersReachedOther: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &f{DisplayName}&x&e&0&a&a&f&f has already reached the maximum allowed amount of partners &f({MaxPartnerCount})."
+    Divorce:
+      Broadcast: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• {PriestDisplayName}&x&e&0&a&a&f&f has divorced &f{Player1DisplayName}&x&e&0&a&a&f&f from &f{Player2DisplayName}&x&e&0&a&a&f&f."
+      DivorcedPlayer: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• {PriestDisplayName}&x&e&0&a&a&f&f has divorced your marriage with &f{PartnerDisplayName}&x&e&0&a&a&f&f."
+      Divorced: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have divorced &f{Player1DisplayName}&x&e&0&a&a&f&f and &f{Player2DisplayName}&x&e&0&a&a&f&f."
+      PlayerOff: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• {DisplayName}&x&e&0&a&a&f&f is now offline, divorce canceled."
+      PriestOff: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fPriest &f{DisplayName}&x&e&0&a&a&f&f is now offline, divorce canceled."
+      PlayerCancelled: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• {PlayerDisplayName}&x&e&0&a&a&f&f cancelled the divorce with &f{PartnerDisplayName}&x&e&0&a&a&f&f!"
+      PriestCancelled: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• {PriestDisplayName}&x&e&0&a&a&f&f cancelled the divorce between you and &f{PartnerDisplayName}&x&e&0&a&a&f&f!"
+      YouCancelled: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou cancelled your divorce from &f{DisplayName}&x&e&0&a&a&f&f!"
+      YouCancelledPriest: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou cancelled the divorce of &f{Player1DisplayName}&x&e&0&a&a&f&f and &f{Player2DisplayName}&x&e&0&a&a&f&f!"
+      Deny: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• {DisplayName}&x&e&0&a&a&f&f denied the divorce!"
+      YouDeny: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou denied the divorce from &f{DisplayName}"
+      Confirm: "[\"\",{\"text\":\"{PriestDisplayName}&r\"},{\"text\":\" wants to divorce you from \",\"color\":\"white\"},{\"text\":\"{PartnerDisplayName}\"},{\"text\":\". Accept the divorce with \",\"color\":\"white\"},{\"text\":\"/marry accept\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/marry accept\"}},{\"text\":\" or deny it with \",\"color\":\"white\"},{\"text\":\"/marry deny\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/marry deny\"}},{\"text\":\".\",\"color\":\"white\"}]"
+      NotInRange: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThe players are not in range! They need to be within &f{Range} &x&e&0&a&a&f&fblocks!"
+      Self:
+        Divorced: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou left &f{DisplayName}&x&e&0&a&a&f&f. You are free now."
+        DivorcedPlayer: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• {DisplayName}&x&e&0&a&a&f&f has left you. You are free now."
+        Broadcast: "\n\n&x&f&f&2&e&2&e       ☘ &lɴᴇᴡ ᴅɪᴠᴏʀᴄᴇ &x&f&f&2&e&2&e☘\n\n&x&e&0&a&a&f&f  • &f{Player1DisplayName} &x&e&0&a&a&f&fhas divorced from &f{Player2DisplayName}&x&e&0&a&a&f&f.\n\n"
+        PlayerOff: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• {DisplayName}&x&e&0&a&a&f&f is now offline, divorce canceled."
+        RequestSent: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fDivorce request sent to &f{DisplayName}&x&e&0&a&a&f&f."
+        Confirm: "[\"\",{\"text\":\"{DisplayName}&r\"},{\"text\":\" wants to divorce from you. Accept the divorce with \",\"color\":\"white\"},{\"text\":\"/marry accept\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/marry accept\"}},{\"text\":\" or deny it with \",\"color\":\"white\"},{\"text\":\"/marry deny\",\"color\":\"red\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/marry deny\"}},{\"text\":\".\",\"color\":\"white\"}]"
+        Deny: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• {DisplayName}&x&e&0&a&a&f&f denied your divorce request!"
+        YouDeny: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou denied &f{DisplayName}'s &x&e&0&a&a&f&fdivorce request."
+        Cancelled: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• {DisplayName}&x&e&0&a&a&f&f cancelled their divorce request!"
+        YouCancelled: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou cancelled your divorce request from &f{DisplayName}&x&e&0&a&a&f&f!"
+        NotInRange: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner is not in range! You need to be within &f{Range} &x&e&0&a&a&f&fblocks!"
+    Economy:
+      NotEnough: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou don't have enough money! You need &f{Cost} {CurrencyName} &x&e&0&a&a&f&ffor that."
+      PartnerNotEnough: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYour partner doesn't have enough money!"
+      PriestMarryNotEnough: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThe players you are trying to marry don't have enough money."
+      PriestDivorceNotEnough: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThe players you are trying to divorce don't have enough money."
+      MarriagePaid: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou paid &f{Cost} {CurrencyName} &x&e&0&a&a&f&ffor your marriage &f({Remaining} {CurrencyName} left)."
+      DivorcePaid: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou paid &f{Cost} {CurrencyName} &x&e&0&a&a&f&ffor the annul of your marriage &f({Remaining} {CurrencyName} left)."
+      HomeTPPaid: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou paid &f{Cost} {CurrencyName} &x&e&0&a&a&f&ffor your home teleport &f({Remaining} {CurrencyName} left)."
+      SetHomePaid: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou paid &f{Cost} {CurrencyName} &x&e&0&a&a&f&fto set your Home &f({Remaining} {CurrencyName} left)."
+      TpPaid: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou paid &f{Cost} {CurrencyName} &x&e&0&a&a&f&ffor the Teleport &f({Remaining} {CurrencyName} left)."
+      GiftPaid: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have paid &f{Cost} {CurrencyName} &x&e&0&a&a&f&ffor gifting an item to your partner &f({Remaining} {CurrencyName} left)."
+      SurnameChangePaid: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fYou have paid &f{Cost} {CurrencyName} &x&e&0&a&a&f&fto change a surename &f({Remaining} {CurrencyName} left)."
+    Admin:
+      Reloading: "&x&e&0&a&a&f&fReloading ..."
+      Reloaded: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fReloaded!" # &x&c&7&7&d&f&f &x&e&0&a&a&f&f
+      ReloadingDatabase: '&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fReloading database &6.&r&c.&r&a.&r'
+      CheckingForUpdates: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fChecking for updates ..."
+      Updated: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fPlugin updated, will be loaded on next restart/reload."
+      NoUpdate: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fNo plugin update available."
+      UpdateFail: "&x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f• &x&e&0&a&a&f&fThere was a problem looking for updates! Please check the console!"
+      # You can change this message if you like to, but don't cry if the link isn't linking to the plugin anymore!
+      UpdateAvailable: "[{\"text\":\"There is an update available! Please go to \\\"\",\"color\":\"green\"},{\"text\":\"https://www.spigotmc.org/resources/marriage-master-mc-1-7-1-9.19273/\",\"color\":\"yellow\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.spigotmc.org/resources/marriage-master-mc-1-7-1-9.19273/\"}},{\"text\":\"\\\" to download it!\"}]"
+    Help:
+      Header: "&f-------- &x&c&7&7&d&f&f&lᴍᴀʀʀɪᴀɢᴇ &f- &x&c&7&7&d&f&f&lᴄᴏᴍᴍᴀɴᴅꜱ &f--------"
+      Footer: ""
+      # Allows you to define messages that should be sent if the player uses the "/marry" command without any parameters (HelpMode must be set to CustomHelp in the config)
+      CustomHelp:
+        # Will be used if the player is married
+        Married:
+          - " &3__&b&lMarry Commands&r&3__"
+          - ""
+          - '[{"text":" ➤ ","color":"white"},{"text":"/marry kiss","color":"dark_aqua","bold":true,"underlined":true,"clickEvent":{"action":"run_command","value":"/marry kiss"}},{"text":" kiss your partner","color":"aqua"}]'
+          - '[{"text":" ➤ ","color":"yellow"},{"text":"/marry tp","color":"dark_aqua","bold":true,"underlined":true,"clickEvent":{"action":"run_command","value":"/marry tp"}},{"text":" tp to your partner","color":"aqua"}]'
+          - '[{"text":" ➤ ","color":"gold"},{"text":"/marry chat toggle","color":"dark_aqua","bold":true,"underlined":true,"clickEvent":{"action":"run_command","value":"/marry chat toggle"}},{"text":" talk private whit your partner","color":"aqua"}]'
+          - '[{"text":" ➤ ","color":"gold"},{"text":"/marry gift","color":"dark_aqua","bold":true,"underlined":true,"clickEvent":{"action":"run_command","value":"/marry gift"}},{"text":" give your partners things","color":"aqua"}]'
+          - '[{"text":"Use ","color":"dark_green"},{"text":"/marry help","color":"dark_aqua","bold":true},{"text":" for full list of all commands"}]'
+        # Will be used if the player is a priest
+        Priest:
+          - " &3__&b&lMarry&r&3__"
+          - "&b You can marry players by using /marry marry <player1> <player2>"
+          - '[{"text":"Use ","color":"dark_green"},{"text":"/marry help","color":"dark_aqua","bold":true},{"text":" for full list of all commands"}]'
+        # Will be used if the player is neither married nor a priest
+        Default:
+          - " &3__&b&lMarry&r&3__"
+          - "&cYou must be married to use this command"
+
+  Commands:
+    HelpFormat: "[\"\",{\"text\":\"/{MainCommand} {SubCommand} {Parameters}\",\"clickEvent\":{\"action\":\"suggest_command\",\"value\":\"/{MainCommand} {SubCommand}\"}},{\"text\":\" - \",\"color\":\"white\"},{\"text\":\"{Description}\",\"color\":\"aqua\"}]"
+    # No color codes please
+    PlayerNameVariable: "player_name"
+    PartnerNameVariable: "partner_name"
+    SurnameVariable: "surname"
+    MessageVariable: "message"
+    Description:
+      Backpack: "Opens the backpack of your partner."
+      BackpackOn: "Allows your partner to use your backpack."
+      BackpackOff: "Disallows your partner to use your backpack."
+      Chat: "Private chat with your partner."
+      ChatSetTarget: "Changes the private message target. If not changed all partners will get the message."
+      ChatToggle: "Toggles your chat to be private with your partner."
+      ChatListen: "Shows all chat-messages sent from a married player to their partner."
+      Gift: "Gifts the item in your hand to your partner."
+      Home: "Teleports you to your home."
+      HomeOther: "Teleports you to a married players home."
+      SetHome: "Sets your home."
+      SetHomeOther: "Sets the home of a married player."
+      DelHome: "Deletes your home."
+      DelHomeOther: "Deletes the home of a married player."
+      Help: "Shows all available commands and their description."
+      List: "Lists all married players."
+      ListPriests: "Lists all currently online priests."
+      Partners: "List all partners of a player"
+      PvP: "Changes PvP status with partner."
+      PvPOn: "Enables PvP with partner."
+      PvPOff: "Disables PvP with partner."
+      Tp: "Teleports you to your partner."
+      Kiss: "You kiss your partner."
+      Hug: "You hug your partner."
+      Seen: "Shows when your partner was online the last time."
+      Marry: "Marry two players."
+      MarrySelf: "Sends a marry request to another player."
+      Divorce: "Divorces two players."
+      DivorceSelf: "To leave your partner."
+      Surname: "Changes the surname of a couple."
+      SurnameSelf: "Changes the surname from your partner and you."
+      Update: "Checks if there is an update available and downloads it."
+      Accept: "Accepts an open request."
+      Cancel: "Cancels an open request."
+      Deny: "Denies an open request."
+      SetColor: "Sets the color of the marriage."
+      SetPriest: "Promotes/Demotes a player to a priest."
+      Reload: "Reloads the config of the plugin."
+      Version: "Prints the version details about the plugin and it's dependencies."
+# The fist option in the list will be the one displayed in the commands help
+Command:
+  Switches:
+    On:
+      - on
+      - true
+      - yes
+    Off:
+      - off
+      - false
+      - no
+    Toggle:
+      - toggle
+      - switch
+    All:
+      - all
+    Remove:
+      - remove
+      - rm
+      - delete
+      - del
+      - clear
+      - clean
+  Main:
+    - marry
+  Backpack:
+    - backpack
+    - bp
+  Chat:
+    - chat
+  ChatSetTarget:
+    - settarget
+    - target
+  ChatToggle:
+    - chattoggle
+  ChatListen:
+    - listenchat
+    - chatlisten
+  Gift:
+    - gift
+    - send
+    - give
+  Help:
+    - help
+  Home:
+    - home
+  SetHome:
+    - sethome
+    - definehome
+    - savehome
+  DelHome:
+    - delhome
+    - deletehome
+    - unsethome
+  PvP:
+    - pvp
+  Kiss:
+    - kiss
+  Hug:
+    - hug
+  Seen:
+    - seen
+    - lastOnline
+  PvPOn:
+    - pvpon
+  PvPOff:
+    - pvpoff
+  List:
+    - list
+  ListPriests:
+    - listpriests
+  Partners:
+    - partners
+    - listpartners
+    - partnerlist
+  Tp:
+    - tp
+  SetColor:
+    - setcolor
+  Marry:
+    - marry
+  Divorce:
+    - divorce
+  SetPriest:
+    - setpriest
+  Update:
+    - update
+  Version:
+    - version
+  Accept:
+    - accept
+  Cancel:
+    - cancel
+  Deny:
+    - deny
+Dialog:
+  # Placeholders: {Planer1Name}, {Player1DisplayName}, {Planer2Name}, {Player2DisplayName}
+  DoYouWant: "Do you {Player1Name}, want to marry {Player2Name} on this server?"
+  # Placeholders: {Planer1Name}, {Player1DisplayName}, {Planer2Name}, {Player2DisplayName}
+  AndDoYouWant: "And do you {Player2Name}, want to marry {Player1Name} on this server?"
+  # Placeholders: {Planer1Name}, {Player1DisplayName}, {Planer2Name}, {Player2DisplayName}
+  Married: "I now pronounce {Player1Name} and {Player2Name} married! You may now kiss."
+  YesIWant: "Yes, I will!"
+  NoIDontWant: "No, I will not!"
+# This selection allows to change the placeholder return values. You can change them if you like. https://github.com/GeorgH93/MarriageMaster/wiki/Placeholders
+Placeholders:
+  # The default formatting data that should be used if nothing else is specified
+  Default:
+    Boolean:
+      True: true
+      False: false
+    NotMarried: "&cNot married"
+    NoHome: "no home"
+    Separator: "&r, "
+    NoPartnerForSlot: ""
+  Heart:
+    Married: "&c<heart>&f"
+    NotMarried: ""
+  MagicHeart:
+    Married: "<heart>&f"
+    NotMarried: ""
+  Prefix:
+    NotMarried: ""
+  Suffix:
+    NotMarried: ""
+  StatusHeart:
+    Married: "&c<heart>&f"
+    NotMarried: "&7<heart>&f"
+  Home:
+    # Order: world, x, y, z
+    Married: "%1$s %2$.1f %3$.1f %4$.1f"
+  HomeCoordinates:
+    # Order: x, y, z
+    Married: "%1$.1f %2$.1f %3$.1f"
+  NearestHome:
+    # Order: world, x, y, z
+    Married: "%1$s %2$.1f %3$.1f %4$.1f"
+  NearestHomeCoordinates:
+    # Order: x, y, z
+    Married: "%1$.1f %2$.1f %3$.1f"
+
+
+# The name of the language represented by the language file
+LanguageName: "English"
+# The author of the language file
+Author: "GeorgH93"
+
+# Language file version. Don't touch it!
+Version: 113
+Revision: 1

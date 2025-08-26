@@ -1,0 +1,5 @@
+name: Parth_N
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

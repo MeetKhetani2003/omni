@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 750
+    mob: CAVE_SPIDER
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter #15"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 750 Cave spiders "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 225,806.45 ⛃ "
+    - " &#9CDBA6 • 50 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/750 Cave spiders hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 225,806.45"
+  - "xp give {player} 50l"
+
+placeholders:
+  description: "&7Hunt 750 Cave spiders."
+  progress: " &8- &f{quest:progress}&7/750 Cave spiders hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/750 Cave spiders hunted"
+
+options:
+  category: "hunter"
+  requires:
+    - "hunter14"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 15

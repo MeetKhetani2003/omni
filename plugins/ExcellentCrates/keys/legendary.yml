@@ -1,0 +1,8 @@
+Name: '#FF7E14&lʟ#FF891D&lᴇ#FF9426&lɢ#FF9F2F&lᴇ#FFAA38&lɴ#FFB541&lᴅ#FFBF4B&lᴀ#FFCA54&lʀ#FFD55D&lʏ #FFE066&lᴋ#FFEB6F&lᴇ#FFF678&lʏ'
+Virtual: false
+ItemData:
+  Type: VANILLA
+  Tag:
+    Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":false,"color":"gold","italic":false,"obfuscated":false,"strikethrough":false,"text":"Legendary Key","underlined":false}],"text":""}''},count:1,id:"minecraft:orange_candle"}'
+    DataVersion: 4189
+ItemStackable: true

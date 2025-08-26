@@ -1,0 +1,25 @@
+id: '200'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: bb3605b8-a08c-4f34-bf03-6617b9f5bf03
+world: Spawn
+location:
+  x: 96.36591839445445
+  y: 84.0
+  z: 99.50458810913712
+  yaw: 90.01001
+  pitch: -0.3708164
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTc1NDkyMDgyOTE3MywKICAicHJvZmlsZUlkIiA6ICJiMzUzODgzYWYyZWM0OGNjODA3YmU5YTFmMzdmNzY2YyIsCiAgInByb2ZpbGVOYW1lIiA6ICJIZWxseEJvb2kiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmI5YjU3YjIyNzk5MmZjMzE1NmI0ZmM4OTk2MDllNTI3YzExZDgwYWY4ZmU2ZGMzZWM4NWMyZGRhOTQ3NDM1ZCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVlYzkzMGNkZDI2MjljODc3MTY1NWM2MGVlYmViODY3YjRiNjU1OWIwZTZkM2JjNzFjNDBjOTYzNDdmYTAzZjAiCiAgICB9CiAgfQp9;O+QgMAiLW7wO/KDwhUlAzjDO/9LBVXYfjqRpDnYRM6dQ12+Fu+JDau2sb9F59zeRO/iz0w3wFME3Myg3qkSHxjKhjOe7CYYg8PkHIfH9hiBQjpMaKlhR8JthHGhF0l8q6ia3L2UguBFy/LLjyu7oge7le6rVjWsnoQsIT+DrRkIDQn4OGwvljiKqAK+90+y2ixxm8JzjHNObujIZV0LcrEcMKDeh6NeJXELmg/LML9HX8WacxbsZ5NsU2gNtsHRjdZ/AqJL3KfBuBTjvtJuJ0OEyqi/H1zpn8+nCcRz5guHkDupTi6bRlRROFCdHFktuvNglvQ5N6aCT+fodqRJBbgDol65a1uhgSwl5IV9GrGDS9yT3qicbD0Gnl7Qg0jQtPDWFlmPW+Kh3G4u37qZxvTN9cbkXZFsdlClSoweIbbpfwa85D1KUltPz/pWHUPfEr6rlBiJiQ1w+ZTvHqazqirnjmoMpJnruEfTsSgU9oeysDPyNkimP0Td+T7cqd4SW8k7koO68w7r8Cmis/pV4nutaxY40iEoN6guC/xhlXLY29410Hpdy4Fc5TSl/gCOegPID1LSLz+gufkOcdSm4nTog0uVdjYc8c+wxaqc62dg8zUiKwt0UtJMN8js+lsf//tTWc/0mmQkjH15rmeTs8SV2AZGvyQfViziqo1Vb8nM=;
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines: []
+actions: []

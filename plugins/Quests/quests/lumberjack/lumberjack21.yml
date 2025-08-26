@@ -1,0 +1,44 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 900
+    blocks: 
+     - MANGROVE_LOG
+     - MANGROVE_WOOD
+display:
+  name: "&#AACB73📖 &f| &#CDE990Lumberjack #21"
+  lore-normal:
+    - ""
+    - " &#AACB73📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#CDE990 • &7Chop 900 mangrove logs "
+    - ""
+    - " &#AACB73🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#CDE990 • 90,322.58 ⛃ "
+    - " &#CDE990 • 45 EXP "
+  lore-started:
+    - ""
+    - " &#AACB73📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#CDE990 • &a{quest:progress}&7/900 mangrove logs chopped"
+  type: "IRON_AXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 90,322.58"
+  - "xp give {player} 45l"
+
+placeholders:
+  description: "&7Chop 900 mangrove logs."
+  progress: " &8- &f{quest:progress}&7/900 mangrove logs chopped"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/900 mangrove logs chopped"
+
+options:
+  category: "lumberjack"
+  requires:
+    - "lumberjack20"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 21

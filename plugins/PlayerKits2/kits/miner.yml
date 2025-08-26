@@ -1,0 +1,79 @@
+cooldown: 604800
+one_time: false
+auto_armor: false
+permission_required: true
+save_original_items: true
+display:
+  default:
+    id: PLAYER_HEAD
+    name: '#1B61FD⚜ #1B61FDᴏ#1D6FFDᴍ#1E7EFEɴ#208CFEɪ #219AFEɢ#23A9FFᴏ#24B7FFᴅ'
+    amount: 1
+    lore:
+    - ''
+    - ' &3• &bInformation:'
+    - ' '
+    - ' &3- &fStatus: #40FF26Unlocked 🔓 '
+    - ' #208aa5- &fRequires: #1B61FDᴏ#1D6FFDᴍ#1E7EFEɴ#208CFEɪ #219AFEɢ#23A9FFᴏ#24B7FFᴅ '
+    - ' #208aa5- &fCooldown: &a7d '
+    - ''
+    - ' &b[!] Left-Click to claim'
+    - ' &3[!] Right-click to preview '
+    - ''
+    skull_data:
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg0ZDY2ZTJhOWFhZDViMjM4OGUxODM5OGUxZDQ4MjYwOWI4MGRkNDUzZTIyNmFmYjJlNTkxOWQ5M2VjNmY2YSJ9fX0=
+  no_permission:
+    id: PLAYER_HEAD
+    name: '#1B61FD⚜ #1B61FDᴏ#1D6FFDᴍ#1E7EFEɴ#208CFEɪ #219AFEɢ#23A9FFᴏ#24B7FFᴅ'
+    amount: 1
+    lore:
+    - ''
+    - ' &3• &bInformation:'
+    - ' '
+    - ' &3- &fStatus: #FF2626Locked 🔒 '
+    - ' #208aa5- &fRequires: #1B61FDᴏ#1D6FFDᴍ#1E7EFEɴ#208CFEɪ #219AFEɢ#23A9FFᴏ#24B7FFᴅ '
+    - ' #208aa5- &fCooldown: &a7d '
+    - ''
+    - ' &3- &fBuy this kits at &b/store'
+    - ''
+    - ' &3[!] Right-click to preview '
+    - ''
+    skull_data:
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg0ZDY2ZTJhOWFhZDViMjM4OGUxODM5OGUxZDQ4MjYwOWI4MGRkNDUzZTIyNmFmYjJlNTkxOWQ5M2VjNmY2YSJ9fX0=
+  cooldown:
+    id: PLAYER_HEAD
+    name: '#1B61FD⚜ #1B61FDᴏ#1D6FFDᴍ#1E7EFEɴ#208CFEɪ #219AFEɢ#23A9FFᴏ#24B7FFᴅ'
+    amount: 1
+    lore:
+    - ''
+    - ' &3• &bInformation:'
+    - ' '
+    - ' &3- &fStatus: #FF2626Locked 🔒 '
+    - ' &3- &fRequires: #1B61FDᴏ#1D6FFDᴍ#1E7EFEɴ#208CFEɪ #219AFEɢ#23A9FFᴏ#24B7FFᴅ'
+    - ' &3- &fClaim again in: &a%time% '
+    - ''
+    - ' &3[!] Right-click to preview '
+    - ''
+    skull_data:
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWFiYTczZjYzOWY0YmM0MmJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+clear_inventory: false
+allow_placeholders_on_original_items: false
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 4189
+      type: TOTEM_OF_UNDYING
+    preview_slot: 0
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false
+
+

@@ -1,0 +1,28 @@
+quest-progress:
+  killer:
+    started: false
+    started-date: 1723853791807
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  mining:
+    started: false
+    started-date: 1724609646563
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      mision:
+        completed: false
+  farmer:
+    started: false
+    started-date: 1724610174053
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false

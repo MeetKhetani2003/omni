@@ -1,0 +1,63 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 206.116.229.68
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: true
+timestamps:
+  lastteleport: 1755577129773
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755579006856
+  login: 1755578075506
+money: '866019.0'
+last-account-name: Ansh_Rohit_MvM
+lastlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 61.215044548194925
+  y: 83.0
+  z: 101.55622231589356
+  yaw: 110.06349182128906
+  pitch: 5.8166728019714355
+logoutlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: 1055.699999988079
+  y: 46.0
+  z: -5520.245628959858
+  yaw: 101.63809204101562
+  pitch: 40.34999084472656
+homes:
+  home:
+    world: ba90cb86-eca1-47f7-81ff-e53698922185
+    world-name: Spawn
+    x: 68.95212088500728
+    y: 83.0
+    z: 95.98136084968654
+    yaw: -78.05288696289062
+    pitch: 11.572922706604004
+  kamal:
+    world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+    world-name: world
+    x: 184.33414062034663
+    y: 65.0
+    z: -4313.347415931773
+    yaw: -131.548828125
+    pitch: 14.099929809570312
+  ocean:
+    world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+    world-name: world
+    x: 1080.8191386724131
+    y: 76.8021356955139
+    z: -5552.943414533764
+    yaw: -170.91070556640625
+    pitch: 45.299949645996094

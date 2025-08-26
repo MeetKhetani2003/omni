@@ -1,0 +1,33 @@
+id: '1'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 66a4d14d-2d36-4806-8165-0d41000eb15b
+world: Spawn
+location:
+  x: 64.5
+  y: 84.0
+  z: 79.5
+  yaw: -42.12387
+  pitch: 1.2344446
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin: fetching;DoNotDie
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  look: CLOSEST_PLAYER
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines:
+  - '&#ff7c7c🛡 &f| &#ff7c7c&lꜱᴋɪʟʟꜱ &f| &#ff7c7c✂'
+  - '&#cdcdcd(/skills)'
+  - '&fɪᴍᴘʀᴏᴠᴇ ʏᴏᴜʀ &#ff7c7cꜱᴋɪʟʟꜱ'
+  - '&fᴀɴᴅ ᴜɴʟᴏᴄᴋ &#ff7c7cᴘᴇʀᴋꜱ'
+  - ''
+  - '&#ff7c7c↓ ᴄʟɪᴄᴋ ʜᴇʀᴇ ↓'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;c2tpbGw=;0;ANY_CLICK;0

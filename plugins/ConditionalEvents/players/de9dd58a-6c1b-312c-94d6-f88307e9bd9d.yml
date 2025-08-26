@@ -1,0 +1,5 @@
+name: _MvM_Leader_Meet
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

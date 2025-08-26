@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "curing"
+    amount: 16
+
+display:
+  name: "&6📖 &f| &eCarer #2"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Cure 16 zombie villagers "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 30,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/16 villagers cured."
+  type: "GLASS_BOTTLE"
+
+rewards:
+  - "eco give {player} 30000"
+
+placeholders:
+  description: "&7Cure 16 zombie villagers."
+  progress: " &8- &f{quest:progress}&7/16 villagers cured"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/16 villagers cured"
+
+options:
+  category: "weekly"
+  requires:
+    - "wcuring"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 26

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 39.36.98.145
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1755530572636
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755530714218
+  login: 1755530053607
+money: '0'
+last-account-name: YCT_PLAYZ
+lastlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 62.276673923209756
+  y: 83.0
+  z: 99.06480408485136
+  yaw: 98.74755859375
+  pitch: 30.35065460205078
+logoutlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: -700.696464627659
+  y: 85.0
+  z: -638.7751914499877
+  yaw: -137.1385498046875
+  pitch: 21.054643630981445

@@ -1,0 +1,36 @@
+tasks:
+  fishing:
+    type: "fishing"
+    amount: 16
+display:
+  name: "&2📖 &f| &aFisherman "
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Catch 16 items. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a3,000 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{fishing:progress}&7/16 items caught"
+  type: "FISHING_ROD"
+
+rewards:
+  - "eco give {player} 3000"
+
+placeholders:
+  description: "&7Catch 16 items."
+  progress: " &8- &f{fishing:progress}&7/16 items caught"
+
+progress-placeholders:
+  '*': "&f{fishing:progress}&7/16 items caught"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 21

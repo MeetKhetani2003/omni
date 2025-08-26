@@ -1,0 +1,10 @@
+version: 3.7.2
+chat_locked: false
+spawn:
+  ==: org.bukkit.Location
+  world: Spawn
+  x: 70.5065587670411
+  y: 83.0
+  z: 96.4566057348321
+  pitch: -5.6770763
+  yaw: 90.09708

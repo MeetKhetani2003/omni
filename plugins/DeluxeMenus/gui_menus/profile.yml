@@ -1,0 +1,126 @@
+open_command: profile
+size: 36
+menu_title: "%player_name%'s Profile"
+
+items:
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: "&f"
+    slots: [0-36]
+
+  profile:
+    material: "head-%player_name%"
+    data: 1
+    slot: 10
+    display_name: "&6Your Profile"
+    lore:
+      - "&8Statistic"
+      - ""
+      - "&9Description:"
+      - "&fView all the information about your"
+      - "&fplayer profile on this current realm!"
+      - ""
+      - "&6◆ &fJoin Date: &6%player_first_join_date%"
+      
+
+  playtime:
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2NhMWE0OGQyZDIzMWZhNzFiYTVmN2M0MGZkYzEwZDNmMmU5OGM1YTYzYzAxNzMyMWU2NzgxMzA4YjhhNTc5MyJ9fX0="
+    data: 1
+    slot: 12
+    display_name: "&9Your Playtime"
+    lore:
+      - "&8Statistic"
+      - ""
+      - "&9◆ &fPlaytime: &9%statistic_hours_played%h %statistic_time_played:minutes%m %statistic_time_played:seconds%s"
+
+  kills:
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjk3ZTJjOGI4Mjc2Mjc2ZTM4ZGVjYTg4NTA4NzJkNTllY2M5YzFmMzhmMmFkY2U0MDg1OGVkYjllNjM0ZDdiYSJ9fX0="
+    data: 1
+    slot: 13
+    display_name: "&cYour Kills"
+    lore:
+      - "&8Statistic"
+      - ""
+      - "&c◆ &fKills: &c%statistic_player_kills%"
+
+  deaths:
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWI2OWIxNGZlMTk4OWM3MGVmYTAzM2ZiMjJkYzczMzYxOWYwM2RlMzFkYzk0ODkwMDFiZGZkYmU3YTlkMGEzMCJ9fX0="
+    data: 1
+    slot: 14
+    display_name: "&6Your Deaths"
+    lore:
+      - "&8Statistic"
+      - ""
+      - "&6◆ &fDeaths: &6%statistic_deaths%"
+
+  money:
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjZlYTk5YzhjNjIxMzZmNDlkOWMyOTQ3YzQ0Y2Y0YjFmYzkzNzI0OWRjMWVlMjAxZjUxMTA5NjA4NGIyMTQwNiJ9fX0="
+    data: 1
+    slot: 15
+    display_name: "&aYour Money"
+    lore:
+      - "&8Statistic"
+      - ""
+      - "&a◆ &fMoney: &a%vault_eco_balance_formatted%"
+
+  gems:
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODQ5MzViN2U0ZTQ5ZTAxMDU5M2QyNTlmMzJkOWVhNzhiNmIwNGRhZjIwNjJlMzk4ZmIyNWRhNTkzZTJlYjU2MCJ9fX0="
+    data: 1
+    slot: 16
+    display_name: "&eYour Coins"
+    lore:
+      - "&8Statistic"
+      - ""
+      - "&e◆ &fCoins: &e%playerpoints_points_formatted%"
+
+  votes:
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjJhYzE1ODVhYTNjNzhjMzlkYTdiMjY5ZWNkOTNhYTBhZDAwYTc1MWM0ZmQwY2JmZjQyYjNlNmVjZjk0MTZlMSJ9fX0="
+    data: 1
+    slot: 21
+    display_name: "&2Your Votes"
+    lore:
+      - "&8Statistic"
+      - ""
+      - "&2◆ &fVotes: &2%votingplugin_total_alltime%"
+
+  shards:
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTk2YTQ4ZGNkYWY0MThmMjJjZDE4NjdjMWViMGFlMjgyYzI4NGI2Nzk5MDZiNzk3ODFkOGQyYjJlZWJhMjEwMiJ9fX0="
+    data: 1
+    slot: 22
+    display_name: "&dYour Points"
+    lore:
+      - "&8Statistic"
+      - ""
+      - "&d◆ &fPoints: &d%votingplugin_total_alltime%"
+
+  coinflip:
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWI2OTk2NzE2M2M3NDNkZGIxZjA4MzU2Njc1NzU3NmI5ZTYzYWMzODBjYzE1MGY1MThiMzNkYzRlOTFlZjcxMiJ9fX0="
+    data: 1
+    slot: 23
+    display_name: "&6Your Coinflips Own"
+    lore:
+      - "&8Statistic"
+      - ""
+      - "&6◆ &fCoinflips Own: &6%deluxecoinflip_wins%"
+
+  levels:
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWI0MjVhYTNkOTQ2MThhODdkYWM5Yzk0ZjM3N2FmNmNhNDk4NGMwNzU3OTY3NGZhZDkxN2Y2MDJiN2JmMjM1In19fQ=="
+    data: 1
+    slot: 24
+    display_name: "&5Your Level"
+    lore:
+      - "&8Statistic"
+      - ""
+      - "&5◆ &fLevel: &5%clv_player_level%"
+
+  team:
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjRjYzEzMWE2NDY5NzUxMzhkNWQ1ZmNiZDlkNGYzYTk3ZGMzN2QxYmI2ZDQyYTdjNTNhZDMwMmFlMTdiNmViYiJ9fX0="
+    data: 1
+    slot: 25
+    display_name: "&1Your Team"
+    lore:
+      - "&8Statistic"
+      - ""
+      - "&1◆ &fTeam: &1%betterTeams_name%"
+      
+

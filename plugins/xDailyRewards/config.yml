@@ -1,0 +1,164 @@
+# xDailyRewards Configuration
+
+# GUI Configuration
+gui:
+  title: "§x§f§f§2§9§2§9Daily §x§f§f§5§5§2§9Rewards"
+  size: 27  # Must be multiple of 9
+  reward_slot: 13
+  milestone_slots:
+    seven_day: 11
+    thirty_day: 15
+  items:
+    reward_available:
+      material: NETHER_STAR
+      name: "§x§f§f§2§9§2§9✦ §x§f§f§5§5§2§9Claim Your Reward §x§f§f§2§9§2§9✦"
+      glow: true
+      lore:
+        - "§8§m-------------------------"
+        - "§x§f§f§2§9§2§9Click to claim your daily rewards!"
+        - "§x§f§f§3§d§2§9Contains amazing prizes!"
+        - "§8§m-------------------------"
+    reward_unavailable:
+      material: BARRIER
+      name: "§x§f§f§2§9§2§9❌ §x§f§f§5§5§2§9Reward Unavailable §x§f§f§2§9§2§9❌"
+      glow: false
+      lore:
+        - "§8§m-------------------------"
+        - "§x§f§f§2§9§2§9Come back later!"
+        - "§8§m-------------------------"
+    decoration:
+      material: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: "§r"
+      glow: false
+    milestone_complete:
+      material: TOTEM_OF_UNDYING
+      name: "§x§f§f§2§9§2§9✦ §x§f§f§5§5§2§9Milestone Achieved! §x§f§f§2§9§2§9✦"
+      glow: true
+    milestone_incomplete:
+      material: AMETHYST_SHARD
+      name: "§x§f§f§2§9§2§9✧ §x§f§f§5§5§2§9Milestone In Progress §x§f§f§2§9§2§9✧"
+      glow: false
+
+# Rewards Configuration
+rewards:
+  types:
+    items:
+      enabled: true
+      rewards:
+        - chance: 100  # Percentage chance to get this reward
+          items:
+            - material: DIAMOND
+              amount: 3
+              name: "§x§f§f§2§9§2§9✦ §x§f§f§5§5§2§9Daily Diamond §x§f§f§2§9§2§9✦"
+            - material: EMERALD
+              amount: 5
+              name: "§x§f§f§2§9§2§9✦ §x§f§f§5§5§2§9Lucky Emerald §x§f§f§2§9§2§9✦"
+        - chance: 50
+          items:
+            - material: NETHERITE_INGOT
+              amount: 1
+              name: "§x§f§f§2§9§2§9✦ §x§f§f§5§5§2§9Premium Netherite §x§f§f§2§9§2§9✦"
+
+    commands:
+      enabled: true
+      rewards:
+        - chance: 80
+          commands:
+            - "give %player% diamond 5"
+            - "xp add %player% 1000"
+        - chance: 30
+          commands:
+            - "effect give %player% speed 600 2"
+            - "broadcast §x§f§f§2§9§2§9✦ §x§f§f§5§5§2§9%player% got a speed boost! §x§f§f§2§9§2§9✦"
+
+    experience:
+      enabled: true
+      base_amount: 1000
+      streak_multiplier: 1.5
+
+# Leaderboard Configuration
+leaderboard:
+  enabled: true
+  update_interval: 300  # seconds
+  display_amount: 10
+  gui:
+    title: "§x§f§f§2§9§2§9Top §x§f§f§5§5§2§9Streaks"
+    size: 27
+    header_item:
+      material: GOLDEN_TROPHY
+      name: "§x§f§f§2§9§2§9✦ §x§f§f§5§5§2§9Top Players §x§f§f§2§9§2§9✦"
+    player_item:
+      material: PLAYER_HEAD
+      name_format: "§x§f§f§2§9§2§9#%position%. §x§f§f§5§5§2§9%player%"
+      lore:
+        - "§x§f§f§2§9§2§9Streak: §x§f§f§5§5§2§9%streak% days"
+        - "§x§f§f§2§9§2§9Best Streak: §x§f§f§5§5§2§9%best_streak% days"
+
+# Global Announcements
+announcements:
+  milestone_reached:
+    enabled: true
+    format: "§x§f§f§2§9§2§9✦ §x§f§f§3§d§2§9%player% has reached a §x§f§f§5§5§2§9%streak%-day §x§f§f§3§d§2§9streak! §x§f§f§2§9§2§9✦"
+  special_reward:
+    enabled: true
+    format: "§x§f§f§2§9§2§9⚡ §x§f§f§3§d§2§9%player% got a §x§f§f§5§5§2§9%reward%§x§f§f§3§d§2§9! §x§f§f§2§9§2§9⚡"
+
+# Animation Configuration
+animations:
+  enabled: true
+  wheel:
+    duration: 40  # ticks
+    speed: 2  # slots per tick
+    sound: BLOCK_NOTE_BLOCK_PLING
+    pitch: 1.0
+    volume: 1.0
+
+  particles:
+    enabled: true
+    types:
+      - TOTEM
+      - SPELL_WITCH
+      - SPELL_INSTANT
+    count: 50
+    spread: 1.0
+
+  holograms:
+    enabled: true
+    height: 2.5  # blocks above player
+    duration: 60  # ticks
+    format: "§x§f§f§2§9§2§9Streak: §x§f§f§5§5§2§9%streak% §x§f§f§2§9§2§9days"
+
+# Messages Configuration
+messages:
+  prefix: "§x§f§f§2§9§2§9[DailyRewards] "
+  reload: "§x§f§f§2§9§2§9✦ §x§f§f§3§d§2§9Configuration has been reloaded! §x§f§f§2§9§2§9✦"
+  reward_claimed: "§x§f§f§2§9§2§9✦ §x§f§f§3§d§2§9You have claimed your §x§f§f§5§5§2§9daily reward! §x§f§f§2§9§2§9✦"
+  streak_continued: "§x§f§f§2§9§2§9⚡ §x§f§f§3§d§2§9You're on a §x§f§f§5§5§2§9%streak%§x§f§f§3§d§2§9 day streak! §x§f§f§2§9§2§9⚡"
+  cooldown: "§x§f§f§0§0§0§0✗ §x§f§f§2§9§2§9You must wait §x§f§f§5§5§2§9%time% §x§f§f§2§9§2§9before claiming again!"
+  no_permission: "§x§f§f§0§0§0§0✗ §x§f§f§2§9§2§9You don't have permission to do this!"
+  milestone_reached: "§x§f§f§2§9§2§9✦ §x§f§f§3§d§2§9Congratulations! You've reached a §x§f§f§5§5§2§9%days%-day §x§f§f§3§d§2§9streak! §x§f§f§2§9§2§9✦"
+
+# Sounds Configuration
+sounds:
+  reward_claim:
+    success:
+      sound: ENTITY_PLAYER_LEVELUP
+      pitch: 1.0
+      volume: 1.0
+    failure:
+      sound: ENTITY_VILLAGER_NO
+      pitch: 1.0
+      volume: 1.0
+  milestone:
+    sound: ENTITY_PLAYER_LEVELUP
+    pitch: 2.0
+    volume: 1.0
+
+# Logging Configuration
+logging:
+  enabled: true
+  log_rewards: true
+  log_streaks: true
+  log_milestones: true
+  log_commands: true
+  debug_mode: false

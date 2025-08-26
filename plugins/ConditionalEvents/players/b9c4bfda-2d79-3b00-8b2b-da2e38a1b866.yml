@@ -1,0 +1,5 @@
+name: Rana_waleed
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

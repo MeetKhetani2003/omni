@@ -1,0 +1,182 @@
+---
+shopItems:
+  "1":
+    cost: 500000
+    item:
+      material: "NETHER_STAR"
+      amount: 1
+      displayName: "&eNether Star "
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - " &fYou will receive x1 Nether Star"
+      - ""
+      - " &e• &fCost: &e💎 500,000 ᴍᴏʙᴄᴏɪɴꜱ "
+      - ""
+      - "&6&l[!] &6Left click to Purchase "
+      slot: 20
+    commands:
+    - "give %player% nether_star 1"
+  "2":
+    cost: 100000
+    item:
+      material: "CHEST"
+      amount: 1
+      displayName: "&eCrafter Minion "
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - " &fYou will receive x1 Crafter Minion "
+      - ""
+      - " &e• &fCost: &e💎 100,000 ᴍᴏʙᴄᴏɪɴꜱ "
+      - ""
+      - "&6&l[!] &6Left click to Purchase "
+      slot: 21
+    commands:
+    - "minion give %player% crafter"
+  "3":
+    cost: 50000
+    item:
+      material: "TOTEM_OF_UNDYING"
+      amount: 1
+      displayName: "&eTotem of undying "
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - " &fYou will receive x1 Totem "
+      - ""
+      - " &e• &fCost: &e💎 50,000 ᴍᴏʙᴄᴏɪɴꜱ "
+      - ""
+      - "&6&l[!] &6Left click to Purchase "
+      slot: 22
+    commands:
+    - "give %player% totem_of_undying 1"
+  "4":
+    cost: 696969
+    item:
+      material: "ELYTRA"
+      amount: 1
+      displayName: "&eElytra "
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - " &fYou will receive x1 Elytra "
+      - ""
+      - " &e• &fCost: &e💎 696969 ᴍᴏʙᴄᴏɪɴꜱ "
+      - ""
+      - "&6&l[!] &6Left click to Purchase "
+      slot: 23
+    commands:
+    - "give %player% elytra 1"
+  "5":
+    cost: 10000
+    item:
+      material: "TRIDENT"
+      amount: 1
+      displayName: "&eTrident"
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - " &fYou will receive x1 Trident "
+      - ""
+      - " &e• &fCost: &e💎 10,000 ᴍᴏʙᴄᴏɪɴꜱ "
+      - ""
+      - "&6&l[!] &6Left click to Purchase "
+      slot: 24
+    commands:
+    - "give %player% trident 1"
+  "6":
+    cost: 40000
+    item:
+      material: "ENCHANTED_GOLDEN_APPLE"
+      amount: 1
+      displayName: "&eEnchanted Golden Apple "
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - " &fYou will receive x1 Enchanted Golden Apple "
+      - ""
+      - " &e• &fCost: &e💎 40,000 ᴍᴏʙᴄᴏɪɴꜱ "
+      - ""
+      - "&6&l[!] &6Left click to Purchase "
+      slot: 29
+    commands:
+    - "give %player% enchanted_golden_apple 1"
+  "7":
+    cost: 6000
+    item:
+      material: "TRIPWIRE_HOOK"
+      amount: 1
+      displayName: "&a☘ ʟᴜᴄᴋʏ ᴄᴀʀᴅ ✪ "
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - " &fYou will receive x1 &a☘ ʟᴜᴄᴋʏ ᴄᴀʀᴅ ✪ "
+      - ""
+      - " &e• &fCost: &e💎 6000 ᴍᴏʙᴄᴏɪɴꜱ "
+      - ""
+      - "&6&l[!] &6Left click to Purchase "
+      slot: 30
+    commands:
+    - "givetokens %player% 1 lucky"
+  "8":
+    cost: 12000
+    item:
+      material: "STICK"
+      amount: 64
+      displayName: "&x&b&1&f&f&3&2💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡"
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - " &fYou will receive x64 &x&b&1&f&f&3&2💡 ꜱᴜᴘᴇʀ ꜱᴛɪᴄᴋ 💡"
+      - ""
+      - " &e• &fCost: &e💎 12,000 ᴍᴏʙᴄᴏɪɴꜱ "
+      - ""
+      - "&6&l[!] &6Left click to Purchase "
+      slot: 31
+    commands:
+    - "mm i give %player% super_stick 64"
+  "9":
+    cost: 21691
+    item:
+      material: "PRISMARINE_SHARD"
+      amount: 1
+      displayName: "&eEnvoy Flare "
+      headData: null
+      headOwner: null
+      headOwnerUUID: null
+      model: null
+      lore:
+      - ""
+      - " &fYou will receive x1 Envoy Flare "
+      - ""
+      - " &e• &fCost: &e💎 21691 ᴍᴏʙᴄᴏɪɴꜱ "
+      - ""
+      - "&6&l[!] &6Left click to Purchase "
+      slot: 32
+    commands:
+    - "envoy flare default %player% 1"

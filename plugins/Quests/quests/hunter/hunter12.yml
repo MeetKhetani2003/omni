@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 600
+    mob: ENDERMAN
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter #12"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 600 Endermans "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 180,645.16 ⛃ "
+    - " &#9CDBA6 • 50 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/600 Endermans hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 180,645.16"
+  - "xp give {player} 50l"
+
+placeholders:
+  description: "&7Hunt 600 Endermans."
+  progress: " &8- &f{quest:progress}&7/600 Endermans hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/600 Endermans hunted"
+
+options:
+  category: "hunter"
+  requires:
+    - "hunter11"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 12

@@ -1,0 +1,27 @@
+id: '3000'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 16650ac1-1153-4e34-9eea-131f624ff1be
+world: Spawn
+location:
+  x: 43.44465119399213
+  y: 83.0
+  z: 69.5244617423616
+  yaw: -40.463882
+  pitch: -2.385418
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin: fetching;leader
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  look: PER_PLAYER
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines: []
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;ZG0gb3BlbiBsZWFkZXJib2FyZHM=;1000;ANY_CLICK;0

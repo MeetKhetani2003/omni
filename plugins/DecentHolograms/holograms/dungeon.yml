@@ -1,0 +1,18 @@
+location: Spawn:169.441:38.000:-986.486
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&6&lᴅᴜɴɢᴇᴏɴ'
+    height: 0.5
+  - content: '&fʜᴇʀᴇ ʏᴏᴜ ᴄᴀɴ &6ꜰɪɢʜᴛ ᴍᴏʙꜱ&f,  '
+    height: 0.3
+  - content: '&6ᴋɪʟʟ ᴛʜᴇᴍ &fᴛᴏ ɢᴇᴛ ᴛʜᴇɪʀ &6ʟᴏᴏᴛ '
+    height: 0.3
+  - content: '&fᴀɴᴅ ᴜꜱᴇ ᴛʜᴇᴍ ɪɴ &6/ᴡᴀʀᴘ ᴛʀᴀᴅᴇ. '
+    height: 0.3
+  actions: {}

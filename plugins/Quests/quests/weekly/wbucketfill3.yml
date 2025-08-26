@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "bucketfill"
+    amount: 64
+    bucket: MILK_BUCKET
+display:
+  name: "&6📖 &f| &eDairyman #2"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Fill 64 milk buckets "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 20,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/64 filled milk buckets."
+  type: "MILK_BUCKET"
+
+rewards:
+  - "eco give {player} 20000"
+
+placeholders:
+  description: "&7Fill 64 milk buckets."
+  progress: " &8- &f{quest:progress}&7/64 filled milk buckets"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 filled milk buckets"
+
+options:
+  category: "weekly"
+  requires:
+    - "wbucketfill2"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 21

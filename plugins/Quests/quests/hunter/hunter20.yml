@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 1000
+    mob: MAGMA_CUBE
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter #20"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 1000 Magma cubes "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 301,075.27 ⛃ "
+    - " &#9CDBA6 • 60 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/1000 Magma cubes hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 301,075.27"
+  - "xp give {player} 60l"
+
+placeholders:
+  description: "&7Hunt 1000 Magma cubes."
+  progress: " &8- &f{quest:progress}&7/1000 Magma cubes hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/1000 Magma cubes hunted"
+
+options:
+  category: "hunter"
+  requires:
+    - "hunter19"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 20

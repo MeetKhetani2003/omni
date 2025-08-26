@@ -1,0 +1,38 @@
+tasks:
+  quest:
+    type: "brewing"
+    amount: 32
+display:
+  name: "&6📖 &f| &eBarman #2"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Brew 32 potions "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 40,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/32 brewed potions."
+  type: "BREWING_STAND"
+
+rewards:
+  - "eco give {player} 40000"
+
+placeholders:
+  description: "&7Brew 32 potions."
+  progress: " &8- &f{quest:progress}&7/32 brewed potions"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/32 brewed potions"
+
+options:
+  category: "weekly"
+  requires:
+    - "wbrewing"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 14

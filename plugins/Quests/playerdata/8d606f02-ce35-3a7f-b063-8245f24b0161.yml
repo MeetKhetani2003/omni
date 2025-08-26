@@ -1,0 +1,20 @@
+quest-progress:
+  walking:
+    started: false
+    started-date: 1754034616311
+    completed: true
+    completed-before: true
+    completion-date: 1754034616311
+    task-progress:
+      mision:
+        completed: false
+  glider:
+    started: true
+    started-date: 1754053500367
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+        progress: 2313

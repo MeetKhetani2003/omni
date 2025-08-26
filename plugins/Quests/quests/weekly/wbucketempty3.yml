@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "bucketempty"
+    amount: 64
+    bucket: MILK_BUCKET
+display:
+  name: "&6📖 &f| &eDairyman"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Empty 64 milk buckets "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 20,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/64 emptied milk buckets."
+  type: "MILK_BUCKET"
+
+rewards:
+  - "eco give {player} 20000"
+
+placeholders:
+  description: "&7Empty 64 milk buckets."
+  progress: " &8- &f{quest:progress}&7/64 emptied milk buckets"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 emptied milk buckets"
+
+options:
+  category: "weekly"
+  requires:
+    - "wbucketempty2"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 18

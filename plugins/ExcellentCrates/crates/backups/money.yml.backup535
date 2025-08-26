@@ -1,0 +1,510 @@
+Name: '#11FE34&lᴍ#20FE3E&lᴏ#2FFE48&lɴ#3FFD52&lᴇ#4EFD5C&lʏ #6CFD6F&lᴄ#7BFD79&lʀ#8BFC83&lᴀ#9AFC8D&lᴛ#A9FC97&lᴇ &a🎁'
+Preview_Config: default
+Permission_Required: false
+Opening:
+  Cooldown: 0
+Key:
+  # Sets whether or not keys are required to open this crate.
+  Required: true
+  Ids:
+  - money
+Block:
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: true
+    Template: default
+    Y_Offset: 0.0
+  Effect:
+    Model: HELIX
+    Particle:
+      Name: 'null'
+  Positions:
+  - 91,83,125,Spawn
+Milestones:
+  Repeatable: false
+Rewards:
+  List:
+    10000_⛁:
+      Name: '&a10,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0004000j9cg00qrb9dpim6sj1cpq3krb1e05000rkc5jgk007chkn6s3cc5sgg0049pgmqp80idti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh264o2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 10000
+      Items: []
+      Ignored_For_Permissions: []
+    25000_⛁:
+      Name: '&a25,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0004000j9cg00qrb9dpim6sj1cpq3krb1e05000rkc5jgk007chkn6s3cc5sgg0049pgmqp80idti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh268qioc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 25000
+      Items: []
+      Ignored_For_Permissions: []
+    40000_⛁:
+      Name: '&a40,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0004000j9cg00qrb9dpim6sj1cpq3krb1e05000rkc5jgk007chkn6s3cc5sgg0049pgmqp80idti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh26go2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 40000
+      Items: []
+      Ignored_For_Permissions: []
+    ✘_bad_luck_✘:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    55000_⛁:
+      Name: '&a55,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0004000j9cg00qrb9dpim6sj1cpq3krb1e05000rkc5jgk007chkn6s3cc5sgg0049pgmqp80idti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh26kqioc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 55000
+      Items: []
+      Ignored_For_Permissions: []
+    70000_⛁:
+      Name: '&a70,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0004000j9cg00qrb9dpim6sj1cpq3krb1e05000rkc5jgk007chkn6s3cc5sgg0049pgmqp80idti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh26so2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 70000
+      Items: []
+      Ignored_For_Permissions: []
+    85000_⛁:
+      Name: '&a85,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 2g0004000j9cg00qrb9dpim6sj1cpq3krb1e05000rkc5jgk007chkn6s3cc5sgg0049pgmqp80idti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh270qioc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 85000
+      Items: []
+      Ignored_For_Permissions: []
+    ✘_bad_luck_✘2:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    100000_⛁:
+      Name: '&a100,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k00010004qb4006mqqbeclhn4ob6egt6qobg18006t31cs5001r4d5pn0r31f440012ec5mma04kfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8hh60o2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 100000
+      Items: []
+      Ignored_For_Permissions: []
+    150000_⛁:
+      Name: '&a150,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k00010004qb4006mqqbeclhn4ob6egt6qobg18006t31cs5001r4d5pn0r31f440012ec5mma04kfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8hh6ko2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 150000
+      Items: []
+      Ignored_For_Permissions: []
+    850000_⛁:
+      Name: '&a850,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k00010004qb4006mqqbeclhn4ob6egt6qobg18006t31cs5001r4d5pn0r31f440012ec5mma04kfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8ho6ko2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 850000
+      Items: []
+      Ignored_For_Permissions: []
+    750000_⛁:
+      Name: '&a750,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k00010004qb4006mqqbeclhn4ob6egt6qobg18006t31cs5001r4d5pn0r31f440012ec5mma04kfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8hn6ko2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 750000
+      Items: []
+      Ignored_For_Permissions: []
+    ✘_bad_luck_✘1:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    650000_⛁:
+      Name: '&a650,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k00010004qb4006mqqbeclhn4ob6egt6qobg18006t31cs5001r4d5pn0r31f440012ec5mma04kfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8hm6ko2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 650000
+      Items: []
+      Ignored_For_Permissions: []
+    550000_⛁:
+      Name: '&a550,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k00010004qb4006mqqbeclhn4ob6egt6qobg18006t31cs5001r4d5pn0r31f440012ec5mma04kfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8hl6ko2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 550000
+      Items: []
+      Ignored_For_Permissions: []
+    450000_⛁:
+      Name: '&a450,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k00010004qb4006mqqbeclhn4ob6egt6qobg18006t31cs5001r4d5pn0r31f440012ec5mma04kfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8hk6ko2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 450000
+      Items: []
+      Ignored_For_Permissions: []
+    ✘_bad_luck_✘3:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    250000_⛁:
+      Name: '&a250,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k00010004qb4006mqqbeclhn4ob6egt6qobg18006t31cs5001r4d5pn0r31f440012ec5mma04kfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8hi6ko2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 250000
+      Items: []
+      Ignored_For_Permissions: []
+    200000_⛁:
+      Name: '&a200,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k00010004qb4006mqqbeclhn4ob6egt6qobg18006t31cs5001r4d5pn0r31f440012ec5mma04kfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8hi60o2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 200000
+      Items: []
+      Ignored_For_Permissions: []
+    350000_⛁:
+      Name: '&a350,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k00010004qb4006mqqbeclhn4ob6egt6qobg18006t31cs5001r4d5pn0r31f440012ec5mma04kfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8hj6ko2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 350000
+      Items: []
+      Ignored_For_Permissions: []
+    950000_⛁:
+      Name: '&a950,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: k00010004qb4006mqqbeclhn4ob6egt6qobg18006t31cs5001r4d5pn0r31f440012ec5mma04kfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8hp6ko2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 950000
+      Items: []
+      Ignored_For_Permissions: []
+    1000000_⛁:
+      Name: '&a1,000,000 ⛁'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800ddlkmspb3e9gmct1qdlgn02g00dq62poa003m8qbje1m62u880024sobdck09cup2ehingt1278h24b12cls78sj148t5mup2ehingt1278h32b1g60o2oc1g60ge56s148m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49jn4pb5doh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands:
+      - eco give %player_name% 1000000
+      Items: []
+      Ignored_For_Permissions: []
+    ✘_bad_luck_✘4:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+Animation_Config: enclosing
+Item:
+  Material: PLAYER_HEAD
+  SkinURL: 7a3c8c6d3aaa96363d4bef2578f1024781ea14e9d85a9dcfc0935847a6fb5c8d
+  Name: '&fMoney Crate'

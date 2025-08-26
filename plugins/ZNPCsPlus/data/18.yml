@@ -1,0 +1,22 @@
+id: '18'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: c48d8ebf-f592-474b-a4c7-c27b29e63ca4
+world: Spawn
+location:
+  x: 103.5
+  y: 82.0
+  z: 73.5
+  yaw: 93.08823
+  pitch: -2.8781219
+type: pillager
+hologram:
+  lines:
+  - '&e📖 &f| &e&lʙᴏᴜɴᴛʏ ᴛʀᴀᴄᴋᴇʀ &f| &e📖'
+  - '&#cdcdcd(/tracker)'
+  - '&fʟᴇᴀʀɴ ʜᴏᴡ ᴛᴏ &eᴛʀᴀᴄᴋ &fᴀ &eᴡᴀɴᴛᴇᴅ &fᴘʟᴀʏᴇʀ'
+  - ''
+  - '&e↓ ᴄʟɪᴄᴋ ʜᴇʀᴇ ↓'
+actions:
+- lol.pyr.znpcsplus.interaction.playerchat.PlayerChatAction;L3RyYWNrZXI=;0;ANY_CLICK;0

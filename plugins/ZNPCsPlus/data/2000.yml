@@ -1,0 +1,26 @@
+id: '2000'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: ad6babe4-10f5-4762-8a94-c62302cc5b60
+world: afkzone
+location:
+  x: 4.471047312178886
+  y: -19.0
+  z: 0.4104911466250989
+  yaw: 1.211029
+  pitch: 1.7839808
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin: fetching;rules
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines: []
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;ZG0gb3BlbiBhZmtzaG9w;1000;ANY_CLICK;0

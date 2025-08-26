@@ -1,0 +1,363 @@
+#Which menu should /punish <player> open?
+Command: "{openmenu:main-menu}"
+#Should the console run the punishment command?
+ConsoleRunsCommands: false
+#Toggle update checks
+CheckForUpdates: true
+#Menus
+menus:
+  #main-menu is the default menu, to create more just copy and paste the same format.
+  main-menu:
+    #You're using this name to access to this menu from anywhere in the configuration where you have action option
+    #Just use for action {openmenu:menu-name}
+    name: "main-menu"
+    menu-title: "&0☀ | ᴘᴜɴɪꜱʜᴍᴇɴᴛ ɢᴜɪ"
+    menu-size: 54
+    fill-menu:
+      enabled: true
+      item:
+        name: " "
+        material: "STAINED_GLASS_PANE"
+        amount: 1
+        durability: 0
+        lore: []
+    items:
+
+      # BAN CATEGORY
+      Bans:
+        name: "&c[!] ʙᴀɴ ʀᴇᴀꜱᴏɴꜱ"
+        material: "TNT"
+        amount: 1
+        durability: 0
+        slot: 11
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: false
+          #Put command without /
+          execute:
+            - ""
+        action: ""
+        lore:
+          - '&f ↓ Bans the user for '
+          - '&fthe following reasons ↓'
+          # BAN REASONS
+      Ban-hacks:
+        name: "&c• Using hacks or cheats - 15d"
+        material: "PAPER"
+        amount: 1
+        durability: 0
+        slot: 20
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "tempban {player} 15d Using hacks or cheats"
+        action: ""
+        lore:
+          - '&f Detected use of unauthorized  '
+          - '&f modifications that grant'
+          - '&f unfair advantages.'
+          - '&f'
+          - '&c→ Click to ban for this reason ←'
+
+      Ban-Toxic:
+        name: "&c• Toxic behavior - 5d"
+        material: "PAPER"
+        amount: 1
+        durability: 0
+        slot: 29
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "tempban {player} 5d Toxic behavior"
+        action: ""
+        lore: #  
+          - '&f Repeated insults, threats,  '
+          - '&f or behavior that negatively'
+          - '&f impacts other player''s experience.'
+          - '&f'
+          - '&c→ Click to ban for this reason ←'
+
+      Ban-Bug:
+        name: "&c• Bug abuse - 30d"
+        material: "PAPER"
+        amount: 1
+        durability: 0
+        slot: 38
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "tempban {player} 30d Bug abuse"
+        action: ""
+        lore: #   
+          - '&f Intentional exploitation of  '
+          - '&f game bugs to gain advantages. '
+          - '&f'
+          - '&c→ Click to ban for this reason ←'
+
+
+ # MUTE CATEGORY
+
+      Mute-reason:
+        name: "&c[!] ᴍᴜᴛᴇ ʀᴇᴀꜱᴏɴꜱ"
+        material: "REDSTONE"
+        amount: 1
+        durability: 0
+        slot: 13
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: false
+          #Put command without /
+          execute:
+            - ""
+        action: ""
+        lore: #   
+          - '&f ↓ Mute the user for '
+          - '&fthe following reasons ↓'
+# mute reasons
+      Mute-spam:
+        name: "&c• Excessive spam - 12h"
+        material: "PAPER"
+        amount: 1
+        durability: 0
+        slot: 22
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "tempmute {player} 12h Excessive spam"
+        action: ""
+        lore: #   
+          - '&f Continuously sending unwanted  '
+          - '&f or annoying messages in the chat. '
+          - '&f'
+          - '&c→ Click to mute for this reason ←'
+
+      Mute-language:
+        name: "&c• Inappropriate language - 6h"
+        material: "PAPER"
+        amount: 1
+        durability: 0
+        slot: 31
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "tempmute {player} 6h Inappropriate language"
+        action: ""
+        lore: #     
+          - '&f Using insults, vulgarities, or '
+          - '&f offensive language towards other players. '
+          - '&f'
+          - '&c→ Click to mute for this reason ←'
+
+      Mute-advertising:
+        name: "&c• Server advertising - 3h"
+        material: "PAPER"
+        amount: 1
+        durability: 0
+        slot: 40
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "tempmute {player} 3h Server advertising"
+        action: ""
+        lore: #     
+          - '&f Promoting other servers without permission. '
+          - '&f'
+          - '&c→ Click to mute for this reason ←'
+
+
+
+ # WARN CATEGORY
+
+      Warn-reason:
+        name: "&c[!] ᴡᴀʀɴ ʀᴇᴀꜱᴏɴꜱ"
+        material: "REDSTONE_TORCH"
+        amount: 1
+        durability: 0
+        slot: 15
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: false
+          #Put command without /
+          execute:
+            - ""
+        action: ""
+        lore: #   
+          - '&f ↓ Warn the user for '
+          - '&fthe following reasons ↓'
+
+          # warn reasons
+      Warn-Disruptive:
+        name: "&c• Disruptive behavior - 1d"
+        material: "PAPER"
+        amount: 1
+        durability: 0
+        slot: 24
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "tempwarn {player} 1d Disruptive behavior"
+        action: ""
+        lore: #   
+          - '&f Actions that disrupt the normal   '
+          - '&f flow of the game or affect other players. '
+          - '&f'
+          - '&c→ Click to warn for this reason ←'
+
+      Warn-offensive:
+        name: "&c• Mild offensive language - 1d"
+        material: "PAPER"
+        amount: 1
+        durability: 0
+        slot: 33
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "tempwarn {player} 1d Mild offensive language"
+        action: ""
+        lore: #     
+          - '&f Occasional use of offensive  '
+          - '&f words, but not in an excessive manner. '
+          - '&f'
+          - '&c→ Click to warn for this reason ←'
+
+      Warn-Breaking:
+        name: "&c• Breaking minor rules - 1d"
+        material: "PAPER"
+        amount: 1
+        durability: 0
+        slot: 42
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "tempwarn {player} 1d Breaking minor rules"
+        action: ""
+        lore: #      
+          - '&f Violating server rules that '
+          - '&f are not severe but need correction. '
+          - '&f'
+          - '&c→ Click to warn for this reason ←'
+
+# OTHER 
+
+      ipban:
+        name: "&c[!] ᴘᴇʀᴍᴀɴᴇɴᴛ ɪᴘ-ʙᴀɴ"
+        material: "REDSTONE_BLOCK"
+        amount: 1
+        durability: 0
+        slot: 17
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "ipban {player}"
+        action: ""
+        lore: #   
+          - '&f Permanently ban the user''s ip '
+          - ''
+          - '&c→ Click to ban ←'
+
+          # warn reasons
+      ban:
+        name: "&c[!] ᴘᴇʀᴍᴀɴᴇɴᴛ ʙᴀɴ"
+        material: "TNT"
+        amount: 1
+        durability: 0
+        slot: 26
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "ban {player}"
+        action: ""
+        lore: #   
+          - '&f Permanently ban to the user '
+          - ''
+          - '&c→ Click to ban ←'
+
+      mute:
+        name: "&c[!] ᴘᴇʀᴍᴀɴᴇɴᴛ ᴍᴜᴛᴇ"
+        material: "REDSTONE"
+        amount: 1
+        durability: 0
+        slot: 35
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "tempwarn {player} 1d Mild offensive language"
+        action: ""
+        lore: #     
+          - '&f Permanently mute the user  '
+          - '&f'
+          - '&c→ Click to mute ←'
+
+      kick:
+        name: "&c[!] ᴋɪᴄᴋ"
+        material: "TARGET"
+        amount: 1
+        durability: 0
+        slot: 44
+        message:
+          enabled: false
+          text: "&eHello &b{player}!"
+        command:
+          enabled: true
+          #Put command without /
+          execute:
+            - "kick {player}"
+        action: ""
+        lore: #      
+          - '&f Kick the user '
+          - '&f'
+          - '&c→ Click to kick ←'

@@ -1,0 +1,41 @@
+# DeluxeMenus 1.14.1-Release main configuration file
+#
+# A full wiki on how to use this plugin can be found at:
+# https://wiki.helpch.at/helpchat-plugins/deluxemenus
+
+check_updates: true
+debug: LOW
+use_admin_commands_in_menus_list: false
+menus_list_page_size: 10
+metas_list_page_size: 15
+gui_menus:
+  afkshop:
+    file: afkshop.yml
+  discord:
+    file: discord.yml
+  youtube:
+    file: youtube.yml
+  perks:
+    file: perks.yml
+  rtp:
+    file: rtp.yml
+  leaderboards:
+    file: leaderboards.yml
+  coinshop:
+    file: coinshop.yml
+  profile:
+    file: profile.yml
+  spawners:
+    file: spawners.yml
+  Levels:
+    file: Levels.yml
+  Levels2:
+    file: Levels2.yml
+  Levels3:
+    file: Levels3.yml
+  Levels4:
+    file: Levels4.yml
+  levelssss:
+    file: levelssss.yml
+  Rules:
+    file: Rules.yml

@@ -1,0 +1,220 @@
+cooldown: 604800
+one_time: false
+auto_armor: false
+permission_required: true
+save_original_items: true
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"ᴍᴇᴅɪᴀ ᴋɪᴛ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E832EA","bold":true}]}'
+        enchants:
+          minecraft:elemental_protection: 2
+          PROTECTION_ENVIRONMENTAL: 3
+          DURABILITY: 3
+        trim:
+          material: minecraft:lapis
+          pattern: minecraft:eye
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"ᴍᴇᴅɪᴀ ᴋɪᴛ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E832EA","bold":true}]}'
+        enchants:
+          minecraft:ice_shield: 1
+          PROTECTION_ENVIRONMENTAL: 3
+          DURABILITY: 3
+        trim:
+          material: minecraft:lapis
+          pattern: minecraft:eye
+  '3':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"ᴍᴇᴅɪᴀ ᴋɪᴛ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E832EA","bold":true}]}'
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 3
+          minecraft:stopping_force: 3
+          DURABILITY: 3
+        trim:
+          material: minecraft:lapis
+          pattern: minecraft:eye
+  '4':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"ᴍᴇᴅɪᴀ ᴋɪᴛ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E832EA","bold":true}]}'
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 3
+          minecraft:sonic: 1
+          DURABILITY: 3
+        trim:
+          material: minecraft:lapis
+          pattern: minecraft:eye
+  '5':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"ᴍᴇᴅɪᴀ ᴋɪᴛ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E832EA","bold":true}]}'
+        enchants:
+          minecraft:double_strike: 2
+          LOOT_BONUS_MOBS: 1
+          DAMAGE_ALL: 3
+          DURABILITY: 3
+  '6':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"ᴍᴇᴅɪᴀ ᴋɪᴛ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E832EA","bold":true}]}'
+        enchants:
+          DIG_SPEED: 3
+          LOOT_BONUS_BLOCKS: 2
+          minecraft:telekinesis: 2
+          DURABILITY: 3
+  '7':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"ᴍᴇᴅɪᴀ ᴋɪᴛ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E832EA","bold":true}]}'
+        enchants:
+          DIG_SPEED: 3
+          minecraft:treasure_hunter: 2
+          DURABILITY: 3
+  '8':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: DIAMOND_SHOVEL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"ᴍᴇᴅɪᴀ ᴋɪᴛ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E832EA","bold":true}]}'
+        enchants:
+          DIG_SPEED: 3
+          DURABILITY: 3
+  '9':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: DIAMOND_HOE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"ᴍᴇᴅɪᴀ ᴋɪᴛ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E832EA","bold":true}]}'
+        enchants:
+          DIG_SPEED: 3
+          DURABILITY: 3
+  '10':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: ENCHANTED_GOLDEN_APPLE
+  '11':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: NAME_TAG
+      amount: 4
+  '12':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: GOLDEN_APPLE
+      amount: 10
+  '13':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: COOKED_PORKCHOP
+      amount: 64
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false
+display:
+  default:
+    id: PLAYER_HEAD
+    name: '#a223a4✎ &f| #e832ea&lᴍᴇᴅɪᴀ ᴋɪᴛ &f| &a✔'
+    amount: 1
+    lore:
+    - ''
+    - ' #a223a4• #e832eaInformation:'
+    - " "
+    - ' #a223a4- &fStatus: #40FF26Unlocked 🔓 '
+    - ' #a223a4- &fRequires: #e832ea&lᴍᴇᴅɪᴀ '
+    - ' #a223a4- &fCooldown: &a7d '
+    - ''
+    - ' #e832ea[!] Left-Click to claim'
+    - ' &6[!] Right-click to preview '
+    - ''
+    skull_data:
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjNkMzU2Yjg2MTE4ZmY4YzQ4YzExOWVmM2QyYWM5MGMxYWQxMzkyODkzMDIyZjgwYjlkYzE2OGMzNmRiMmE1NiJ9fX0=
+  no_permission:
+    id: PLAYER_HEAD
+    name: '#a223a4✎ &f| #e832ea&lᴍᴇᴅɪᴀ ᴋɪᴛ &f| &c✘'
+    amount: 1
+    lore:
+    - ''
+    - ' #a223a4• #e832eaInformation:'
+    - " "
+    - ' #a223a4- &fStatus: #FF2626Locked 🔒 '
+    - ' #a223a4- &fRequires: #e832ea&lᴍᴇᴅɪᴀ '
+    - ' #a223a4- &fCooldown: &a7d '
+    - ''
+    - ' &6[!] Right-click to preview '
+    - ''
+    skull_data:
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWFiYTczZjYzOWY0YmM0MmJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+  cooldown:
+    id: PLAYER_HEAD
+    name: '#a223a4✎ &f| #e832ea&lᴍᴇᴅɪᴀ ᴋɪᴛ &f| &c✘'
+    amount: 1
+    lore:
+    - ''
+    - ' #a223a4• #e832eaInformation:'
+    - " "
+    - ' #a223a4- &fStatus: #FF2626Locked 🔒 '
+    - ' #a223a4- &fRequires: #e832ea&lᴍᴇᴅɪᴀ '
+    - ' #a223a4- &fClaim again in: &a%time% '
+    - ''
+    - ' &6[!] Right-click to preview '
+    - ''
+    skull_data:
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWFiYTczZjYzOWY0YmM0MmJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+

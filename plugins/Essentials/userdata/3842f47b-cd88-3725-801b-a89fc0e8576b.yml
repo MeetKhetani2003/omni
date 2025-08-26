@@ -1,0 +1,47 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 49.43.0.116
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1755520533909
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755523376876
+  login: 1755523320745
+money: '3.0'
+last-account-name: MvM_SPIKE
+lastlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 49.85178561792342
+  y: 83.0
+  z: 99.85196455008796
+  yaw: 92.62982940673828
+  pitch: 90.0
+logoutlocation:
+  world: 1f2cebf7-5442-4443-a589-82830ef43dff
+  world-name: world_nether
+  x: -1152.2678328955546
+  y: 86.0
+  z: 4470.243805987605
+  yaw: 109.34342956542969
+  pitch: 48.387516021728516
+homes:
+  home:
+    world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+    world-name: world
+    x: -2784.7588101324654
+    y: 74.0
+    z: -3248.527182658912
+    yaw: 92.3419189453125
+    pitch: 19.17249298095703

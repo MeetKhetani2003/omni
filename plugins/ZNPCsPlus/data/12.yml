@@ -1,0 +1,32 @@
+id: '12'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 328d82cf-333c-4b33-9ffe-68047dfb3fd8
+world: Spawn
+location:
+  x: 54.46891894095145
+  y: 84.0
+  z: 77.50713731155146
+  yaw: -44.29883
+  pitch: -1.3009738
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTcyMzkwOTIwMjk0NiwKICAicHJvZmlsZUlkIiA6ICJlMDk4ZTBiZDM0YjI0OGQzYWQyY2Y2NjU4Y2FhYTFkMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJFbWVyYWxkIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzdlMDFiMWI4NGVjYjY5NDlhYmQzMDgwMTE4ZjJlMmU2NDU4ZGMzYTNiY2NmZjg5MGVlYjYzN2M4ZjI0ZmM3MzAiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIzNDBjMGUwM2RkMjRhMTFiMTVhOGIzM2MyYTdlOWUzMmFiYjIwNTFiMjQ4MWQwYmE3ZGVmZDYzNWNhN2E5MzMiCiAgICB9CiAgfQp9;q7aDbkFQGaLUif27edfpGF16IY+SY3QZHwIaUavgWMOrPN3YxoyY72cjPMrfemkm9fv1a+WektHmtDO/wudMe9+f87fm6T7IhaKhAfAzfUflNy0AOeRbD27lT+EZQi7CWh/GMQIFzrcCf3SIryEGOSITR3/uMD6Rss+jIosPtoGB7PG7Lee6vbc96u/FTHgFMSW0Ds07lXrsc+QWFkuF1j7AXyiMEZHy0o+3nFwEEqsjEDCq5a8sbBJ4cKKra9mFI7X7jy7Ujqkmy6aOpXf+Rebd4oHhAcJh0lebrZiKyXpSfyNqknp/5LWdZ05CuUwoHMyAvYhHJ4FFprSOWWSqG23cs9OQFHwZPMh3H4AdSCSRu3K8BisWwjX0FZGifbY20bqUIOuw2Mo5lrrg2nwrgpWapb38qY3P4FDqSlbDdT53ZcAoJa//Mv96pKtSfcdtXlFvH1TEwnQbJ0xb1Sm2030UbwUxHAwf0BNSqH2hxnMGuLkylmftQ//D6VBIu6VUB379YmokF9ij7K/PFm1tTiCKjlqdftV1sEP2I6faNgiCUrBsysFSdMuQhBH7ARJhHucupoTx4zrtlzgrAovrDoeRihTTuZw5c4hKwN8IkZvm/VUwTq+q8361GA//GwLi9mu8zxfcTdA9dizMkG6lnaRyidc1XWlYbUEdRItN9bE=;
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  look: CLOSEST_PLAYER
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines:
+  - '&#88ff7c🔔 &f| &#88ff7c&lᴄʟᴀɪᴍ ʙʟᴏᴄᴋꜱ &f| &#88ff7c🔔'
+  - '&#cdcdcd(/claimblocks)'
+  - '&fʙᴜʏ &#88ff7cʙʟᴏᴄᴋꜱ &fᴛᴏ &#88ff7cᴄʟᴀɪᴍ &fʏᴏᴜʀ ᴢᴏɴᴇꜱ'
+  - ''
+  - '&#88ff7c↓ ᴄʟɪᴄᴋ ʜᴇʀᴇ ↓'
+actions:
+- lol.pyr.znpcsplus.interaction.playerchat.PlayerChatAction;L2NsYWltYmxvY2tz;0;ANY_CLICK;0

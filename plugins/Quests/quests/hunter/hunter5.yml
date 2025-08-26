@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 350
+    mob: ZOMBIE
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter #5"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 400 Zombies "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 75,268.82 ⛃ "
+    - " &#9CDBA6 • 40 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/400 Zombies hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 75,268.82"
+  - "xp give {player} 40l"
+
+placeholders:
+  description: "&7Hunt 400 Zombies."
+  progress: " &8- &f{quest:progress}&7/400 Zombies hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/400 Zombies hunted"
+
+options:
+  category: "hunter"
+  requires:
+    - "hunter4"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 5

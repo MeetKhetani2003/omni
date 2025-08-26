@@ -1,0 +1,41 @@
+tasks:
+  quest:
+    type: "playerkilling"
+    amount: 200
+display:
+  name: "&4📖 &f| &cKiller #4"
+  lore-normal:
+    - ""
+    - " &4📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &c • &7Kill 200 players "
+    - ""
+    - " &4🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &c • 51,612.90 ⛃ "
+    - " &c • 30 EXP "
+  lore-started:
+    - ""
+    - " &4📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &c • &a{quest:progress}&7/200 players killed"
+  type: "NETHERITE_SWORD"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 10000"
+  - "xp give {player} 30l"
+  
+placeholders:
+  description: "&7Kill 200 players."
+  progress: " &8- &f{quest:progress}&7/200 players killed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/200 players killed"
+
+options:
+  category: "killer"
+  requires:
+    - "killer3"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 4

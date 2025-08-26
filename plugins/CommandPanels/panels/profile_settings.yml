@@ -1,0 +1,158 @@
+panels:
+  profile_settings:
+    perm: default
+    rows: 3
+    title: '&0☀ | ʏᴏᴜʀ ꜱᴇᴛᴛɪɴɢꜱ'
+    empty: BLACK_STAINED_GLASS_PANE
+    commands: 
+    - settings
+    item:
+      '11': #DISABLED
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNDYwMGFjZTUwNjk1YzdjOWJjZjA5ZTQyYWZkOWY1M2M5ZTIwZGFhMTUyNGM5NWRiNDE5N2RkMzExNjQxMiJ9fX0=
+        stack: 1
+        name: '&e✉ | ᴘʀɪᴠᴀᴛᴇ ᴍᴇꜱꜱᴀɢᴇꜱ'
+        lore:
+        - '&7'
+        - '&7 Toggles whether receiving '
+        - '&7  all private messages.'
+        - '&7 '
+        - '&e • &fStatus: &cDisabled 🔒' 
+        - '&7 '
+        commands:
+        - 'sound= ENTITY_ARROW_HIT_PLAYER'
+        - 'sudo= msgtoggle'
+        has0: #ENABLED
+          value0: '%essentials_msg_ignore%' 
+          compare0: 'no'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNThlOTMyNWRkMTkyODlhMTE0MDFhZDg0NDk1MGJjMzE5YzNlM2NiMGU1MDM0ZDJhNWNjZmIyZDUwOTlmZjZlMSJ9fX0=
+          name: '&e✉ | ᴘʀɪᴠᴀᴛᴇ ᴍᴇꜱꜱᴀɢᴇꜱ'
+          lore:
+          - '&7'
+          - '&7 Toggles whether receiving '
+          - '&7  all private messages.'
+          - '&7 '
+          - '&e • &fStatus: &aEnabled 🔓' 
+          - '&7 '
+          commands:
+          - 'sound= ENTITY_ARROW_HIT_PLAYER'
+          - 'sudo= msgtoggle'
+
+      '12': #DISABLE
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNDYwMGFjZTUwNjk1YzdjOWJjZjA5ZTQyYWZkOWY1M2M5ZTIwZGFhMTUyNGM5NWRiNDE5N2RkMzExNjQxMiJ9fX0=
+        stack: 1
+        name: '&6⛃ | ᴍᴏɴᴇʏ ᴘᴀʏᴍᴇɴᴛꜱ'
+        lore:
+        - '&7'
+        - '&7 Toggles whether you '
+        - '&7 are accepting payments.'
+        - ''
+        - '&6 • &fStatus: &cDisabled 🔒'
+        - ''
+        commands:
+        - 'sound= ENTITY_ARROW_HIT_PLAYER'
+        - 'sudo= paytoggle'
+        has0: #ENABLE
+          value0: '%essentials_is_pay_enabled%' 
+          compare0: 'yes'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNThlOTMyNWRkMTkyODlhMTE0MDFhZDg0NDk1MGJjMzE5YzNlM2NiMGU1MDM0ZDJhNWNjZmIyZDUwOTlmZjZlMSJ9fX0=
+          name: '&6⛃ | ᴍᴏɴᴇʏ ᴘᴀʏᴍᴇɴᴛꜱ'
+          lore:
+          - '&7'
+          - '&7 Toggles whether you '
+          - '&7 are accepting payments.'
+          - ''
+          - '&6 • &fStatus: &aEnabled 🔓'
+          - ''
+          commands:
+          - 'sound= ENTITY_ARROW_HIT_PLAYER'
+          - 'sudo= paytoggle'
+
+      '13': #DISABLE
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNDYwMGFjZTUwNjk1YzdjOWJjZjA5ZTQyYWZkOWY1M2M5ZTIwZGFhMTUyNGM5NWRiNDE5N2RkMzExNjQxMiJ9fX0=
+        stack: 1
+        name: '&b✈ | ᴛᴇʟᴇᴘᴏʀᴛ ʀᴇǫᴜᴇꜱᴛꜱ'
+        lore:
+        - '&7'
+        - '&7 Enable or disable all '
+        - '&7 forms of teleportation. '
+        - ''
+        - '&b • &fStatus: &cDisabled 🔒'
+        - ''
+        commands:
+        - 'sound= ENTITY_ARROW_HIT_PLAYER'
+        - 'sudo= tptoggle'
+        has0: #ENABLE
+          value0: '%essentials_is_teleport_enabled%' 
+          compare0: 'yes'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNThlOTMyNWRkMTkyODlhMTE0MDFhZDg0NDk1MGJjMzE5YzNlM2NiMGU1MDM0ZDJhNWNjZmIyZDUwOTlmZjZlMSJ9fX0=
+          name: '&b✈ | ᴛᴇʟᴇᴘᴏʀᴛ ʀᴇǫᴜᴇꜱᴛꜱ'
+          lore:
+          - '&7'
+          - '&7 Enable or disable all '
+          - '&7 forms of teleportation. '
+          - ''
+          - '&b • &fStatus: &aEnabled 🔓'
+          - ''
+          commands:
+          - 'sound= ENTITY_ARROW_HIT_PLAYER'
+          - 'sudo= tptoggle'
+
+      '14': #DISABLE
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNDYwMGFjZTUwNjk1YzdjOWJjZjA5ZTQyYWZkOWY1M2M5ZTIwZGFhMTUyNGM5NWRiNDE5N2RkMzExNjQxMiJ9fX0=
+        stack: 1
+        name: '&d☻ | ᴘʀᴏꜰɪʟᴇ ᴘʀɪᴠᴀᴄʏ'
+        lore:
+        - ''
+        - '&7 Enable or disable your profile '
+        - '&7      so other cannot view it. '
+        - ''
+        - '&d • &fStatus: &cDisabled 🔒'
+        - ''
+        commands:
+        - 'sound= ENTITY_ARROW_HIT_PLAYER'
+        - 'sudo= betterprofiles toggle profile'
+        has0: #ENABLE
+          value0: '%betterprofiles_profile_blocked_status%' 
+          compare0: 'false'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNThlOTMyNWRkMTkyODlhMTE0MDFhZDg0NDk1MGJjMzE5YzNlM2NiMGU1MDM0ZDJhNWNjZmIyZDUwOTlmZjZlMSJ9fX0=
+          name: '&d☻ | ᴘʀᴏꜰɪʟᴇ ᴘʀɪᴠᴀᴄʏ'
+          lore:
+          - ''
+          - '&7 Enable or disable your profile '
+          - '&7      so other cannot view it. '
+          - ''
+          - '&d • &fStatus: &aEnabled 🔓'
+          - ''
+          commands:
+          - 'sound= ENTITY_ARROW_HIT_PLAYER'
+          - 'sudo= betterprofiles toggle profile'
+
+      '15': #DISABLE
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWMxNDYwMGFjZTUwNjk1YzdjOWJjZjA5ZTQyYWZkOWY1M2M5ZTIwZGFhMTUyNGM5NWRiNDE5N2RkMzExNjQxMiJ9fX0=
+        stack: 1
+        name: '#7F9EFF♨ | ᴘʀᴏꜰɪʟᴇ ᴠɪᴇᴡ'
+        lore:
+        - ''
+        - '&7 Enable or disable your ability '
+        - '&7   to view others profiles. '
+        - ''
+        - '#7F9EFF • &fStatus: &cDisabled 🔒'
+        - ''
+        commands:
+        - 'sound= ENTITY_ARROW_HIT_PLAYER'
+        - 'sudo= betterprofiles toggle viewer'
+        has0: #ENABLE
+          value0: '%betterprofiles_profiles_blocked_status%' 
+          compare0: 'false'
+          material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNThlOTMyNWRkMTkyODlhMTE0MDFhZDg0NDk1MGJjMzE5YzNlM2NiMGU1MDM0ZDJhNWNjZmIyZDUwOTlmZjZlMSJ9fX0=
+          name: '#7F9EFF♨ | ᴘʀᴏꜰɪʟᴇ ᴠɪᴇᴡ'
+          lore:
+          - ''
+          - '&7 Enable or disable your ability '
+          - '&7   to view others profiles. '
+          - ''
+          - '#7F9EFF • &fStatus: &aEnabled 🔓'
+          - ''
+          commands:
+          - 'sound= ENTITY_ARROW_HIT_PLAYER'
+          - 'sudo= betterprofiles toggle viewer'

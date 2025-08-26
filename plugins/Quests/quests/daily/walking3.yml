@@ -1,0 +1,41 @@
+tasks:
+  mision:
+    type: "walking"
+    distance: 10000
+    worlds: 
+     - "world_the_end"
+
+display:
+  name: "&2📖 &f| &aWalker of the end"
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Walk 10000 blocks in the end. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a2,000 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{mision:progress}&7/10000 blocks walked"
+  type: "DIAMOND_BOOTS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+
+rewards:
+  - "eco give {player} 2000"
+
+placeholders:
+  description: "&7Walk 10000 blocks in the end."
+  progress: " &8- &f{mision:progress}&7/10000 blocks walked"
+
+progress-placeholders:
+  '*': "&f{mision:progress}&7/10000 blocks walked"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 3

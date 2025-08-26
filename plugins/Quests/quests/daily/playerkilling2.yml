@@ -1,0 +1,38 @@
+tasks:
+  quest:
+    type: "playerkilling"
+    amount: 15
+display:
+  name: "&2📖 &f| &aKiller #2 "
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Kill 15 players "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a6,000 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{quest:progress}&7/15 players killed"
+  type: "IRON_SWORD"
+  itemflags:
+   - "HIDE_ATTRIBUTES"
+
+rewards:
+  - "eco give {player} 6000"
+
+placeholders:
+  description: "&7Kill 15 players"
+  progress: " &8- &f{quest:progress}&7/15 players killed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/15 players killed"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 29

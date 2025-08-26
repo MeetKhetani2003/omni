@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "fishing"
+    amount: 850
+    item: TROPICAL_FISH
+display:
+  name: "&#FF4646📖 &f| &#FF8585Fisherman #29"
+  lore-normal:
+    - ""
+    - " &#FF4646📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FF8585 • &7Catch 850 Tropical fish "
+    - ""
+    - " &#FF4646🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FF8585 • 249,462.37 ⛃ "
+    - " &#FF8585 • 45 EXP "
+  lore-started:
+    - ""
+    - " &#FF4646📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FF8585 • &a{quest:progress}&7/850 Tropical fish caught"
+  type: "fishing_rod"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 249,462.37"
+  - "xp give {player} 45l"
+
+placeholders:
+  description: "&7Catch 850 Tropical fish."
+  progress: " &8- &f{quest:progress}&7/850 Tropical fish caught"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/850 Tropical fish caught"
+
+options:
+  category: "fisherman"
+  requires:
+    - "fisherman28"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 29

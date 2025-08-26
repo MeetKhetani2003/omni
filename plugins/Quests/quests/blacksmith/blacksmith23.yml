@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "smithing"
+    amount: 250
+    mode: transform
+display:
+  name: "&#CAD315📖 &f| &#E4E978Blacksmith #23"
+  lore-normal:
+    - ""
+    - " &#CAD315📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#E4E978 • &7Upgrade 250 items using smithing table"
+    - ""
+    - " &#CAD315🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#E4E978 • 98,924.73 ⛃ "
+    - " &#E4E978 • 15 EXP "
+  lore-started:
+    - ""
+    - " &#CAD315📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#E4E978 • &a{quest:progress}&7/250 upgraded items"
+  type: "SMITHING_TABLE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 98,924.73"
+  - "xp give {player} 15l"
+
+placeholders:
+  description: "&7Upgrade 250 items using smithing table."
+  progress: " &8- &f{quest:progress}&7/250 upgraded items"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/250 upgraded items"
+
+options:
+  category: "blacksmith"
+  requires:
+    - "blacksmith22"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 23

@@ -1,0 +1,41 @@
+Events:
+  player_cmd_badges: # CONDITIONALS TO OPEN THE BADGES MENU - /badges
+    type: player_command
+    conditions:
+    - "%main_command% equals /badges"
+    - "%args_length% == 1 and %arg_1% == %player_name% execute default"
+    - "%args_length% == 1 and %parseother_{arg_1}_{player_online}% == no execute error"
+    - "%args_length% == 1 and %parseother_{arg_1}_{player_online}% == yes execute opencp"
+    actions:
+      default: #
+      - "cp_open: badges"
+      opencp: #
+      #- "player_send_chat: /opencp %arg_1%"
+      - "cp_open: badges_other [placeholders= chosenPlayer: %arg_1%]"
+      error: #
+      - "cancel_event: true"
+      - "message: &f #f63130The player must be online"
+
+
+  player_cmd_store: #  - /store
+    type: player_command
+    conditions:
+    - "%main_command% equals /store" 
+    actions:
+      default: # args needed
+      - "message: &f"
+      - "message: #FABC3F&lꜱᴛᴏʀᴇ &f• &estore.myserver"
+      - "message: &f"
+
+  player_cmd_discord: # - /discord
+    type: player_command
+    conditions:
+    - "%main_command% equals /discord" 
+    actions:
+      default: # args needed
+      - "message: &f"
+      - "message: #77E4C8&lᴅɪꜱᴄᴏʀᴅ &f• &bhttps://discord.com/invite/qQqSMTe2jD"
+      - "message: &f"
+
+
+

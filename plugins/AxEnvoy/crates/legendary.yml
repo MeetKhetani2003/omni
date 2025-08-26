@@ -1,0 +1,72 @@
+#Cooldown in seconds until a player can collect a new crateType of this type
+#THIS OVERRIDES THE SAME SETTING IN THE ENVOY'S CATEGORY! If you do NOT want to override it, remove it from here
+collect-cooldown: 10
+broadcast-collect: true
+
+display-name: <#39e5ed>⚛ Legendary
+block: diamond_block
+
+required-interactions:
+  amount: 1
+  #In ticks. 1 second is 20 ticks! Set to 0 to disable!
+  cooldown: 0
+
+firework:
+  enabled: true
+  #ff0000
+  color: '#39e5ed'
+  type: ball
+
+falling-block:
+  enabled: false
+  height: 10
+  block: end_rod
+  speed: -1
+
+flare:
+  enabled: true
+  #In ticks, 20 ticks is 1 second
+  every: 200
+  firework:
+    #ff0000
+    color: '#39e5ed'
+    type: ball
+
+rewards:
+- chance: 35.0
+  commands:
+  - eco give %player% 45000
+- chance: 40.0
+  commands:
+  - eco give %player% 30000
+- chance: 50.0
+  commands:
+  - eco give %player% 20000
+- chance: 50.0
+  commands:
+  - eenchants raritybook very_rare -1 %player%
+- chance: 50.0
+  commands:
+  - give %player% elytra 1
+- chance: 50.0
+  commands:
+  - give %player% notchapple 15
+- chance: 40.0
+  commands:
+  - mm i give %player% heart_rod_2 1
+- chance: 50.0
+  commands:
+  - mm i give %player% speed_rod_2 1
+- chance: 50.0
+  commands:
+  - mm i give %player% lucky_rod 1
+- chance: 20.0
+  commands:
+  - ps give 256 %player% 1
+hologram:
+  height: 2.0
+  enabled: true
+  lines:
+  - '&eEnvoy!'
+  - '&f•Rarity: <#39e5ed>⚛ Legendary'
+reward-amount: 1

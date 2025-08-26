@@ -1,0 +1,37 @@
+tasks:
+  farming:
+    type: "farming"
+    amount: 64
+    block: WHEAT
+display:
+  name: "&2📖 &f| &aFarmer "
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Crop 64 wheats. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a2000 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{farming:progress}&7/64 wheat harvested"
+  type: "WHEAT"
+
+rewards:
+  - "eco give {player} 2000"
+
+placeholders:
+  description: "&7Crop 64 wheats."
+  progress: " &8- &f{farming:progress}&7/64 wheat harvested"
+
+progress-placeholders:
+  '*': "&f{farming:progress}&7/64 wheat harvested"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 13

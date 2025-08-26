@@ -1,0 +1,44 @@
+uuid: 9b50156a-a4b6-324d-b97a-b156a9107d90
+skills:
+  auraskills/foraging:
+    level: 0
+    xp: 385.6000000000026
+  auraskills/defense:
+    level: 0
+    xp: 2297.3952643871307
+  auraskills/agility:
+    level: 1
+    xp: 5305.873400000008
+  auraskills/alchemy:
+    level: 0
+    xp: 2030.0
+  auraskills/fishing:
+    level: 0
+    xp: 0.0
+  auraskills/enchanting:
+    level: 0
+    xp: 0.0
+  auraskills/farming:
+    level: 0
+    xp: 209.0
+  auraskills/archery:
+    level: 0
+    xp: 100.0
+  auraskills/excavation:
+    level: 0
+    xp: 109.60000000000016
+  auraskills/fighting:
+    level: 0
+    xp: 1229.0
+  auraskills/mining:
+    level: 0
+    xp: 4256.999999999997
+mana: 22.0
+action_bar:
+  idle: true
+logs:
+  anti_afk:
+  - time: 1754899874666
+    message: '§cHellxBooi failed anti-AFK check DAMAGE_B §7(Count: 20)'
+    coords: -4947,72,-3621
+    world: world

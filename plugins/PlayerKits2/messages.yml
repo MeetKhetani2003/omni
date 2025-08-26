@@ -1,0 +1,47 @@
+prefix: '#55AD9B&lᴋɪᴛꜱ &f• #95D2B3'
+kitDoesNotExists: '#ff2e2eThe kit &f%kit% #ff2e2edoesn''t exists.'
+kitNoPermissions: '#ff2e2eYou don''t have permissions to claim this kit.'
+noSpaceError: '#ff2e2eYou don''t have enough space in your inventory.'
+commandReload: '#95D2B3Config Reloaded.'
+commandGiveError: '#ff2e2eYou need to use: &7/kit give <kit> <player>'
+commandGiveError2: '#ff2e2eThere was an error giving the kit: &7%error%'
+commandGiveCorrect: '#95D2B3Kit &7%kit% #95D2B3given to &e%player%#95D2B3!'
+commandClaimError: '#ff2e2eYou need to use: &7/kit claim <kit>'
+commandCreateError: '#ff2e2eYou need to use: &7/kit create <name> (optional)original/configurable'
+commandDeleteError: '#ff2e2eYou need to use: &7/kit delete <name>'
+commandResetError: '#ff2e2eYou need to use: &7/kit reset <kit> <player>'
+commandEditError: '#ff2e2eYou need to use: &7/kit edit <kit>'
+commandPreviewError: '#ff2e2eYou need to use: &7/kit preview <kit>'
+commandOpenError: '#ff2e2eYou need to use: &7/kit open <inventory> <player>'
+commandDoesNotExists: '#ff2e2eThat command doesn''t exists.'
+playerNotOnline: '#ff2e2ePlayer &f%player% #ff2e2eis not online.'
+oneTimeError: '#ff2e2eYou can''t claim this kit again.'
+cooldownError: '#ff2e2eYou need to wait &7%time% #ff2e2eto claim this kit again.'
+kitReceived: '#95D2B3Kit &7%kit% #95D2B3received.'
+kitAlreadyExists: '#ff2e2eThe kit &7%kit% #ff2e2ealready exists on the config.'
+inventoryEmpty: '#ff2e2eYou need at least 1 item on your inventory to create a kit.'
+kitCreated: '#95D2B3Kit &7%kit% #95D2B3created correctly.'
+kitNotAddedToInventory: '&eIt was not possible to automatically add the kit to the
+  inventory. There is no more space left.'
+kitAddedToInventory: '&eKit item added to the &7%inventory% &edefault inventory on
+  slot &7%slot%&e!'
+noPermissions: '#ff2e2eYou don''t have permissions for that.'
+kitDeleted: '#95D2B3Kit &7%kit% #95D2B3deleted correctly.'
+playerDataNotFound: '#ff2e2eNo data found for player &7%player%#ff2e2e.'
+kitResetCorrect: '#95D2B3Kit &7%kit% #95D2B3reset for &7%player%#95D2B3!'
+cantPreviewError: '#ff2e2eYou can''t preview this kit.'
+requirementsMessageStatusSymbolTrue: '#95D2B3&l✔'
+requirementsMessageStatusSymbolFalse: '#ff2e2e&l✖'
+requirementsError: '#ff2e2eYou dont''t have the necessary requirements to buy this!'
+seconds: s
+minutes: m
+hours: h
+days: d
+cooldownPlaceholderReady: '#95D2B3&lReady!'
+pluginCriticalErrors: '#ff2e2eThe plugin has detected some errors. Check them using
+  &7/kit verify'
+kitPreviewDisabled: '#ff2e2eKit preview is disabled.'
+inventoryNotExists: '#ff2e2eThat inventory doesn''t exists.'
+kitResetCorrectAll: '&aKit &7%kit% &areset for &7all players&a!'
+
+

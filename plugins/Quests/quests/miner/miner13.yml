@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 5000
+    block: DEEPSLATE
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #13"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 5,000 deepslate "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 83,870.97 ⛃ "
+    - " &#FFEEA9 • 20 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/5,000 deepslate mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 83,870.97"
+  - "xp give {player} 20l"
+
+placeholders:
+  description: "&7Mine 5000 deepslate."
+  progress: " &8- &f{quest:progress}&7/5,000 deepslate mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/5,000 deepslate mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner12"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 13

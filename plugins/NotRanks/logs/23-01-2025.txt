@@ -1,0 +1,14 @@
+[23-01-2025 13:55:08] Plugin Loaded!
+[23-01-2025 13:55:08] Plugin disabling.
+[23-01-2025 14:06:56] Plugin Loaded!
+[23-01-2025 16:40:20] Plugin Loaded!
+[23-01-2025 16:40:20] notfifteen completed requirement '%player_level% >= 5' for &e⭐ ʟᴇᴠᴇʟ 1.
+[23-01-2025 16:40:20] notfifteen ranked up to &e⭐ ʟᴇᴠᴇʟ 1.
+[23-01-2025 16:40:20] notfifteen completed requirement '%player_level% >= 5' for &e⭐ ʟᴇᴠᴇʟ 1.
+[23-01-2025 16:40:20] notfifteen completed requirement '%vault_eco_balance_fixed% >= 100000' for &e⭐ ʟᴇᴠᴇʟ 1.
+[23-01-2025 16:40:20] notfifteen ranked up to &e⭐ ʟᴇᴠᴇʟ 1.
+[23-01-2025 16:40:20] notfifteen completed requirement '%player_level% >= 10' for &e⭐ ʟᴇᴠᴇʟ 2.
+[23-01-2025 16:40:20] notfifteen ranked up to &e⭐ ʟᴇᴠᴇʟ 2.
+[23-01-2025 16:40:20] notfifteen ranked up to &e⭐ ʟᴇᴠᴇʟ 3.
+[23-01-2025 16:40:20] notfifteen ranked up to &e⭐ ʟᴇᴠᴇʟ 4.
+[23-01-2025 16:40:20] Plugin disabling.

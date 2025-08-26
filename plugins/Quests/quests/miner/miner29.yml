@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 10000
+    block: PURPUR_BLOCK
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #29"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 10,000 Purpur block "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 187,096.77 ⛃ "
+    - " &#FFEEA9 • 30 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/10,000 Purpur block mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 187,096.77"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Mine 10,000 Purpur block."
+  progress: " &8- &f{quest:progress}&7/10,000 Purpur block mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/10,000 Purpur block mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner28"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 29

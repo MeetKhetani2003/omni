@@ -1,0 +1,211 @@
+messages:
+  prefix:
+    message: '&8(&6zKoth&8) '
+  teleport:
+    move:
+      message: '&cYou must not move!'
+    message:
+      message: '&7Teleportation in &3%second% &7seconds!'
+    error:
+      message: '&cYou already have a teleportation in progress!'
+    success:
+      message: '&7Teleportation done!'
+  inventory:
+    clone:
+      'null':
+        message: '&cThe inventory clone is null!'
+    open:
+      error:
+        message: '&cAn error occurred with the opening of the inventory &6%id%&c.'
+  time:
+    day:
+      message: '%02d %day% %02d %hour% %02d %minute% %02d %second%'
+    hour:
+      message: '%02d %hour% %02d minute(s) %02d %second%'
+    minute:
+      message: '%02d %minute% %02d %second%'
+    second:
+      message: '%02d %second%'
+  format:
+    second:
+      message: second
+    seconds:
+      message: seconds
+    minute:
+      message: minute
+    minutes:
+      message: minutes
+    hour:
+      message: hour
+    hours:
+      message: hours
+    day:
+      message: d
+    days:
+      message: days
+  command:
+    syntaxe:
+      error:
+        message: '&cYou must execute the command like this&7: &a%syntax%'
+      help:
+        message: '&f%syntax% &7» &7%description%'
+    'no':
+      permission:
+        message: '&cYou do not have permission to run this command.'
+      console:
+        message: '&cOnly one player can execute this command.'
+      arg:
+        message: '&cImpossible to find the command with its arguments.'
+    create:
+      message: '&7You have just added the command &8"&f%command%&8"'
+  reload:
+    message: '&aYou have just reloaded the configuration files.'
+  description:
+    reload:
+      message: Reload configuration files
+    now:
+      message: Spawn a koth without cooldown
+    spawn:
+      message: Spawn a koth with cooldown
+    loot:
+      message: Change loot for a koth
+    delete:
+      message: Delete a koth
+    version:
+      message: Show plugin version
+    stop:
+      message: Stop a koth
+    move:
+      message: Move a koth
+    axe:
+      message: Getting the selection axe
+    create:
+      message: Create new koth
+    list:
+      message: Get koth list
+  axe:
+    receive:
+      message: '&7You have just received the axe for zone selection.'
+    name:
+      message: '&6✤ &7zKoth axe &6✤'
+    description:
+      messages:
+      - '&8&m-+------------------------------+-'
+      - ''
+      - ''
+      - '&f&l» &7Allows you to select a zone to create a koth'
+      - ' &7&oYou must select an area with the right click'
+      - ' &7&oand left then do the command &b/koth create &8<&aname&8>'
+      - ''
+      - '&8&m-+------------------------------+-'
+    pos1:
+      message: '&7You have just put the first position in &f%world%&7, &f%x%&7, &f%y%&7,
+        &f%z%&7.'
+    pos2:
+      message: '&7You have just put the second position in &f%world%&7, &f%x%&7, &f%y%&7,
+        &f%z%&7.'
+    error:
+      message: '&cYour selection is invalid, you must have at least 2 blocks of height.'
+    valid:
+      message: '&aYour selection is valid, you can create a koth with the command
+        &f/koth create <name>&a.'
+  create:
+    success:
+      message: '&7You just created the koth &f%name%&7.'
+    error:
+      selection:
+        message: '&cYou must select a zone with the command &b/zkoth axe&c.'
+      size:
+        message: '&cYour selection is invalid, you must have at least 2 blocks of
+          height.'
+  already:
+    exist:
+      message: '&cThe koth &f%name% &calready exists.'
+  koth:
+    size:
+      message: '&cYour koth is too small, you can''t create one that small. Then you
+        will come on discord for support when the problem comes from you.'
+  doesnt:
+    exist:
+      message: '&cThe koth &f%name% &cdoesnt exists.'
+  event:
+    start:
+      type: CENTER
+      messages:
+      - '&8&m-+------------------------------+-'
+      - ''
+      - '&fThe koth &b%name% &fhas just appeared!'
+      - '&fCoordinate&8: &7%centerX%, %centerY%, %centerZ%.'
+      - ''
+      - '&8&m-+------------------------------+-'
+    win:
+      type: CENTER
+      messages:
+      - '&8&m-+------------------------------+-'
+      - ''
+      - '&d%playerName% &fof faction &7%teamName% &fhas just captured'
+      - '&fthe koth, and &nwins&f the event!'
+      - ''
+      - '&8&m-+------------------------------+-'
+    cooldown:
+      type: CENTER
+      messages:
+      - '&8&m-+------------------------------+-'
+      - ''
+      - '&fThe koth &n%name%&f will appear in &d%spawnFormat%'
+      - '&fCoordinate&8: &7%centerX%, %centerY%, %centerZ%.'
+      - ''
+      - '&8&m-+------------------------------+-'
+    stop:
+      type: CENTER
+      messages:
+      - '&8&m-+------------------------------+-'
+      - ''
+      - '&fkoth &n%name%&f has just been stopped.'
+      - ''
+      - '&8&m-+------------------------------+-'
+    facion:
+      message: No faction
+    player:
+      message: Person
+    disable:
+      message: '&cThe event is not enable.'
+    catch:
+      type: ACTION
+      message: '&d%playerName% &fjust started capturing the koth &n%name%&f. &8(&7%centerX%,
+        %centerY%, %centerZ%&8)'
+    loose:
+      type: ACTION
+      message: '&d%playerName% &fjust loose koth &n%name%&f. &8(&7%centerX%, %centerY%,
+        %centerZ%&8)'
+    timer:
+      type: ACTION
+      message: '&fAnother &b%captureFormat% &fbefore &d%playerName% &fwins the koth
+        &n%name%&e. &8(&7%centerX%, %centerY%, %centerZ%&8)'
+    everyseconds:
+      type: ACTION
+      message: '&d%playerName% &7- &8[&f%classicProgress%&8] &7- &b%classicPercent%&f%'
+  spawn:
+    error:
+      message: '&cImpossible to spawn the koth, positions is wrong. You have to do
+        &b/zkoth move &8<&aname&8>&c.'
+    cooldown:
+      message: '&cThe countdown to the appearance of the koth is already underway'
+    already:
+      message: '&cThe koth is running.'
+  move:
+    success:
+      message: '&7You have just moved the koth &f%name%&7.'
+  list:
+    console:
+      message: '&fKoths&8: &f%koth%'
+    player:
+      message: '&fKoths&8: &8(&7Use your mouse)'
+    empty:
+      message: '&fKoths&8: &cempty'
+  delete:
+    success:
+      message: '&7You just deleted the koth &f%name%&7.'
+  loot:
+    change:
+      message: '&aYou have just modified the loots of the koth &2%name%&a.'

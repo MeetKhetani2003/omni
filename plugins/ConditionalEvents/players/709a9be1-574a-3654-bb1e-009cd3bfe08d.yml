@@ -1,0 +1,5 @@
+name: Mikan_jOKDCh5TNt
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

@@ -1,0 +1,69 @@
+Shadow_teleport:
+  Skills:
+  - teleport @target
+  - message{m="<mob.name> &f> &eHahaha, I'm near you"} @target
+  - damage{a=10;ignorearmor=true} @target
+Shadow_attack:
+  Cooldown: 20
+  Conditions:
+  - targetwithin{d=25}
+  Skills:
+  - damage{a=8;ignorearmor=true} @PlayersInRadius{r=5}
+  - message{m="<mob.name> &f> &eHit you"} @PlayersInRadius{r=5}
+  - potion{type=WITHER;d=100;l=1} @PlayersInRadius{r=5}
+Shadow_blindness:
+  Conditions:
+  - targetwithin{d=8}
+  Skills:
+  - effect:particles{particle=sonic_boom;amount=200;hS=1;vS=1;speed=10} @self
+  - message{m="<mob.name> &f> &eblinded you!"} @PlayersInRadius{r=8}
+  - potion{type=BLINDNESS;d=400;l=1} @PlayersInRadius{r=8}
+
+
+
+#Lava
+
+Lava_attack:
+  Cooldown: 20
+  Skills:
+  - potion{type=FIRE_RESISTANCE;d=999;l=1;hasParticles=false} @Self
+  - delay 10
+  - teleport @target
+  - damage{a=12;ignorearmor=true} @target
+  - effect:particles{particle=lava;amount=100;hS=1;vS=1;speed=10} @target
+  - ignite{ticks=100} @target
+  
+Lava_death:
+  Skills:
+  - fakelightning{repeat=3;repeatInterval=1} @PlayersInRadius{r=8}
+  - damage{a=13;ignorearmor=true} @PlayersInRadius{r=8}
+  - effect:particles{particle=lava;amount=100;hS=1;vS=1;speed=10} @PlayersInRadius{r=8}
+  - ignite{ticks=100} @PlayersInRadius{r=8}
+
+
+
+#Ice
+Ice_attack:
+  Cooldown: 20
+  Skills:
+  - potion{type=SLOWNESS;d=400;l=1;hasParticles=false} @PlayersInRadius{r=8}
+  - effect:particles{particle=item_snowball;amount=100;hS=1;vS=1;speed=10} @PlayersInRadius{r=8}
+  - damage{a=10;ignorearmor=true} @PlayersInRadius{r=8}
+
+Ice_knock:
+  Conditions:
+  - targetwithin{d=10}
+  Skills:
+  - throw{velocity=15;velocityY=15} @PIR{r=10}
+  - damage{a=12;i=false} @PIR{r=10}
+  - effect:sound{s=entity.generic.explode;v=2;p=0.5} @Self
+  - effect:sound{s=entity.generic.explode;v=2;p=1;repeat=5;repeatInterval=2} @Self
+  - effect:particlering{p=item_snowball;a=40;vs=0.5;hs=0.5;s=0;y=0.3;points=20;radius=1} @Self
+  - delay 2
+  - effect:particlering{p=item_snowball;a=40;vs=0.5;hs=0.5;s=0;y=0.3;points=20;radius=3} @Self
+  - delay 2
+  - effect:particlering{p=item_snowball;a=40;vs=0.5;hs=0.5;s=0;y=0.3;points=20;radius=5} @Self
+  - delay 2 
+  - effect:particlering{p=item_snowball;a=40;vs=0.5;hs=0.5;s=0;y=0.3;points=20;radius=7} @Self
+
+

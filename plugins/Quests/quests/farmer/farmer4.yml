@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "farming"
+    amount: 350
+    block: POTATOES
+display:
+  name: "&#C58940📖 &f| &#E5BA73Farmer #4"
+  lore-normal:
+    - ""
+    - " &#C58940📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#E5BA73 • &7Crop 350 Potatoes "
+    - ""
+    - " &#C58940🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#E5BA73 • 30,107.53 ⛃ "
+    - " &#E5BA73 • 20 EXP "
+  lore-started:
+    - ""
+    - " &#C58940📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#E5BA73 • &a{quest:progress}&7/350 Potatoes harvested"
+  type: "GOLDEN_HOE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 30,107.53"
+  - "xp give {player} 20l"
+
+placeholders:
+  description: "&7Crop 350 Potatoes."
+  progress: " &8- &f{quest:progress}&7/350 Potatoes harvested"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/350 Potatoes harvested"
+
+options:
+  category: "farmer"
+  requires:
+    - "farmer3"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 4

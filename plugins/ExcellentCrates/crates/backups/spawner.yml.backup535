@@ -1,0 +1,406 @@
+Name: '#FE11EE&lꜱ#FD1CEF&lᴘ#FB27F0&lᴀ#FA33F2&lᴡ#F93EF3&lɴ#F749F4&lᴇ#F654F5&lʀ #F36AF7&lᴄ#F276F9&lʀ#F181FA&lᴀ#EF8CFB&lᴛ#EE97FC&lᴇ &d🎁'
+Preview_Config: default
+Permission_Required: false
+Opening:
+  Cooldown: 0
+Key:
+  # Sets whether or not keys are required to open this crate.
+  Required: true
+  Ids:
+  - spawner
+Block:
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: true
+    Template: default
+    Y_Offset: 0.0
+  Effect:
+    Model: HELIX
+    Particle:
+      Name: 'null'
+  Positions:
+  - 103,83,119,Spawn
+  - 28,13,-18,Spawn
+Milestones:
+  Repeatable: false
+Rewards:
+  List:
+    ✘_bad_luck_✘:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    pillager_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&ePillager &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400gs39dhm62pr5e800k007chkn6s3cc5sgg0049pgmqp80q9ti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh2a1kmor31ctin48125gh6uoj6elpm6obkcli24ej6c5m76p9c49kn8obcd5hi4ej6c5m76p9c49qmsp35e9m6irj5cgh3kpj1dhpmab12edq74qbbclq6gsjfeljmg8hqcpgmosr55gh66rrcdtp24eh2f5imor3fesh2o8j2dtm688hqcpgmosr5fkm7m8jkcls788hq49dul75hs6q9hodkg3gr98e9mjgr91uag1ei4b12d5q62r39cch3kpj1dhpmab12cdnmorri48t24prfdhi24vatfk00k00e89m6uorb8ln78qbkf5a62po80044arjkd5q7iib400470qbcdhgmepbi1800ikrgc5rmsh31ehggk006cln78qbkf44000j9cg014rb9dpim6sj1cpq3ks39dhm62pr5e80002g0152mst39ehsl8ob710004qb40096qqbeclhn4ob6egt70qbcdhgmepbi004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400gs39dhm62pr5e800k007chkn6s3cc5sgg0049pgmqp80q9ti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh2a1kmor31ctin48125gh6uoj6elpm6obkcli24ej6c5m76p9c49kn8obcd5hi4ej6c5m76p9c49qmsp35e9m6irj5cgh3kpj1dhpmab12edq74qbbclq6gsjfeljmg8hqcpgmosr55gh66rrcdtp24eh2f5imor3fesh2o8j2dtm688hqcpgmosr5fkm7m8jkcls788hq49dul75hs6q9hodkg3gr98e9mjgr91uag1ei4b12d5q62r39cch3kpj1dhpmab12cdnmorri48t24prfdhi24vatfk00k00e89m6uorb8ln78qbkf5a62poa007l6s31etn50rrkcln78qb1dhpg02g0159n0obndp262t311800cpbeehkn8u880016ip0029mmirj5cdp62pjk79o6ir3cc5jmasg0005002a5dpq6it3pahgme20009km800idlkmspb3e9gmct1qe1kmor31ctin40080016ip001dmmuoivedo62treclp0g0088ln78qbkf54m8008e1kmor31ctin40000400agrfeln78080
+      Ignored_For_Permissions: []
+    zombified_piglin_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&eZombified Piglin &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf4010ujfdlh6ipj9cli5us39ctm6irg01800ep39edo6oobp10008jj1dlig1mjr49q6au3k48t248hc49ingt3ic4h3kmrr49q6au3k48t24mjfdlh6ipj9cli20k39ctm6irh048m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49smar3cdtri4b12c9nmop1279j62r3jcluioup2ehingt1278h5nqksm7gr9671mi0e3d51p6qe3d47pa05q8hc49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8j7dtm688jtblug02g01p16orr3dd2mst39ehsl8ob71000ghbeehkn8ua9cg010ujfdlh6ipj9cli5us39ctm6irga004l6s31etn48obkc45001j5dpq6it3p10004qb400d6qqbeclhn4ob6egt7krrdc9kmcqb5chfn0qb7dhkms0001800ihbeehkn8uakc5jgg002d5i006jdd5n6aoric5j78ejqdtmm4qb6d5im8nrgd5jmoqbe004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf4010ujfdlh6ipj9cli5us39ctm6irg01800ep39edo6oobp10008jj1dlig1mjr49q6au3k48t248hc49ingt3ic4h3kmrr49q6au3k48t24mjfdlh6ipj9cli20k39ctm6irh048m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49smar3cdtri4b12c9nmop1279j62r3jcluioup2ehingt1278h5nqksm7gr9671mi0e3d51p6qe3d47pa05q8hc49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8j7dtm688jtblug02g01p16orr3dd2mst39ehsl8ob71800ukrgc5rmsk3fehimst39c5m7600a004l6s31etn48obkc45001j5dpq6it3p10004qb400d6qqbeclhn4ob6egt7krrdc9kmcqb5chfn0qb7dhkms0001800ihbeehkn8uakc5jgg002d5i006jdd5n6aoric5j78ejqdtmm4qb6d5im8nrgd5jmoqbe004000j9cg00mrbfc9fn6s31etn6asg80044arjkd5q7iib40087krrdc9kmcqb5chfn0qb7dhkms0000400agrfeln78080
+      Ignored_For_Permissions: []
+    skeleton_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&eSkeleton &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400gsrbclm6at3fdo00k007chkn6s3cc5sgg0049pgmqp80q9ti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh2adlmar35ehnms8125gh6uoj6elpm6obkcli24ej6c5m76p9c49kn8obcd5hi4ej6c5m76p9c49qmsp35e9m6irj5cgh3kpj1dhpmab12edq74qbbclq6gsjfeljmg8hqcpgmosr55gh66rrcdtp24eh2f5imor3fesh2o8j2dtm688hqcpgmosr5fkm7m8jkcls788hq49dul75hs6q9hodkg3gr98e9mjgr91uag1ei4b12d5q62r39cch3kpj1dhpmab12cdnmorri48t24prfdhi24vatfk00k00e89m6uorb8ln78qbkf5a62po80044arjkd5q7iib400476qr5dhin8rre1800ikrgc5rmsh31ehggk006cln78qbkf44000j9cg014rb9dpim6sj1cpq3ksrbclm6at3fdo0002g0152mst39ehsl8ob710004qb40096qqbeclhn4ob6egt76qr5dhin8rre004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400gsrbclm6at3fdo00k007chkn6s3cc5sgg0049pgmqp80q9ti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh2adlmar35ehnms8125gh6uoj6elpm6obkcli24ej6c5m76p9c49kn8obcd5hi4ej6c5m76p9c49qmsp35e9m6irj5cgh3kpj1dhpmab12edq74qbbclq6gsjfeljmg8hqcpgmosr55gh66rrcdtp24eh2f5imor3fesh2o8j2dtm688hqcpgmosr5fkm7m8jkcls788hq49dul75hs6q9hodkg3gr98e9mjgr91uag1ei4b12d5q62r39cch3kpj1dhpmab12cdnmorri48t24prfdhi24vatfk00k00e89m6uorb8ln78qbkf5a62poa007l6s31etn50rrkcln78qb1dhpg02g0159n0obndp262t311800cpbeehkn8u880016ip0029mmirj5cdp62pjk79pmmpbcclq6urg0005002a5dpq6it3pahgme20009km800idlkmspb3e9gmct1qedlmar35ehnms0080016ip001dmmuoivedo62treclp0g0088ln78qbkf54m8008edlmar35ehnms0000400agrfeln78080
+      Ignored_For_Permissions: []
+    ✘_bad_luck_✘1:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    witch_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&eWitch &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400atr9ehhmg00a003m8qbje1m62u880024sobdck0cuup2ehingt1278h24b12cls78sj148t5mup2ehingt1278h5eqbkcdk208hc49nm4pjledhm2t35cgh3kpj1dhpmab12d5q62r39cch3kpj1dhpmab12eln68pbidhkmspb448t6cobcediio8jjehp6iqr5ehk74rrlctk24ej6c5m76p9c49hmur3fe8h3k8jpclm6orrn48m24ojfdhi24ej6c5m76pbt5hti4t35f1q24eh2bfl9pcf1mice3d40s6qa3idks6q8fik0bkh2o8j9ehgmoqb348t6cobcediio8j3dtm6ush278h6errccgh7qnbt005003i2dhnm6qq5dpq6it3pahgme200112mst39ehskip000lrmit33d05002aje1gneri4c5q622g00pimst39ehsgg002d5i003rdd5n6aoric5j78ejnd5q66q00005002a5dpq6it3pahgme20009km800fdlkmspb3e9gmct1qetkn8or8004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400atr9ehhmg00a003m8qbje1m62u880024sobdck0cuup2ehingt1278h24b12cls78sj148t5mup2ehingt1278h5eqbkcdk208hc49nm4pjledhm2t35cgh3kpj1dhpmab12d5q62r39cch3kpj1dhpmab12eln68pbidhkmspb448t6cobcediio8jjehp6iqr5ehk74rrlctk24ej6c5m76p9c49hmur3fe8h3k8jpclm6orrn48m24ojfdhi24ej6c5m76pbt5hti4t35f1q24eh2bfl9pcf1mice3d40s6qa3idks6q8fik0bkh2o8j9ehgmoqb348t6cobcediio8j3dtm6ush278h6errccgh7qnbt005003i2dhnm6qq5dpq6it3pahgme2g01t9n0obndp86ut35dpq6iobcec00k009ado62tre8hgn8o8a0036arjkd5q7i20009km800fdlkmspb3e9gmct1qetkn8or80000k0098ln78qbkf5a62po80016ip001tmmirj5cdp62pjk79rmit33d000g002d5i002rddth5usrgc5rmspbi1000ghbeehkn8ua9cg00atr9ehhmg0000400agrfeln78080
+      Ignored_For_Permissions: []
+    zombie_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&eZombie &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400cujfdlh6ip801800ep39edo6oobp10008jj1dlig1k3r49q6au3k48t248hc49ingt3ic4h3kmrr49q6au3k48t24mjfdlh6ip9048m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49smar3cdtri4b12c9nmop1279j62r3jcluioup2ehingt1278h5nqksm7gr9671mi0e3d51p6qe3d47pa05q8hc49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8j7dtm688jtblug02g01p16orr3dd2mst39ehsl8ob71000ghbeehkn8ua9cg00cujfdlh6ip8a004l6s31etn48obkc45001j5dpq6it3p10004qb40086qqbeclhn4ob6egt7krrdc9kma0001800ihbeehkn8uakc5jgg002d5i0043dd5n6aoric5j78ejqdtmm4qb5004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400cujfdlh6ip801800ep39edo6oobp10008jj1dlig1k3r49q6au3k48t248hc49ingt3ic4h3kmrr49q6au3k48t24mjfdlh6ip9048m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49smar3cdtri4b12c9nmop1279j62r3jcluioup2ehingt1278h5nqksm7gr9671mi0e3d51p6qe3d47pa05q8hc49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8j7dtm688jtblug02g01p16orr3dd2mst39ehsl8ob71800ukrgc5rmsk3fehimst39c5m7600a004l6s31etn48obkc45001j5dpq6it3p10004qb40086qqbeclhn4ob6egt7krrdc9kma0001800ihbeehkn8uakc5jgg002d5i0043dd5n6aoric5j78ejqdtmm4qb5004000j9cg00mrbfc9fn6s31etn6asg80044arjkd5q7iib40037krrdc9kma0000400agrfeln78080
+      Ignored_For_Permissions: []
+    creeper_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&eCreeper &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400eoriclin0pbi005001r4d5pn0r31f440012ec5mma06hfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8i3e9imas35e8g24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24ub5dhm6utp25gh64rrccgh3kpj1dhpmav9cfch78pboegh3k8irtaeb3odkj3gr9071migsjd71mi3sl02t48m24qbkc5m6iop279j62r3jckm24orfdhnn48hq49jmur3449ulqv801800sgjcdthmmhbeehkn8uakc5jgg0088ln78qbkf54m8007cdp6apbgclp0k009ado62tre8hgn8o8a0036arjkd5q7i20009km800hdlkmspb3e9gmct1qcdp6apbgclp0000a004karjkd5q7il31cs4000j9cg012rb9dpim6sj1cpq3koriclin0pbi004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400eoriclin0pbi005001r4d5pn0r31f440012ec5mma06hfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8i3e9imas35e8g24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24ub5dhm6utp25gh64rrccgh3kpj1dhpmav9cfch78pboegh3k8irtaeb3odkj3gr9071migsjd71mi3sl02t48m24qbkc5m6iop279j62r3jckm24orfdhnn48hq49jmur3449ulqv801800sgjcdthmmhbeehkn8uakc5jgk00fado62trea1nn8pbeehkm2r3j005002aje1gneri4c5q622g00pimst39ehsgg002d5i004bdd5n6aoric5j78ej3e9imas35e80002g0152mst39ehsl8ob710004qb4008mqqbeclhn4ob6egt66sj5clo6asg010004qb4005mqrr2btpn0obndpin4200112mst39ehskip000thn4pb5e1in40000400agrfeln78080
+      Ignored_For_Permissions: []
+    ✘_bad_luck_✘4:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    iron_golem_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&eIron Golem &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400kqbidtn5uprfdhimq00a003m8qbje1m62u880024sobdck0d8up2ehingt1278h24b12cls78sj148t5mup2ehingt1278h4isjfdog4errcclmi08hc49nm4pjledhm2t35cgh3kpj1dhpmab12d5q62r39cch3kpj1dhpmab12eln68pbidhkmspb448t6cobcediio8jjehp6iqr5ehk74rrlctk24ej6c5m76p9c49hmur3fe8h3k8jpclm6orrn48m24ojfdhi24ej6c5m76pbt5hti4t35f1q24eh2bfl9pcf1mice3d40s6qa3idks6q8fik0bkh2o8j9ehgmoqb348t6cobcediio8j3dtm6ush278h6errccgh7qnbt005003i2dhnm6qq5dpq6it3pahgme200112mst39ehskip0019kn4rrebtjmur35dk5002aje1gneri4c5q622g00pimst39ehsgg002d5i0053dd5n6aoric5j78ej9e9nmsnr7dtm6ar80005002a5dpq6it3pahgme20009km800kdlkmspb3e9gmct1qd5p6urivctnmopbd004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400kqbidtn5uprfdhimq00a003m8qbje1m62u880024sobdck0d8up2ehingt1278h24b12cls78sj148t5mup2ehingt1278h4isjfdog4errcclmi08hc49nm4pjledhm2t35cgh3kpj1dhpmab12d5q62r39cch3kpj1dhpmab12eln68pbidhkmspb448t6cobcediio8jjehp6iqr5ehk74rrlctk24ej6c5m76p9c49hmur3fe8h3k8jpclm6orrn48m24ojfdhi24ej6c5m76pbt5hti4t35f1q24eh2bfl9pcf1mice3d40s6qa3idks6q8fik0bkh2o8j9ehgmoqb348t6cobcediio8j3dtm6ush278h6errccgh7qnbt005003i2dhnm6qq5dpq6it3pahgme2g01t9n0obndp86ut35dpq6iobcec00k009ado62tre8hgn8o8a0036arjkd5q7i20009km800kdlkmspb3e9gmct1qd5p6urivctnmopbd0000k0098ln78qbkf5a62po80016ip002hmmirj5cdp62pjk79kn4rrebtjmur35dk00g002d5i002rddth5usrgc5rmspbi1000ghbeehkn8ua9cg00kqbidtn5uprfdhimq0000400agrfeln78080
+      Ignored_For_Permissions: []
+    sheep_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&eSheep &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400asr8clin000a003m8qbje1m62u880024sobdck0cuup2ehingt1278h24b12cls78sj148t5mup2ehingt1278h56q35clo208hc49nm4pjledhm2t35cgh3kpj1dhpmab12d5q62r39cch3kpj1dhpmab12eln68pbidhkmspb448t6cobcediio8jjehp6iqr5ehk74rrlctk24ej6c5m76p9c49hmur3fe8h3k8jpclm6orrn48m24ojfdhi24ej6c5m76pbt5hti4t35f1q24eh2bfl9pcf1mice3d40s6qa3idks6q8fik0bkh2o8j9ehgmoqb348t6cobcediio8j3dtm6ush278h6errccgh7qnbt005003i2dhnm6qq5dpq6it3pahgme200112mst39ehskip000lpmgpb5e05002aje1gneri4c5q622g00pimst39ehsgg002d5i003rdd5n6aoric5j78ejjd1imas00005002a5dpq6it3pahgme20009km800fdlkmspb3e9gmct1qedk6apbg004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400asr8clin000a003m8qbje1m62u880024sobdck0cuup2ehingt1278h24b12cls78sj148t5mup2ehingt1278h56q35clo208hc49nm4pjledhm2t35cgh3kpj1dhpmab12d5q62r39cch3kpj1dhpmab12eln68pbidhkmspb448t6cobcediio8jjehp6iqr5ehk74rrlctk24ej6c5m76p9c49hmur3fe8h3k8jpclm6orrn48m24ojfdhi24ej6c5m76pbt5hti4t35f1q24eh2bfl9pcf1mice3d40s6qa3idks6q8fik0bkh2o8j9ehgmoqb348t6cobcediio8j3dtm6ush278h6errccgh7qnbt005003i2dhnm6qq5dpq6it3pahgme2g01t9n0obndp86ut35dpq6iobcec00k009ado62tre8hgn8o8a0036arjkd5q7i20009km800fdlkmspb3e9gmct1qedk6apbg0000k0098ln78qbkf5a62po80016ip001tmmirj5cdp62pjk79pmgpb5e000g002d5i002rddth5usrgc5rmspbi1000ghbeehkn8ua9cg00asr8clin00000400agrfeln78080
+      Ignored_For_Permissions: []
+    chicken_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&eChicken &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400eor8d5hmmpbe005001r4d5pn0r31f440012ec5mma06hfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8i3d1km6qr5dog24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24ub5dhm6utp25gh64rrccgh3kpj1dhpmav9cfch78pboegh3k8irtaeb3odkj3gr9071migsjd71mi3sl02t48m24qbkc5m6iop279j62r3jckm24orfdhnn48hq49jmur3449ulqv801800sgjcdthmmhbeehkn8uakc5jgg0088ln78qbkf54m8007cdk6iorbcln0k009ado62tre8hgn8o8a0036arjkd5q7i20009km800hdlkmspb3e9gmct1qcdk6iorbcln0000a004karjkd5q7il31cs4000j9cg012rb9dpim6sj1cpq3kor8d5hmmpbe004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400eor8d5hmmpbe005001r4d5pn0r31f440012ec5mma06hfch78pboegh3k8h25gh6au3ke9gi4eirfch78pboegh3k8i3d1km6qr5dog24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24ub5dhm6utp25gh64rrccgh3kpj1dhpmav9cfch78pboegh3k8irtaeb3odkj3gr9071migsjd71mi3sl02t48m24qbkc5m6iop279j62r3jckm24orfdhnn48hq49jmur3449ulqv801800sgjcdthmmhbeehkn8uakc5jgk00fado62trea1nn8pbeehkm2r3j005002aje1gneri4c5q622g00pimst39ehsgg002d5i004bdd5n6aoric5j78ej3d1km6qr5do0002g0152mst39ehsl8ob710004qb4008mqqbeclhn4ob6egt66q39cdlmarg010004qb4005mqrr2btpn0obndpin4200112mst39ehskip000thmgqb3ddims0000400agrfeln78080
+      Ignored_For_Permissions: []
+    ✘_bad_luck_✘3:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    cow_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&eCow &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf4006orfes00k007chkn6s3cc5sgg0049pgmqp80plti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh28dnne8125gh6uoj6elpm6obkcli24ej6c5m76p9c49kn8obcd5hi4ej6c5m76p9c49qmsp35e9m6irj5cgh3kpj1dhpmab12edq74qbbclq6gsjfeljmg8hqcpgmosr55gh66rrcdtp24eh2f5imor3fesh2o8j2dtm688hqcpgmosr5fkm7m8jkcls788hq49dul75hs6q9hodkg3gr98e9mjgr91uag1ei4b12d5q62r39cch3kpj1dhpmab12cdnmorri48t24prfdhi24vatfk00k00e89m6uorb8ln78qbkf5a62po80044arjkd5q7iib4001m6rrn1800ikrgc5rmsh31ehggk006cln78qbkf44000j9cg00qrb9dpim6sj1cpq3korfes0002g0152mst39ehsl8ob710004qb4006mqqbeclhn4ob6egt66rrn004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf4006orfes00k007chkn6s3cc5sgg0049pgmqp80plti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh28dnne8125gh6uoj6elpm6obkcli24ej6c5m76p9c49kn8obcd5hi4ej6c5m76p9c49qmsp35e9m6irj5cgh3kpj1dhpmab12edq74qbbclq6gsjfeljmg8hqcpgmosr55gh66rrcdtp24eh2f5imor3fesh2o8j2dtm688hqcpgmosr5fkm7m8jkcls788hq49dul75hs6q9hodkg3gr98e9mjgr91uag1ei4b12d5q62r39cch3kpj1dhpmab12cdnmorri48t24prfdhi24vatfk00k00e89m6uorb8ln78qbkf5a62poa007l6s31etn50rrkcln78qb1dhpg02g0159n0obndp262t311800cpbeehkn8u880016ip001lmmirj5cdp62pjk79hmuto0005002a5dpq6it3pahgme20009km800ddlkmspb3e9gmct1qcdnne0080016ip001dmmuoivedo62treclp0g0088ln78qbkf54m8003cdnne0000400agrfeln78080
+      Ignored_For_Permissions: []
+    pig_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&ePig &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf4006s39cs00k007chkn6s3cc5sgg0049pgmqp80plti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh2a1kme8125gh6uoj6elpm6obkcli24ej6c5m76p9c49kn8obcd5hi4ej6c5m76p9c49qmsp35e9m6irj5cgh3kpj1dhpmab12edq74qbbclq6gsjfeljmg8hqcpgmosr55gh66rrcdtp24eh2f5imor3fesh2o8j2dtm688hqcpgmosr5fkm7m8jkcls788hq49dul75hs6q9hodkg3gr98e9mjgr91uag1ei4b12d5q62r39cch3kpj1dhpmab12cdnmorri48t24prfdhi24vatfk00k00e89m6uorb8ln78qbkf5a62po80044arjkd5q7iib4001n0qb71800ikrgc5rmsh31ehggk006cln78qbkf44000j9cg00qrb9dpim6sj1cpq3ks39cs0002g0152mst39ehsl8ob710004qb4006mqqbeclhn4ob6egt70qb7004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf4006s39cs00k007chkn6s3cc5sgg0049pgmqp80plti4t35f1q24eh248m24pboehp628hqbdti4t35f1q24eh2a1kme8125gh6uoj6elpm6obkcli24ej6c5m76p9c49kn8obcd5hi4ej6c5m76p9c49qmsp35e9m6irj5cgh3kpj1dhpmab12edq74qbbclq6gsjfeljmg8hqcpgmosr55gh66rrcdtp24eh2f5imor3fesh2o8j2dtm688hqcpgmosr5fkm7m8jkcls788hq49dul75hs6q9hodkg3gr98e9mjgr91uag1ei4b12d5q62r39cch3kpj1dhpmab12cdnmorri48t24prfdhi24vatfk00k00e89m6uorb8ln78qbkf5a62poa007l6s31etn50rrkcln78qb1dhpg02g0159n0obndp262t311800cpbeehkn8u880016ip001lmmirj5cdp62pjk79o6ipo0005002a5dpq6it3pahgme20009km800ddlkmspb3e9gmct1qe1kme0080016ip001dmmuoivedo62treclp0g0088ln78qbkf54m8003e1kme0000400agrfeln78080
+      Ignored_For_Permissions: []
+    blaze_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&eBlaze &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400aojcc5t6a00a003m8qbje1m62u880024sobdck0cuup2ehingt1278h24b12cls78sj148t5mup2ehingt1278h44r31f9ii08hc49nm4pjledhm2t35cgh3kpj1dhpmab12d5q62r39cch3kpj1dhpmab12eln68pbidhkmspb448t6cobcediio8jjehp6iqr5ehk74rrlctk24ej6c5m76p9c49hmur3fe8h3k8jpclm6orrn48m24ojfdhi24ej6c5m76pbt5hti4t35f1q24eh2bfl9pcf1mice3d40s6qa3idks6q8fik0bkh2o8j9ehgmoqb348t6cobcediio8j3dtm6ush278h6errccgh7qnbt005003i2dhnm6qq5dpq6it3pahgme2g01t9n0obndp86ut35dpq6iobcec00k009ado62tre8hgn8o8a0036arjkd5q7i20009km800fdlkmspb3e9gmct1qc9m62uj50000k0098ln78qbkf5a62po80016ip001tmmirj5cdp62pjk79h6oobqck00g002d5i002rddth5usrgc5rmspbi1000ghbeehkn8ua9cg00aojcc5t6a0000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400aojcc5t6a00a003m8qbje1m62u880024sobdck0cuup2ehingt1278h24b12cls78sj148t5mup2ehingt1278h44r31f9ii08hc49nm4pjledhm2t35cgh3kpj1dhpmab12d5q62r39cch3kpj1dhpmab12eln68pbidhkmspb448t6cobcediio8jjehp6iqr5ehk74rrlctk24ej6c5m76p9c49hmur3fe8h3k8jpclm6orrn48m24ojfdhi24ej6c5m76pbt5hti4t35f1q24eh2bfl9pcf1mice3d40s6qa3idks6q8fik0bkh2o8j9ehgmoqb348t6cobcediio8j3dtm6ush278h6errccgh7qnbt005003i2dhnm6qq5dpq6it3pahgme200112mst39ehskip000lh6oobqck5002aje1gneri4c5q622g00pimst39ehsgg002d5i003rdd5n6aoric5j78ej2dhgnkp80005002a5dpq6it3pahgme20009km800fdlkmspb3e9gmct1qc9m62uj5004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Ignored_For_Permissions: []
+    ✘_bad_luck_✘2:
+      Name: '&c✘ Bad Luck ✘'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: 1800020009km800hdlkmspb3e9gmct1qc9gn4sj9clp0k003ehgme2g00ti6isrgdhgni2000h762rb502bnm8jkcls788hq48h2o8j5f1q74o9279dnm8jkcls788hq4bh9p61089gm882celhmm872jic24b12dth6ctbjcdgn8pb448t6cobcediio8j9ehgmoqb348t6cobcediio8jldpi6asjcd5n6ap1279j62r3jckm24srke9kmmpbkd1p6utb7d0h3kpj1dhpmab12cdnmorri48t24sj5cgh2o8j2dtm688hqcpgmosr5flenq0000400agrfeln78080
+      Commands: []
+      Items: []
+      Ignored_For_Permissions: []
+    spider_ꜱᴘᴀᴡɴᴇʀ:
+      Name: '&eSpider &6[ꜱᴘᴀᴡɴᴇʀ]'
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Preview: a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400csrgd5i6asg01800ep39edo6oobp10008jj1dlig1k3r49q6au3k48t248hc49ingt3ic4h3kmrr49q6au3k48t24krgd5i6ash048m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49smar3cdtri4b12c9nmop1279j62r3jcluioup2ehingt1278h5nqksm7gr9671mi0e3d51p6qe3d47pa05q8hc49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8j7dtm688jtblug02g01p16orr3dd2mst39ehsl8ob71000ghbeehkn8ua9cg00csrgd5i6asga004l6s31etn48obkc45001j5dpq6it3p10004qb40086qqbeclhn4ob6egt76s39chin40001800ihbeehkn8uakc5jgg002d5i0043dd5n6aoric5j78ejje1km8pbi004000j9cg00mrbfc9fn6s31etn6asga007l6s31etn50rrkcln78qb1dhpg00000400agrfeln78080
+      Commands: []
+      Items:
+      - a0000g002d5i004bdd5n6aoric5j78ejje1gnerj5e85000rkc5jgk00cadkmoqqje1gnerj5e9pgg006cln78qbkf400csrgd5i6asg01800ep39edo6oobp10008jj1dlig1k3r49q6au3k48t248hc49ingt3ic4h3kmrr49q6au3k48t24krgd5i6ash048m24rr2cpqn6or1ehim88hqcpgmosr55gh6it31dhkm68hqcpgmosr55gh7arj4clp6oqbecli24ej6c5m76p9c49pn8sj9ddin8q3idtqmeq1279j62r3jckm24orfdhnn48hq49smar3cdtri4b12c9nmop1279j62r3jcluioup2ehingt1278h5nqksm7gr9671mi0e3d51p6qe3d47pa05q8hc49kn8obcd5hi4ej6c5m76p9c49hmur3fe8h3k8j7dtm688jtblug02g01p16orr3dd2mst39ehsl8ob71800ukrgc5rmsk3fehimst39c5m7600a004l6s31etn48obkc45001j5dpq6it3p10004qb40086qqbeclhn4ob6egt76s39chin40001800ihbeehkn8uakc5jgg002d5i0043dd5n6aoric5j78ejje1km8pbi004000j9cg00mrbfc9fn6s31etn6asg80044arjkd5q7iib400376s39chin40000400agrfeln78080
+      Ignored_For_Permissions: []
+Animation_Config: enclosing
+Item:
+  Material: PLAYER_HEAD
+  SkinURL: 7a3c8c6d3aaa96363d4bef2578f1024781ea14e9d85a9dcfc0935847a6fb5c8d
+  Name: '&fSpawner Crate'

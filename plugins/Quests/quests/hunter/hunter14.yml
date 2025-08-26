@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 700
+    mob: WITCH
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter #14"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 700 Witches "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 210,752.69 ⛃ "
+    - " &#9CDBA6 • 50 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/700 Witches hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 210,752.69"
+  - "xp give {player} 50l"
+
+placeholders:
+  description: "&7Hunt 700 Witches."
+  progress: " &8- &f{quest:progress}&7/700 Witches hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/700 Witches hunted"
+
+options:
+  category: "hunter"
+  requires:
+    - "hunter13"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 14

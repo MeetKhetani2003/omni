@@ -1,0 +1,47 @@
+texture: 65fed46b39c6c34d491143b72ce728797d16f9b5aa40bbdec61667f5ff9d3d45
+name: '&bCrate Keys LuckyBlock'
+lore:
+- '&7Place me :D'
+shop: false
+price: 250
+animation: true
+animation_type: MOBSPAWNER_FLAMES
+craft:
+  default: false
+  custom: false
+drop:
+  '0':
+  - 'ENTITY : SLIME : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '1':
+  - 'ENTITY : SKELETON : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '2':
+  - 'CONSOLE : crate key give %player% legendary 2'
+  '3':
+  - 'ENTITY : CREEPER : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '4':
+  - 'ENTITY : ZOMBIE : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '5':
+  - 'CONSOLE : crate key give %player% money 2'
+  '6':
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '7':
+  - 'SPECIAL : PIG : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '8':
+  - 'CONSOLE : crate key give %player% rare 2'
+  '9':
+  - 'SPECIAL : WATER_BUCKET : 64'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '10':
+  - 'SPECIAL : LIGHTNING : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+  '11':
+  - 'CONSOLE : crate key give %player% spawner 2'
+  '12':
+  - 'SPECIAL : EXPERIENCE_EXPLOSION : 4'
+  - 'MESSAGE : &cBad luck, try again. ;)'
+eco: false

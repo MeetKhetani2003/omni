@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 850
+    block: IRON_ORE
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #4"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 850 iron ore "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 25,806.45 ⛃ "
+    - " &#FFEEA9 • 30 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/850 iron ore mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 25,806.45"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Mine 850 iron ore."
+  progress: " &8- &f{quest:progress}&7/850 iron ore mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/850 iron ore mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner3"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 4

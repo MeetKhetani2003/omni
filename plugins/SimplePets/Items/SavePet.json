@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "item": {
+    "material": "CHAIN_COMMAND_BLOCK",
+    "lore": [
+      "&7• Click here to save your current",
+      "&7• pet for you to spawn later"
+    ],
+    "name": "&2💾 &f| &2ꜱᴀᴠᴇ ᴘᴇᴛ"
+  }
+}

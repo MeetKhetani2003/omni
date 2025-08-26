@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "mobkilling"
+    amount: 300
+    mob: CREEPER
+display:
+  name: "&#50B498📖 &f| &#9CDBA6Hunter #3"
+  lore-normal:
+    - ""
+    - " &#50B498📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#9CDBA6 • &7Hunt 300 Creepers "
+    - ""
+    - " &#50B498🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#9CDBA6 • 45,161.29 ⛃ "
+    - " &#9CDBA6 • 30 EXP "
+  lore-started:
+    - ""
+    - " &#50B498📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#9CDBA6 • &a{quest:progress}&7/300 Creepers hunted"
+  type: "CROSSBOW"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 45,161.29"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Hunt 300 Creepers."
+  progress: " &8- &f{quest:progress}&7/300 Creepers hunted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/300 Creepers hunted"
+
+options:
+  category: "hunter"
+  requires:
+    - "hunter2"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 3

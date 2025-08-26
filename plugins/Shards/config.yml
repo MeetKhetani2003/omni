@@ -1,0 +1,178 @@
+# Get your license on key on the discord.gg/zeltuv or discord.zeltuv.com
+License-Key: PLEASE INSERT YOUR LICENSE KEY
+
+Currency: Shard
+
+# Command name - this is used when you want to change the name of the currency
+Command: shard
+
+#
+# Put the names of the worldguard regions you want the shard to be gained in.
+#
+AFK-Regions:
+- test
+
+Features:
+  Shop: true
+  Leaderboard: true
+
+#
+# Delay between every shard generation
+#
+Shard-Delay: 15
+
+#
+# Shards to give for every kill
+#
+Shard-Kill: 15 # set 0 to disable
+
+Leaderboard:
+  Refresh-Rate: 60 # The refresh rate is in second
+  Max-Player: 45
+  Title: '&d%currency% Leaderboard &8(&7%page%/%max%&8)'
+  Inventory-Rows: 6
+  Player-Display-Name: '&5&l%player%'
+  Player-Lore:
+  - '&7'
+  - '&7%currency%: &d%shard%'
+  Items:
+    Current-Page:
+      material: SPECTRAL_ARROW
+      name: '&eCurrent Page'
+      lore:
+      - '&fThis is page %page%.'
+      nbt: actualPage # DON'T TOUCH
+      symbol: a # DON'T TOUCH
+    Next-Page:
+      material: PLAYER_HEAD
+      name: '&eNext Page'
+      lore:
+      - '&7Click to navigate.'
+      head-texture: https://textures.minecraft.net/texture/d15ce8448acbd8e60c9b6e93f4062a203c434aec50680d9f0d028b7c09125738
+      nbt: nextPage # DON'T TOUCH
+      symbol: n # DON'T TOUCH
+    Previous-Page:
+      material: PLAYER_HEAD
+      name: '&ePrevious Page'
+      lore:
+      - '&7Click to navigate.'
+      head-texture: https://textures.minecraft.net/texture/39617022cf9a1d5a8606c06e3894c310874dfad27690793d6756901658c6e064
+      nbt: previousPage # DON'T TOUCH
+      symbol: p # DON'T TOUCH
+
+#
+# Configure this part if you want to change the database type.
+#
+Database:
+  Type: SQLite # You can use MySQL too
+  MySQL:
+    host: localhost
+    user: root
+    database: shards
+    password: ''
+    port: 3306
+    max-pool: 15
+    use-ssl: false
+
+
+#
+# Shop configuration
+#
+
+Shop:
+  Title: '&d%currency% Shop | %currency%: %shards%'
+  Inventory-Rows: 3
+  #
+  # Easy to use, if you add more rows just add one more line to the disposition
+  #
+  # Symbol means the character you will use in the disposition
+  # The symbol "-" means empty
+  Disposition:
+  - '---------'
+  - --12345--
+  - '----b----'
+  Items:
+    go-back:
+      material: BARRIER
+      name: '&cClose'
+      command: CLOSE
+      lore:
+      - '&7Click to close the shop.'
+      symbol: b
+    crate-key:
+      material: TRIPWIRE_HOOK
+      glowing: true
+      name: '&a&lSpecial Key'
+      symbol: 1
+      price: 5
+      command: give %player% TRIPWIRE_HOOK 1 # command is executed by console
+      lore:
+      - '&7This key is so cool fr.'
+      - '&7Missing %currency%: %missing%'
+      - ''
+      - '&7This item costs &d5 Shards&7.'
+Messages:
+  help:
+  - '&dShards Help &7>>'
+  - '&7/%command% balance/bal, to see your balance.'
+  - '&7/%command% pay <player> <amount>, to see your balance.'
+  - '&7/%command% shop, to open the shard shop.'
+  - '&7/%command% leaderboard, to see the baltop.'
+  admin-help:
+  - '&dAdmin Shards Help &7>>'
+  - '&7/%command% balance/bal, to see your balance.'
+  - '&7/%command% pay <player> <amount>, to see your balance.'
+  - '&7/%command% shop, to open the shard shop.'
+  - '&7/%command% leaderboard, to see the baltop.'
+  - '&7/%command% set <player> <amount>, set someone balance'
+  - '&7/%command% give <player> <amount>, give someone balance'
+  - '&7/%command% see <player>, set someone balance'
+  - '&7/%command% reload, reloading the plugin.'
+  shard-pay-usage: '&c/%command% pay <player> <amount>.'
+  leaderboard-placeholderapi-format: '&c%player% &7- &f%amount%'
+  no-permission: '&cYou do not have the permission to execute this command'
+  balance: '&7Your current balance is &d%balance% %currency%(s)&7.'
+  entered-shard-zone: '&d>> &7You entered a %currency% zone.'
+  entered-shard-zone-action-bar: '&d>> &7You entered a %currency% zone. &d<<'
+  entered-shard-zone-title: '&d&lSHARD ZONE:&fYou entered a %currency% zone.'
+  exited-shard-zone: '&d>> &7You exited a %currency% zone.'
+  exited-shard-zone-action-bar: '&d>> &7You exited a %currency% zone. &d<<'
+  shard-timer-action-bar: '&7Next %currency% &d%time%s&7 later ...'
+  shard-received-action-bar: '&7You received &d%amount% %currency%&7!'
+  shard-received-chat: '&7You received &d%amount% %currency%&7!'
+  invalid-player: '&cInvalid player.'
+  cant-send-to-yourself: '&cYou can''t send %currency% to yourself.'
+  invalid-number: '&cInvalid number.'
+  no-enough-shard: '&cYou do not have enough %currency%.'
+  no-enough-shard-shop: '&cYou do not have enough %currency% the price is %price%
+    %currency%, you need %missing% more %currency%.'
+  purchased-from-shop: '&aYou purchased a %product%&a from the shop for %price% %currency%
+    !'
+  you-received-shards: '&aYou received %amount% from %from%'
+  you-sent-shards: '&aYou paid %amount% %currency% to %target%.'
+  you-set-target-shards: '&aYou set %target%''s %currency% to %amount%.'
+  you-gave-target-shards: '&aYou gave %target% %amount%x%currency%.'
+  you-dont-have-enough-shards: '&aYour target does not have enough shards.'
+  you-took-target-shards: '&aYou Took %target% %amount%x%currency%'
+  see-target-shards: '&a%target% has %amount% %currency%(s).'
+Sounds:
+  shard-given:
+    sound: ENTITY.EXPERIENCE_ORB.PICKUP
+    volume: 1
+    pitch: 1
+  shard-enter:
+    sound: UI.TOAST.IN
+    volume: 1
+    pitch: 1
+  ui-click:
+    sound: UI.BUTTON.CLICK
+    volume: 1
+    pitch: 1
+  error:
+    sound: ENTITY.VILLAGER.NO
+    volume: 1
+    pitch: 1
+  purchase:
+    sound: ENTITY.PLAYER.LEVELUP
+    volume: 1
+    pitch: 1

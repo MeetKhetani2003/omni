@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "dealdamage"
+    amount: 2000
+
+display:
+  name: "&6📖 &f| &eBloody"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Deal 2,000 HP of damage "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 20,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/2000 hp damage dealt."
+  type: "REDSTONE"
+
+rewards:
+  - "eco give {player} 20000"
+
+placeholders:
+  description: "&7Deal 2000 HP of damage."
+  progress: " &8- &f{quest:progress}&7/2000 hp damage dealt"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/2000 hp damage dealt"
+
+options:
+  category: "weekly"
+  requires:
+    - "wbucketfill3"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 22

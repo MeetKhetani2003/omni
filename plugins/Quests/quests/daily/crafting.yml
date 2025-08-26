@@ -1,0 +1,38 @@
+tasks:
+  quest:
+    type: "crafting"
+    amount: 64
+    item: BREAD
+
+display:
+  name: "&2📖 &f| &aHungry"
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Craft 64 breads. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a2,000 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{quest:progress}&7/64 crafted breads"
+  type: "CRAFTING_TABLE"
+
+rewards:
+  - "eco give {player} 2000"
+
+placeholders:
+  description: "&7Craft 64 breads."
+  progress: " &8- &f{quest:progress}&7/64 crafted breads"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 crafted breads"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 7

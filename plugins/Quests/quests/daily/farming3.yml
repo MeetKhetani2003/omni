@@ -1,0 +1,37 @@
+tasks:
+  farming:
+    type: "blockbreakcertain"
+    amount: 64
+    block: MELON
+display:
+  name: "&2📖 &f| &aFarmer #3 "
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Crop 64 melon. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a3,500 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{farming:progress}&7/64 melon harvested"
+  type: "MELON"
+
+rewards:
+  - "eco give {player} 3500"
+
+placeholders:
+  description: "&7Crop 64 melon."
+  progress: " &8- &f{farming:progress}&7/64 melon harvested"
+
+progress-placeholders:
+  '*': "&f{farming:progress}&7/64 melon harvested"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 15

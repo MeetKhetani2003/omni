@@ -1,0 +1,8 @@
+Name: Little_dragon Key
+Virtual: true
+ItemData:
+  Type: VANILLA
+  Tag:
+    Value: '{components:{"minecraft:custom_data":{itemsadder:{id:"littledragon_key",namespace:"littledragonset"}},"minecraft:custom_model_data":{floats:[10024.0f]},"minecraft:custom_name":''{"color":"white","italic":false,"text":"Little Dragon Key"}'',"minecraft:item_name":''{"color":"white","italic":false,"text":"Little Dragon Key"}''},count:1,id:"minecraft:paper"}'
+    DataVersion: 4189
+ItemStackable: true

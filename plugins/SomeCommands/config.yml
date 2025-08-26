@@ -1,0 +1,66 @@
+#If you want to work with color codes use "§" instat of "&"
+
+
+#MediaGUI
+MediaGuiTitle: "§8ᴍᴇᴅɪᴀ ʀᴀɴᴋ"
+
+Media_Title: "§dᴍᴇᴅɪᴀ ʀᴀɴᴋ"
+
+Media_Lore:
+  - "§dRequirments (only one needed)"
+  - "§d- §f25 averge viewers on a Stream"
+  - "§d- §f5k Views on a YouTube Video"
+  - "§d- §f25k views on a TikTok"
+  - "§d- §f50k views on a YouTube Short"
+  - " "
+  - "§dReminders:"
+  - "§8- §7Must have the IP on screen"
+  - "§8- §7Must be from the new season"
+  - "§8- §7Create ticket in discord for the rank"
+  - "§8- §7It lasts 90 days and has all top rank perms"
+
+
+#The text that appears on the action bar when you click on the item
+Media_ActionBar: "§dLook in the chat!"
+Media_Message_In-Chat: "discord.gg/zenaria"
+
+Discord_Link: "https://discord.zenaria.eu/"
+
+
+#RulesGUI
+RulesGuiTitle: "§8ʀᴜʟᴇꜱ"
+
+
+
+Rule1_Title: "§5§lCLIENT RULES"
+
+Rule1_Lore:
+  - "§7- No Hacking Clients"
+  - "§7- No freecam"
+  - "§7- No Radar"
+  - "§7- No Movement Mods"
+  - "§7- No Inventory Mods"
+  - "§7- No Auto Place"
+  - "§7- No Harmful Macros or Scripts"
+
+Rule2_Title: "§6§lGENERAL RULES"
+
+Rule2_Lore:
+  - "§7- No Abusing Unintentional Bugs"
+  - "§7- Attempted Duplicating"
+  - "§7- No Duplicating Items"
+  - "§7- No IRL Trading"
+  - "§7- No Cross-Server Trading"
+  - "§7- No Staff Impersonation"
+  - "§7- No Doxxing, Swatting or DDosing"
+  - "§7- No Punishment Evasion"
+
+Rule3_Title: "§3§lCHAT RULES"
+
+Rule3_Lore:
+  - "§7- No Spamming & Rioting"
+  - "§7- No Harassing & Abusing Others"
+  - "§7- No Sharing Others Informations"
+  - "§7- No Advertisement & Promotion"
+  - "§7- No Racism, Discrimination or Hate Speech"
+  - "§7- No Death Threats & Suicide Encouragement"

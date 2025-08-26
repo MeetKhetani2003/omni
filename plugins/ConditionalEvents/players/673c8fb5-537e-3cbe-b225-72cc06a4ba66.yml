@@ -1,0 +1,5 @@
+name: Saksham1_1
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

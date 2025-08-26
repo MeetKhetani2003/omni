@@ -1,0 +1,180 @@
+cooldown: 604800
+one_time: false
+auto_armor: false
+permission_required: true
+save_original_items: true
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"🏹 ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"light_purple","bold":false},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#EBCAFF","bold":true},{"text":"N","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E4B4FF","bold":true},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DC9DFF","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D587FF","bold":true},{"text":"R
+          ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CE70FF","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#BF43FF","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B82DFF","bold":true},{"text":"W","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B016FF","bold":true}]}'
+        lore:
+        - '{"text":"","extra":[{"text":"______________________________","obfuscated":false,"italic":false,"underlined":true,"strikethrough":false,"color":"aqua","bold":false},{"text":"","italic":false,"underlined":false,"color":"white"}]}'
+        - '""'
+        - '{"text":"","extra":[{"text":"• ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false},{"text":"PREMIUM
+          KIT ","italic":false,"color":"aqua","bold":true},{"text":"•","italic":false,"color":"aqua","bold":false}]}'
+        - '{"text":"","extra":[{"text":"• ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false},{"text":"Get
+          this kit in our store ","italic":false,"color":"white"},{"text":"→ ","italic":false,"color":"dark_aqua"},{"text":"/store","italic":false,"color":"aqua"}]}'
+        - '""'
+        - '{"text":"","extra":[{"text":"______________________________","obfuscated":false,"italic":false,"underlined":true,"strikethrough":false,"color":"aqua","bold":false},{"text":"","italic":false,"underlined":false,"color":"white"}]}'
+        enchants:
+          minecraft:ender_bow: 1
+          minecraft:sniper: 3
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"🏹 ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gold","bold":false},{"text":"G","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFFBCA","bold":true},{"text":"H","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFF7B4","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFF39D","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFF087","bold":true},{"text":"T
+          ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFEC70","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFE443","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFE12D","bold":true},{"text":"W","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFDD16","bold":true}]}'
+        lore:
+        - '{"text":"","extra":[{"text":"______________________________","obfuscated":false,"italic":false,"underlined":true,"strikethrough":false,"color":"aqua","bold":false},{"text":"","italic":false,"underlined":false,"color":"white"}]}'
+        - '""'
+        - '{"text":"","extra":[{"text":"• ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false},{"text":"PREMIUM
+          KIT ","italic":false,"color":"aqua","bold":true},{"text":"•","italic":false,"color":"aqua","bold":false}]}'
+        - '{"text":"","extra":[{"text":"• ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false},{"text":"Get
+          this kit in our store ","italic":false,"color":"white"},{"text":"→ ","italic":false,"color":"dark_aqua"},{"text":"/store","italic":false,"color":"aqua"}]}'
+        - '""'
+        - '{"text":"","extra":[{"text":"______________________________","obfuscated":false,"italic":false,"underlined":true,"strikethrough":false,"color":"aqua","bold":false},{"text":"","italic":false,"underlined":false,"color":"white"}]}'
+        enchants:
+          minecraft:ghast: 1
+  '3':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"🏹 ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFCACA","bold":true},{"text":"X","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFBABA","bold":true},{"text":"P","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FFABAB","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF9B9B","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF8C8C","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF7C7C","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF6D6D","bold":true},{"text":"V","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF5D5D","bold":true},{"text":"E
+          ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF4E4E","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF2F2F","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF1F1F","bold":true},{"text":"W","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FF1010","bold":true}]}'
+        lore:
+        - '{"text":"","extra":[{"text":"______________________________","obfuscated":false,"italic":false,"underlined":true,"strikethrough":false,"color":"aqua","bold":false},{"text":"","italic":false,"underlined":false,"color":"white"}]}'
+        - '""'
+        - '{"text":"","extra":[{"text":"• ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false},{"text":"PREMIUM
+          KIT ","italic":false,"color":"aqua","bold":true},{"text":"•","italic":false,"color":"aqua","bold":false}]}'
+        - '{"text":"","extra":[{"text":"• ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false},{"text":"Get
+          this kit in our store ","italic":false,"color":"white"},{"text":"→ ","italic":false,"color":"dark_aqua"},{"text":"/store","italic":false,"color":"aqua"}]}'
+        - '""'
+        - '{"text":"","extra":[{"text":"______________________________","obfuscated":false,"italic":false,"underlined":true,"strikethrough":false,"color":"aqua","bold":false},{"text":"","italic":false,"underlined":false,"color":"white"}]}'
+        enchants:
+          minecraft:bomber: 3
+  '4':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"🏹 ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"yellow","bold":false},{"text":"M","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#F5F88F","bold":true},{"text":"A","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E9EF83","bold":true},{"text":"G","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DEE778","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D2DE6C","bold":true},{"text":"C
+          ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C7D561","bold":true},{"text":"B","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B0C44A","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A4BB3E","bold":true},{"text":"W","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#99B333","bold":true}]}'
+        lore:
+        - '{"text":"","extra":[{"text":"______________________________","obfuscated":false,"italic":false,"underlined":true,"strikethrough":false,"color":"aqua","bold":false},{"text":"","italic":false,"underlined":false,"color":"white"}]}'
+        - '""'
+        - '{"text":"","extra":[{"text":"• ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false},{"text":"PREMIUM
+          KIT ","italic":false,"color":"aqua","bold":true},{"text":"•","italic":false,"color":"aqua","bold":false}]}'
+        - '{"text":"","extra":[{"text":"• ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false},{"text":"Get
+          this kit in our store ","italic":false,"color":"white"},{"text":"→ ","italic":false,"color":"dark_aqua"},{"text":"/store","italic":false,"color":"aqua"}]}'
+        - '""'
+        - '{"text":"","extra":[{"text":"______________________________","obfuscated":false,"italic":false,"underlined":true,"strikethrough":false,"color":"aqua","bold":false},{"text":"","italic":false,"underlined":false,"color":"white"}]}'
+        enchants:
+          minecraft:electrified_arrows: 3
+          minecraft:explosive_arrows: 3
+          minecraft:hover: 3
+          minecraft:sniper: 5
+          minecraft:vampiric_arrows: 3
+          minecraft:withered_arrows: 3
+  '5':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: ARROW
+      amount: 64
+  '6':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: ARROW
+      amount: 64
+  '7':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: ARROW
+      amount: 64
+  '8':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: ARROW
+      amount: 64
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false
+display:
+  default:
+    id: PLAYER_HEAD
+    name: '&2✎ &f| &a&lᴀʀᴄʜᴇʀ ᴋɪᴛ &f| &a✔'
+    amount: 1
+    lore:
+    - ''
+    - ' &2• &aInformation:'
+    - " "
+    - ' &2- &fStatus: #40FF26Unlocked 🔓 '
+    - ''
+    - ' &a[!] Left-Click to claim'
+    - ' &2[!] Right-click to preview '
+    - ''
+    skull_data:
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2UwZDNmMjhiOGUwZjBhNDVjYTJiNDJiNmY0OTViYmZkYTczNzMyZDNhM2YxMDhmNjM1MmU3NThlMWNiOWJhOSJ9fX0=
+  no_permission:
+    id: PLAYER_HEAD
+    name: '&2✎ &f| &a&lᴀʀᴄʜᴇʀ ᴋɪᴛ &f| &c✘'
+    amount: 1
+    lore:
+    - ''
+    - ' &2• &aInformation:'
+    - " "
+    - ' &2- &fStatus: #FF2626Locked 🔒 '
+    - ''
+    - ' &2- &fBuy this kits at &a/store'
+    - ''
+    - ' &2[!] Right-click to preview '
+    - ''
+    skull_data:
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2UwZDNmMjhiOGUwZjBhNDVjYTJiNDJiNmY0OTViYmZkYTczNzMyZDNhM2YxMDhmNjM1MmU3NThlMWNiOWJhOSJ9fX0=
+  cooldown:
+    id: PLAYER_HEAD
+    name: '&2✎ &f| &a&lᴀʀᴄʜᴇʀ ᴋɪᴛ &f| &c✘'
+    amount: 1
+    lore:
+    - ''
+    - ' &2• &aInformation:'
+    - " "
+    - ' &2- &fStatus: #FF2626Locked 🔒 '
+    - ' &2- &fRequires: &a&lᴀʀᴄʜᴇʀ '
+    - ' &2- &fClaim again in: &a%time% '
+    - ''
+    - ' &2[!] Right-click to preview '
+    - ''
+    skull_data:
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWFiYTczZjYzOWY0YmM0MmJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+

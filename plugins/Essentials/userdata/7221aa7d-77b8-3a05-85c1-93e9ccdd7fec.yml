@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 117.98.84.96
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754905164979
+  login: 1754904915672
+money: '0'
+last-account-name: HellxAman
+lastlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 68.91859451909588
+  y: 83.5
+  z: 107.97786727611636
+  yaw: -78.14989471435547
+  pitch: 9.752897262573242
+logoutlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: -4051.090399120668
+  y: 69.0
+  z: 4672.2739717926
+  yaw: -38.399810791015625
+  pitch: 5.702893257141113

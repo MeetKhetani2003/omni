@@ -1,0 +1,38 @@
+tasks:
+  mision:
+    type: "crafting"
+    amount: 64
+    item: TORCH
+
+display:
+  name: "&2📖 &f| &aCave explorer"
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Craft 64 torches. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a3,000 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{mision:progress}&7/64 crafted torches"
+  type: "CRAFTING_TABLE"
+
+rewards:
+  - "eco give {player} 3000"
+
+placeholders:
+  description: "&7Craft 64 torches."
+  progress: " &8- &f{mision:progress}&7/64 crafted torches"
+
+progress-placeholders:
+  '*': "&f{mision:progress}&7/64 crafted torches"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 9

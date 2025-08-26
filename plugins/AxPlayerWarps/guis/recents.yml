@@ -1,0 +1,105 @@
+
+#decoration-example:
+#  slot: 10
+#  type: STONE
+#  name: "&eDecoration!"
+#  actions:
+#    - "[MENU] close"
+#    - "[MESSAGE] &#FF0000Message"
+# DOCUMENTATION: https://docs.artillex-studios.com/axplayerwarps.html
+# ITEM BUILDER: https://docs.artillex-studios.com/item-builder.html
+
+title: '&0☀ | ᴠɪꜱɪᴛᴇᴅ ᴡᴀʀᴘꜱ (%page%/%pages%)'
+# a gui can have 1-6 rows
+rows: 5
+# how many items should be shown on a single page?
+page-size: 21
+
+# ----- ITEMS -----
+
+warp:
+  name: '&b◉ %name%'
+  lore:
+  - ' '
+  - '&b• &fDescription: '
+  - ' &7%description%'
+  - ' '
+  - '&a→ Information'
+  - '  &e• &fOwner: &e%owner%'
+  - '  &a• &fCreated: &a%created%'
+  - '  &3• &fLocation: &3%world%, %x%, %y%, %z%'
+  - '  &6• &fCategory: &6%category%'
+  - ' '
+  - '&e→ Statistics'
+  - '  &a• &fVisits: &a%visitors_unique%'
+  - '  &e• &fRating: &e%rating_stars% &6%rating_decimal%'
+  - '  &b• &fFavorite of: &b%favorites% players'
+  - ' '
+  - '  &6• &fCost of teleporting: &6%price%'
+  - '  &a• &fAccess: &a%access%'
+  - ' '
+  - '&a → &7(&aLeft-Click &7to teleport)' 
+  - '&6 → &7(&6Right-click &7for Review & Options)'
+
+# you can add as many decorations as you wish
+filler:
+  name: ' '
+  slot:
+  - 1
+  - 10
+  - 19
+  - 27-28
+  - 37
+  type: BLACK_STAINED_GLASS_PANE
+
+back:
+  slot: 36
+  name: '&c← ʙᴀᴄᴋ'
+  type: BARRIER
+  lore:
+  - ' '
+  - ' &fClick here to go back'
+  - ' &fto the previous menu!'
+  - ' '
+  actions:
+  - '[BACK]'
+  - '[SOUND] ui.button.click|1|1'
+
+previous-page:
+  slot: 0
+  material: ARROW
+  name: '&c← ᴘʀᴇᴠɪᴏᴜꜱ ᴘᴀɢᴇ'
+  lore:
+  - ' '
+  - ' &fClick here to go back'
+  - ' &fto the previous page!'
+  - ' '
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+  - '[PAGE] previous'
+
+refresh:
+  slot: 9
+  material: SUNFLOWER
+  name: '&e🕹 ʀᴇꜰʀᴇꜱʜ ᴍᴇɴᴜ'
+  lore:
+  - ' '
+  - ' &fClick here to'
+  - ' &frefresh the page!'
+  - ' '
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+  - '[REFRESH]'
+
+next-page:
+  slot: 18
+  material: SPECTRAL_ARROW
+  name: '&aɴᴇxᴛ ᴘᴀɢᴇ →'
+  lore:
+  - ' '
+  - ' &fClick here to go'
+  - ' &fto the next page!'
+  - ' '
+  actions:
+  - '[SOUND] ui.button.click|1|1'
+  - '[PAGE] next'

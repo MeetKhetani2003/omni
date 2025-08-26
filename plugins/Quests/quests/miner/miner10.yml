@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 1100
+    block: EMERALD_ORE
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #10"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 1100 emerald ore "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 64,516.13 ⛃ "
+    - " &#FFEEA9 • 40 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/1100 emerald ore mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 64,516.13"
+  - "xp give {player} 40l"
+
+placeholders:
+  description: "&7Mine 1100 emerald ore."
+  progress: " &8- &f{quest:progress}&7/1100 emerald ore mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/1100 emerald ore mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner9"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 10

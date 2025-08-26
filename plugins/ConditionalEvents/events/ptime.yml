@@ -1,0 +1,47 @@
+Events:
+  night:
+    type: call
+    actions:
+      default:
+      - 'to_all: message: &r'
+      - 'to_all: message: &r'
+      - 'to_all: message: &r   &e☪ &6&lᴍᴏᴅɪꜰɪᴇᴅ ᴡᴇᴀᴛʜᴇʀ &e✈'
+      - 'to_all: message: &r'
+      - 'to_all: message: &6 %player_name% &fhas changed the weather to night.'
+      - 'to_all: message: &r'
+      - 'to_all: message: &r'
+  day:
+    type: call
+    actions:
+      default:
+      - 'to_all: message: &r'
+      - 'to_all: message: &r'
+      - 'to_all: message: &r   &3☀ &b&lᴍᴏᴅɪꜰɪᴇᴅ ᴡᴇᴀᴛʜᴇʀ &3✈'
+      - 'to_all: message: &r'
+      - 'to_all: message: &b %player_name% &fhas changed the weather to day.'
+      - 'to_all: message: &r'
+      - 'to_all: message: &r'
+
+  storm:
+    type: call
+    actions:
+      default:
+      - 'to_all: message: &r'
+      - 'to_all: message: &r'
+      - 'to_all: message: &r   &2☁ &a&lᴍᴏᴅɪꜰɪᴇᴅ ᴡᴇᴀᴛʜᴇʀ &2☂'
+      - 'to_all: message: &r'
+      - 'to_all: message: &a %player_name% &fhas changed the weather to rainy.'
+      - 'to_all: message: &r'
+      - 'to_all: message: &r'
+
+  sun:
+    type: call
+    actions:
+      default:
+      - 'to_all: message: &r'
+      - 'to_all: message: &r'
+      - 'to_all: message: &r   &6☀ &e&lᴍᴏᴅɪꜰɪᴇᴅ ᴡᴇᴀᴛʜᴇʀ &6☀'
+      - 'to_all: message: &r'
+      - 'to_all: message: &e %player_name% &fhas changed the weather to sunny.'
+      - 'to_all: message: &r'
+      - 'to_all: message: &r'

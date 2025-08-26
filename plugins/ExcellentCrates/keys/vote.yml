@@ -1,0 +1,8 @@
+Name: '#FBEE00ᴠᴏᴛᴇ ᴋᴇʏ'
+Virtual: false
+ItemData:
+  Type: VANILLA
+  Tag:
+    Value: '{count:1,id:"minecraft:yellow_candle"}'
+    DataVersion: 4189
+ItemStackable: true

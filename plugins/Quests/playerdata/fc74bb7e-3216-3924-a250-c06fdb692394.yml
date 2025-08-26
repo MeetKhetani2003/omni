@@ -1,0 +1,47 @@
+quest-progress:
+  miner:
+    started: false
+    started-date: 1754910911416
+    completed: true
+    completed-before: true
+    completion-date: 1754910911416
+    task-progress:
+      quest:
+        completed: false
+  miner2:
+    started: false
+    started-date: 1754924351479
+    completed: true
+    completed-before: true
+    completion-date: 1754924351479
+    task-progress:
+      quest:
+        completed: false
+  miner3:
+    started: false
+    started-date: 1754924637353
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  lumberjack:
+    started: false
+    started-date: 1754974289165
+    completed: true
+    completed-before: true
+    completion-date: 1754974289165
+    task-progress:
+      quest:
+        completed: false
+  lumberjack2:
+    started: true
+    started-date: 1754977606716
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+        progress: 6

@@ -1,0 +1,38 @@
+tasks:
+  quest:
+    type: "crafting"
+    amount: 20
+    item: IRON_BLOCK
+
+display:
+  name: "&2📖 &f| &aBlacksmith"
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Craft 20 iron blocks. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a2,500 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{quest:progress}&7/20 crafted iron blocks"
+  type: "CRAFTING_TABLE"
+
+rewards:
+  - "eco give {player} 2500"
+
+placeholders:
+  description: "&7Craft 20 iron blocks."
+  progress: " &8- &f{quest:progress}&7/20 crafted iron blocks"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/20 crafted iron blocks"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 8

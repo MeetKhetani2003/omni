@@ -1,0 +1,10 @@
+name: MvM_BHAVDIP
+kits:
+  user:
+    cooldown: 1755426028030
+    one_time: false
+    bought: false
+  miner:
+    cooldown: 1755432886917
+    one_time: false
+    bought: false

@@ -1,0 +1,7 @@
+[26-01-2025 09:11:10] Plugin Loaded!
+[26-01-2025 09:25:21] Plugin Loaded!
+[26-01-2025 09:25:21] Plugin disabling.
+[26-01-2025 16:03:49] Plugin Loaded!
+[26-01-2025 16:03:49] notfifteen ranked up to &e⭐ ʟᴇᴠᴇʟ 1.
+[26-01-2025 16:03:49] notfifteen ranked up to &e⭐ ʟᴇᴠᴇʟ 2.
+[26-01-2025 16:03:49] Plugin disabling.

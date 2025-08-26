@@ -1,0 +1,38 @@
+tasks:
+  quest:
+    type: "taming"
+    amount: 64
+display:
+  name: "&6📖 &f| &eTamer #3"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Tame 64 animals. "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 40,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/64 tamed animals"
+  type: "CARROT_ON_A_STICK"
+
+rewards:
+  - "eco give {player} 40000"
+
+placeholders:
+  description: "&7Taming 64 pigs."
+  progress: " &8- &f{quest:progress}&7/64 tamed animals"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 tamed animals"
+
+options:
+  category: "weekly"
+  requires:
+    - "wtaming2"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 3

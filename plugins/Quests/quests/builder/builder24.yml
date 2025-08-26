@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 20000
+    block: PRISMARINE
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #24"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 20,000 Prismarine "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 154,838.71 ⛃ "
+    - " &#A0DEFF • 25 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/20,000 Prismarine placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 154,838.71"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Place 20,000 Prismarine."
+  progress: " &8- &f{quest:progress}&7/20,000 Prismarine placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/20,000 Prismarine placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder23"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 24

@@ -1,0 +1,44 @@
+tasks:
+  quest:
+    type: "fishing"
+    amount: 900
+    item: TROPICAL_FISH
+display:
+  name: "&#FF4646📖 &f| &#FF8585Fisherman #30"
+  lore-normal:
+    - ""
+    - " &#FF4646📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FF8585 • &7Catch 900 Tropical fish "
+    - ""
+    - " &#FF4646🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FF8585 • 258,064.52 ⛃ "
+    - " &#FF8585 • 50 EXP "
+    - " &#FF8585 • Badge "
+  lore-started:
+    - ""
+    - " &#FF4646📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FF8585 • &a{quest:progress}&7/900 Tropical fish caught"
+  type: "fishing_rod"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 258,064.52"
+  - "xp give {player} 50l"
+  - "lp user {player} permission set fisherman.badge.unlocked true"
+
+placeholders:
+  description: "&7Catch 900 Tropical fish."
+  progress: " &8- &f{quest:progress}&7/900 Tropical fish caught"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/900 Tropical fish caught"
+
+options:
+  category: "fisherman"
+  requires:
+    - "fisherman29"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 30

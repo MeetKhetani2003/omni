@@ -1,0 +1,227 @@
+panels:
+  menu:
+    perm: default
+    rows: 5
+    title: '&0☀ | ᴍᴇɴᴜ'
+    empty: BLACK_STAINED_GLASS_PANE
+    panelType:
+    - static
+    commands: 
+    - menu
+    item:
+      '10':
+        material: cps= self
+        stack: 1
+        name: '&b✎ &f| &bʏᴏᴜʀ ᴘʀᴏꜰɪʟᴇ'
+        lore:
+        - ''
+        - ' #E7E7E7• View your profile and stats • '
+        - ' '
+        - ' &b→ Click to view  ←'
+        - ''
+        commands:
+        - "sudo= profile"
+      '12':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDYyN2NkMzFjYjc2ZTc2OGM5MmI2ZjQ3YjdmZDJiZDljNzg3ZTk1MDdjZDk0NjlhNjhjZGQyMzdiNWI0Y2FlYSJ9fX0=
+        stack: 1
+        name: '&d✈ Warps'
+        lore:
+        - ''
+        - ' #E7E7E7• Server zones • '
+        - ' '
+        - ' &d→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= warps"
+      '13':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTk3ZTRlMjdhMDRhZmE1ZjA2MTA4MjY1YTliZmI3OTc2MzAzOTFjN2YzZDg4MGQyNDRmNjEwYmIxZmYzOTNkOCJ9fX0=
+        stack: 1
+        name: '&a✈ Rtp'
+        lore:
+        - ''
+        - ' #E7E7E7• Quick teleport menu • '
+        - ' '
+        - ' &a→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= rtp"
+      '14':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWQ1YzM4ZmI1NjMyMGZhMTM2MzdhY2ZlODIwNzdiNmQ3ODBiODg5Zjc3NDJkNjliY2M2ZTVhZTAzNWVhZmQyNyJ9fX0=
+        stack: 1
+        name: '&e✈ Daily rewards'
+        lore:
+        - ''
+        - ' #E7E7E7• Claim you reward • '
+        - ' '
+        - ' &e→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= rewards"
+      '15':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2I3Y2RhODNlODQ1ZjE3Zjk2ZWI2ODZhOWVkZmVkMzAyNmFjNjVkNzRlNTRiZGYyODNkZDA5ZDljMjU0ZGVlNyJ9fX0=
+        stack: 1
+        name: '&b✈ Auction House'
+        lore:
+        - ''
+        - ' #E7E7E7• Auction your items • '
+        - ' '
+        - ' &b→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= ah"
+      '16':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjMxMWU4NDIyNDk3NDUxMTMzMzM4NzhmZDVhOGQ4ZWIyMjgwYmNiYWI3Njg5ZTQ3M2YxNjY5NjIzYTExYzk5NyJ9fX0=
+        stack: 1
+        name: '&e✈ Shop'
+        lore:
+        - ''
+        - ' #E7E7E7• Buy and sell items • '
+        - ' '
+        - ' &e→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= shop"
+      '19':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWM1ZDczY2I0ZGMwNjUzMTQ2MzBiN2RjNTBmZDQ0ZjE4MzM2MzdmMDdkZGRjYTdmZWRkYzIwOGMyMTUwNGQ2NSJ9fX0=
+        stack: 1
+        name: '&e✎ &f| &eʏᴏᴜʀ ꜱᴇᴛᴛɪɴɢꜱ'
+        lore:
+        - ''
+        - ' #E7E7E7• View your settings • '
+        - ' '
+        - ' &e→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= settings"
+      '21':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDVmZGEzOTQ2NmM3NjhkOTNmMTgwMzZkNzc1ODQxMTEwNzJhYTVmOWJiNTU5MmRkNGIzY2RhN2QzYjc3ODhmNiJ9fX0=
+        stack: 1
+        name: '&b✈ Player Warps'
+        lore:
+        - ''
+        - ' #E7E7E7• View player warps • '
+        - ' '
+        - ' &b→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= pwarp"
+      '22':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWFmNjQ1ZjQ4MjRlNTRkMjY5NzJkMGJmNzIxMWI2ODE1MzgyMWRjM2EwZGY5OTJlNzY2NWNiMjFjNjk2OTBkYSJ9fX0=
+        stack: 1
+        name: '&a✈ Quests'
+        lore:
+        - ''
+        - ' #E7E7E7• Activate and complete quests • '
+        - ' '
+        - ' &a→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= quests"
+      '23':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjEzNjcyNDc0NWM4YzlhYmM3NWNkZjIyMDVmMmNkMWQzM2U2YmZlZmE0MTVmOTk1YmU3NjkyMjkxMjE2OWVjOSJ9fX0=
+        stack: 1
+        name: '&b✈ Levels'
+        lore:
+        - ''
+        - ' #E7E7E7• Level up and unlock perks • '
+        - ' '
+        - ' &b→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= levels"
+      '24':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGZhNzBkNGNmZWEyZGFkN2M1NmMxYzBlNGFjZWJmYmJlOWE1NjZmYmM3NDdiYmY0ZTM0MmYyMWQ4N2E2MDBhYSJ9fX0=
+        stack: 1
+        name: '&6✈ Minions'
+        lore:
+        - ''
+        - ' #E7E7E7• Buy minions • '
+        - ' '
+        - ' &6→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= minions"
+      '25':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RjOTg1YTdhNjhjNTc0ZjY4M2MwYjg1OTUyMWZlYjNmYzNkMmZmYTA1ZmEwOWRiMGJhZTQ0YjhhYzI5YjM4NSJ9fX0=
+        stack: 1
+        name: '&d✈ Enchantsments'
+        lore:
+        - ''
+        - ' #E7E7E7• Buy random books • '
+        - ' '
+        - ' &d→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= enchants"
+      '28':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWQzMDhhZTI3YjU4YjY5NjQ1NDk3ZjlkYTg2NTk3ZWRhOTQ3ZWFjZDEwYzI5ZTNkNGJiZjNiYzc2Y2ViMWVhYiJ9fX0=
+        stack: 1
+        name: '&a✎ &f| &aʙᴀᴅɢᴇꜱ'
+        lore:
+        - ''
+        - ' #E7E7E7• View your badges • '
+        - ' '
+        - ' &a→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= badges"
+      '30':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWY1Yzk1YzE3NWZhMDA1OTA1ZTQ1MzUxY2RmYjA5YmY2ZDdmODdkZDg0NjE1YWQ3MjhiNTZmOTZkZGFlY2UwMyJ9fX0=
+        stack: 1
+        name: '&d✈ Skills'
+        lore:
+        - ''
+        - ' #E7E7E7• Unlock skills by doing tasks • '
+        - ' '
+        - ' &d→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= skills"
+      '31':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQ4NzVmMzhiYTFkNDhjZmRmMGIzNzFkNmZlOTM2OWI0NDMwOGViMDNjOGEyYmU5MDhhOTY2MTNkYTE4NDhiOCJ9fX0=
+        stack: 1
+        name: '&2✈ Jobs'
+        lore:
+        - ''
+        - ' #E7E7E7• Join jobs, earn money and exp • '
+        - ' '
+        - ' &2→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= jobs"
+      '32':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTBiYjQxYTllZDJhNmI1NzQ2NGE3OTM4YTRlYmFmODlmM2UyYTM4NTZkYTZiZmY4NmJiNDQyZWZjNmZlNWRlNSJ9fX0=
+        stack: 1
+        name: '&a✈ ClaimBlocks'
+        lore:
+        - ''
+        - ' #E7E7E7• Make your zone safe • '
+        - ' '
+        - ' &a→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= ClaimBlocks"
+      '33':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmFkOGEzYTNiMzZhZGQ1ZDk1NDFhOGVjOTcwOTk2ZmJkY2RlYTk0MTRjZDc1NGM1MGU0OGU1ZDM0ZjFiZjYwYSJ9fX0=
+        stack: 1
+        name: '&b✈ Tags'
+        lore:
+        - ''
+        - ' #E7E7E7• View tags • '
+        - ' '
+        - ' &b→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= tags"
+      '34':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2QxYjI3NWMwNTFjMGQ1ZGE4OTNjOWIzZDQ4ZTJhOGE4NzM5NDFlZWIzNDU5MGEwMjA3OTlkYmQyNTJjZjAzOSJ9fX0=
+        stack: 1
+        name: '&d✈ Pets'
+        lore:
+        - ''
+        - ' #E7E7E7• Buy pets • '
+        - ' '
+        - ' &d→ Click to open ←'
+        - ''
+        commands:
+        - "sudo= pets"

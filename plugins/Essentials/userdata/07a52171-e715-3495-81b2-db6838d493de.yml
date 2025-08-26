@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 106.222.219.115
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1755528715157
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755528815364
+  login: 1755527547007
+money: '55149.6'
+last-account-name: VedPlayzInd7
+logoutlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: -741.8727131026947
+  y: 95.0
+  z: -685.1899716278365
+  yaw: -135.44949340820312
+  pitch: -14.212803840637207
+lastlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: -3769.9337391642453
+  y: 68.0
+  z: 4869.939244208592
+  yaw: 32.863922119140625
+  pitch: 58.4999885559082

@@ -1,0 +1,29 @@
+# Whether the plugin is enabled
+enabled: true
+
+# Whether falling block animation is enabled
+falling-animation: false
+
+
+# List of log types that can be timbered
+log-types:
+  - OAK_LOG
+  - SPRUCE_LOG
+  - BIRCH_LOG
+  - JUNGLE_LOG
+  - ACACIA_LOG
+  - DARK_OAK_LOG
+  - CRIMSON_STEM
+  - WARPED_STEM
+  - MANGROVE_LOG
+  - CHERRY_LOG
+  - PALE_OAK_LOG
+  - OAK_WOOD
+  - SPRUCE_WOOD
+  - BIRCH_WOOD
+  - DARK_OAK_WOOD
+  - CRIMSON_STEM
+  - WARPED_STEM
+  - MANGROVE_WOOD
+  - CHERRY_WOOD
+  - PALE_OAK_WOOD

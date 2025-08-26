@@ -1,0 +1,38 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 64
+    block: STONE_BRICKS
+
+display:
+  name: "&2📖 &f| &aBuilder #2"
+  lore-normal:
+    - ""
+    - " &a📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &2 • &7Place 64 stone bricks. "
+    - ""
+    - " &a🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &2 • &a2,500 ⛃ "
+  lore-started:
+    - ""
+    - " &a📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &2 • &a{quest:progress}&7/64 stone bricks placed"
+  type: "STONE_BRICKS"
+
+rewards:
+  - "eco give {player} 2500"
+
+placeholders:
+  description: "&7Place 64 stone bricks."
+  progress: " &8- &f{quest:progress}&7/64 stone bricks placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 stone bricks placed"
+
+options:
+  category: "daily"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 1440
+  sort-order: 6

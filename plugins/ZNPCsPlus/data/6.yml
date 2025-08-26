@@ -1,0 +1,33 @@
+id: '6'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 3aff651c-fea6-42e2-ba45-2bb759b1e2be
+world: Spawn
+location:
+  x: 53.5
+  y: 84.0
+  z: 102.5
+  yaw: -135.17773
+  pitch: 3.1246982
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin: fetching;senapispider
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  look: CLOSEST_PLAYER
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines:
+  - '&#fffd7c💰 &f| &#fffd7c&lꜱʜᴏᴘ &f| &#fffd7c💰'
+  - '&#cdcdcd(/shop)'
+  - '&fᴀ &#fffd7cᴠᴀʀɪᴇᴛʏ &fᴏꜰ ɪᴛᴇᴍꜱ ʏᴏᴜ ᴄᴀɴ &#fffd7cʙᴜʏ&f.'
+  - '&fʏᴏᴜ ᴄᴀɴ ᴀʟꜱᴏ &#fffd7cꜱᴇʟʟ ᴛʜᴇᴍ'
+  - ''
+  - '&#fffd7c↓ ᴄʟɪᴄᴋ ʜᴇʀᴇ ↓'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;c2hvcA==;0;ANY_CLICK;0

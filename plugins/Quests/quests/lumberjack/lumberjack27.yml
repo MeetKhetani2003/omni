@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 1100
+    block: CRIMSON_STEM
+display:
+  name: "&#AACB73📖 &f| &#CDE990Lumberjack #27"
+  lore-normal:
+    - ""
+    - " &#AACB73📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#CDE990 • &7Chop 1100 crimson stem "
+    - ""
+    - " &#AACB73🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#CDE990 • 116,129.03 ⛃ "
+    - " &#CDE990 • 50 EXP "
+  lore-started:
+    - ""
+    - " &#AACB73📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#CDE990 • &a{quest:progress}&7/1100 crimson stem chopped"
+  type: "IRON_AXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 116,129.03"
+  - "xp give {player} 50l"
+
+placeholders:
+  description: "&7Chop 1100 crimson stem."
+  progress: " &8- &f{quest:progress}&7/1100 crimson stem chopped"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/1100 crimson stem chopped"
+
+options:
+  category: "lumberjack"
+  requires:
+    - "lumberjack26"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 27

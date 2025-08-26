@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 6000
+    block: CRYING_OBSIDIAN
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #23"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 6,000 Crying obsidian "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 148,387.10 ⛃ "
+    - " &#FFEEA9 • 30 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/6,000 Crying obsidian mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 148,387.10"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Mine 6,000 Crying obsidian."
+  progress: " &8- &f{quest:progress}&7/6,000 Crying obsidian mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/6,000 Crying obsidian mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner22"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 23

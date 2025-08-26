@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "smelting"
+    amount: 200
+    item: ANCIENT_DEBRIS
+display:
+  name: "&#CAD315📖 &f| &#E4E978Blacksmith #13"
+  lore-normal:
+    - ""
+    - " &#CAD315📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#E4E978 • &7Smelt 200 ancient debris "
+    - ""
+    - " &#CAD315🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#E4E978 • 55,913.98 ⛃ "
+    - " &#E4E978 • 30 EXP "
+  lore-started:
+    - ""
+    - " &#CAD315📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#E4E978 • &a{quest:progress}&7/200 ancient debris melted"
+  type: "SMITHING_TABLE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 55,913.98"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Smelt 200 ancient debris."
+  progress: " &8- &f{quest:progress}&7/200 ancient debris melted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/200 ancient debris melted"
+
+options:
+  category: "blacksmith"
+  requires:
+    - "blacksmith12"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 13

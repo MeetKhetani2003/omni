@@ -1,0 +1,27 @@
+open_command: discord
+register_command: true
+size: 27
+menu_title: 'ᴅɪsᴄᴏʀᴅ ʟɪɴᴋs'
+
+items:
+
+  'filler':
+    material: BLUE_STAINED_GLASS_PANE
+    display_name: "&f"
+    data: 1
+    slots: [0-26]
+
+  'invite':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY2NGU1NGU3NjI4N2UzZmUyYmQzOTdjMDk4ZWU3YTRiZDBmOWM4OGY5MzlmZGU4YmFiNzhjMzI3MWE0NjE4ZiJ9fX0=
+    data: 1
+    slot: 13
+    display_name: "&fJoin &#5865F2&lDISCORD &fServer"
+    lore:
+      - ""
+      - "&f▶ Join the server with &#5865F2https://discord.gg/qQqSMTe2jD"
+      - "&for click this for a link in the chat"
+      - ""
+    left_click_commands:
+      - '[message] &f▶ Join the Discord server with &#5865F2https://discord.gg/qQqSMTe2jD'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[close]'

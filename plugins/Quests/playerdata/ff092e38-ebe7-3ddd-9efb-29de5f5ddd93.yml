@@ -1,0 +1,28 @@
+quest-progress:
+  killer:
+    started: false
+    started-date: 1755510326811
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false
+  miner:
+    started: false
+    started-date: 1755510249697
+    completed: true
+    completed-before: true
+    completion-date: 1755510249697
+    task-progress:
+      quest:
+        completed: false
+  miner2:
+    started: false
+    started-date: 1755510318731
+    completed: false
+    completed-before: false
+    completion-date: 0
+    task-progress:
+      quest:
+        completed: false

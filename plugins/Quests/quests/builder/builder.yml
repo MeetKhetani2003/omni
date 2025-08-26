@@ -1,0 +1,40 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 500
+    block: WHITE_WOOL
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 500 white wool "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 6,451.61 ⛃ "
+    - " &#A0DEFF • 15 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/500 white wools placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 6,451.61"
+  - "xp give {player} 15l"
+
+placeholders:
+  description: "&7Place 500 white wool."
+  progress: " &8- &f{quest:progress}&7/500 white wools placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/500 white wools placed"
+
+options:
+  category: "builder"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 1

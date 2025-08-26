@@ -1,0 +1,41 @@
+tasks:
+  quest:
+    type: "walking"
+    distance: 25000
+display:
+  name: "&#9EB23B📖 &f| &#C7D36FExplorer #5"
+  lore-normal:
+    - ""
+    - " &#9EB23B📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#C7D36F • &7Travel 25,000 metres "
+    - ""
+    - " &#9EB23B🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#C7D36F • 19,892.47 ⛃ "
+    - " &#C7D36F • 15 EXP "
+  lore-started:
+    - ""
+    - " &#9EB23B📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#C7D36F • &a{quest:progress}&7/25,000 metres traveled"
+  type: "SPYGLASS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 19,892.47"
+  - "xp give {player} 15l"
+
+placeholders:
+  description: "&7Travel 25,000 metres."
+  progress: " &8- &f{quest:progress}&7/25,000 metres traveled"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/25,000 metres traveled"
+
+options:
+  category: "explorer"
+  requires:
+    - "explorer4"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 5

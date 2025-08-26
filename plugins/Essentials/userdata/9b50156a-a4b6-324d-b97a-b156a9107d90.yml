@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 117.241.251.8
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1755536097636
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755536429280
+  login: 1755536079737
+money: '28526.13'
+last-account-name: HellxBooi
+logoutlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: 2681.300000011921
+  y: 73.0
+  z: -3618.908616606662
+  yaw: 107.475341796875
+  pitch: 22.373794555664062
+lastlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: 2695.66621026251
+  y: 77.99438532547656
+  z: -3660.5204502970164
+  yaw: -120.0479736328125
+  pitch: 37.11125564575195

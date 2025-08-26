@@ -1,0 +1,1297 @@
+default:
+  auto-rankup: false
+  Level1:
+    name: '&e⭐ ʟᴇᴠᴇʟ 1'
+    prefix: ' &e⭐ 1'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ "
+      - "   &b• &f2 job limit "
+      - "   &b• &f3 auctions limit "
+      - "   &b• &f2 homes limit "
+      - "   &b• &f8 chestshop limit "
+      - "   &b• &f8 Essence block "
+      - "   &b• &f/heal - 5d "
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 100k ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:100000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b5h %changeoutput_>=_input:{statistic_hours_played}_matcher:5_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b5 %changeoutput_>=_input:{player_level}_matcher:5_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 100000'
+      - '%statistic_hours_played% >= 5'
+      - '%player_level% >= 5'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f2 job limit"
+        - "   &b• &f3 auctions limit"
+        - "   &b• &f2 homes limit"
+        - "   &b• &f8 chestshop limit"
+        - "   &b• &f8 Essence block"
+        - "   &b• &f/heal - 5d"
+        - ""
+    not-on-rank:
+      enabled: false
+      lore:
+        - 'doesn''t matter because this is the first rank'
+    commands:
+      - 'eco take {player} 100000'
+      - 'xp take {player} 5l'
+      - 'lp user {player} parent add level1'
+      - 'lp user {player} permission settemp essentials.heal true 5d'
+      - 'mm i give {player} Essence_Block 8'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 1 &b&lGG!'
+  Level2:
+    name: '&e⭐ ʟᴇᴠᴇʟ 2'
+    prefix: ' &e⭐ 2'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f2 pwarp limit"
+      - "   &b• &f2 claimblocks limit"
+      - "   &b• &f2 pv limit"
+      - "   &b• &f2 Rare crate key"
+      - "   &b• &f5 Notch"
+      - "   &b• &f/ec - 5d"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 200k ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:200000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b10h %changeoutput_>=_input:{statistic_hours_played}_matcher:10_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b10 %changeoutput_>=_input:{player_level}_matcher:10_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 200000'
+      - '%statistic_hours_played% >= 10'
+      - '%player_level% >= 10'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f2 pwarp limit"
+        - "   &b• &f2 claimblocks limit"
+        - "   &b• &f2 pv limit"
+        - "   &b• &f2 Rare crate key"
+        - "   &b• &f5 Notch"
+        - "   &b• &f/ec - 5d"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f2 pwarp limit"
+        - "   &b• &f2 claimblocks limit"
+        - "   &b• &f2 pv limit"
+        - "   &b• &f2 Rare crate key"
+        - "   &b• &f5 Notch"
+        - "   &b• &f/ec - 5d"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 1."
+    commands:
+      - 'eco take {player} 200000'
+      - 'xp take {player} 10l'
+      - 'lp user {player} parent add level2'
+      - 'crate key give {player} rare 2'
+      - 'lp user {player} permission settemp essentials.enderchest true 5d'
+      - 'give {player} notchapple 5'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 2 &b&lGG!'
+
+  Level3:
+    name: '&e⭐ ʟᴇᴠᴇʟ 3'
+    prefix: ' &e⭐ 3'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f3 job limit"
+      - "   &b• &f6 auctions limit"
+      - "   &b• &f4 homes limit"
+      - "   &b• &f10 chestshop limit"
+      - "   &b• &f16 Essence block"
+      - "   &b• &f/heal - 7d"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 300k ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:300000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b20h %changeoutput_>=_input:{statistic_hours_played}_matcher:20_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b15 %changeoutput_>=_input:{player_level}_matcher:15_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 300000'
+      - '%statistic_hours_played% >= 20'
+      - '%player_level% >= 15'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f3 job limit"
+        - "   &b• &f6 auctions limit"
+        - "   &b• &f4 homes limit"
+        - "   &b• &f10 chestshop limit"
+        - "   &b• &f16 Essence block"
+        - "   &b• &f/heal - 7d"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f3 job limit"
+        - "   &b• &f6 auctions limit"
+        - "   &b• &f4 homes limit"
+        - "   &b• &f10 chestshop limit"
+        - "   &b• &f16 Essence block"
+        - "   &b• &f/heal - 7d"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 2."
+    commands:
+      - 'eco take {player} 300000'
+      - 'xp take {player} 15l'
+      - 'lp user {player} parent add level3'
+      - 'lp user {player} permission settemp essentials.heal true 7d'
+      - 'mm i give {player} Essence_Block 16'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 3 &b&lGG!'
+
+  Level4:
+    name: '&e⭐ ʟᴇᴠᴇʟ 4'
+    prefix: ' &e⭐ 4'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f3 pwarp limit"
+      - "   &b• &f3 claimblocks limit"
+      - "   &b• &f4 pv limit"
+      - "   &b• &f3 rare crate key"
+      - "   &b• &f2 quest limit"
+      - "   &b• &f1 elytra"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 400k ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:400000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b25h %changeoutput_>=_input:{statistic_hours_played}_matcher:25_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b20 %changeoutput_>=_input:{player_level}_matcher:20_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 400000'
+      - '%statistic_hours_played% >= 25'
+      - '%player_level% >= 20'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f3 pwarp limit"
+        - "   &b• &f3 claimblocks limit"
+        - "   &b• &f4 pv limit"
+        - "   &b• &f3 rare crate key"
+        - "   &b• &f2 quest limit"
+        - "   &b• &f1 elytra"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f3 pwarp limit"
+        - "   &b• &f3 claimblocks limit"
+        - "   &b• &f4 pv limit"
+        - "   &b• &f3 rare crate key"
+        - "   &b• &f2 quest limit"
+        - "   &b• &f1 elytra"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 3."
+    commands:
+      - 'eco take {player} 400000'
+      - 'xp take {player} 20l'
+      - 'lp user {player} parent add level4'
+      - 'crate key give {player} rare 3'
+      - 'give {player} elytra 1'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 4 &b&lGG!'
+
+  Level5:
+    name: '&e⭐ ʟᴇᴠᴇʟ 5'
+    prefix: ' &e⭐ 5'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f4 job limit"
+      - "   &b• &f9 auctions limit"
+      - "   &b• &f6 homes limit"
+      - "   &b• &f12 chestshop limit"
+      - "   &b• &f32 Essence block"
+      - "   &b• &f/heal - 15d"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 500k ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:500000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b30h %changeoutput_>=_input:{statistic_hours_played}_matcher:30_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b25 %changeoutput_>=_input:{player_level}_matcher:25_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 500000'
+      - '%statistic_hours_played% >= 30'
+      - '%player_level% >= 25'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f4 job limit"
+        - "   &b• &f9 auctions limit"
+        - "   &b• &f6 homes limit"
+        - "   &b• &f12 chestshop limit"
+        - "   &b• &f32 Essence block"
+        - "   &b• &f/heal - 15d"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f4 job limit"
+        - "   &b• &f9 auctions limit"
+        - "   &b• &f6 homes limit"
+        - "   &b• &f12 chestshop limit"
+        - "   &b• &f32 Essence block"
+        - "   &b• &f/heal - 15d"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 4."
+    commands:
+      - 'eco take {player} 500000'
+      - 'xp take {player} 25l'
+      - 'lp user {player} parent add level5'
+      - 'lp user {player} permission settemp essentials.heal true 15d'
+      - 'mm i give {player} Essence_Block 32'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 5 &b&lGG!'
+
+  Level6:
+    name: '&e⭐ ʟᴇᴠᴇʟ 6'
+    prefix: ' &e⭐ 6'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f4 pwarp limit"
+      - "   &b• &f4 claimblocks limit"
+      - "   &b• &f6 pv limit"
+      - "   &b• &f4 rare crate key"
+      - "   &b• &f10 Notch"
+      - "   &b• &f/ec - 7d"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 600k ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:600000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b35h %changeoutput_>=_input:{statistic_hours_played}_matcher:35_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b30 %changeoutput_>=_input:{player_level}_matcher:30_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 600000'
+      - '%statistic_hours_played% >= 35'
+      - '%player_level% >= 30'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f4 pwarp limit"
+        - "   &b• &f4 claimblocks limit"
+        - "   &b• &f6 pv limit"
+        - "   &b• &f4 rare crate key"
+        - "   &b• &f10 Notch"
+        - "   &b• &f/ec - 7d"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f4 pwarp limit"
+        - "   &b• &f4 claimblocks limit"
+        - "   &b• &f6 pv limit"
+        - "   &b• &f4 rare crate key"
+        - "   &b• &f10 Notch"
+        - "   &b• &f/ec - 7d"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 5."
+    commands:
+      - 'eco take {player} 600000'
+      - 'xp take {player} 30l'
+      - 'lp user {player} parent add level6'
+      - 'crate key give %player_name% rare 4'
+      - 'lp user {player} permission settemp essentials.enderchest true 7d'
+      - 'give {player} notchapple 10'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 6 &b&lGG!'
+
+  Level7:
+    name: '&e⭐ ʟᴇᴠᴇʟ 7'
+    prefix: ' &e⭐ 7'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f5 job limit"
+      - "   &b• &f11 auctions limit"
+      - "   &b• &f8 homes limit"
+      - "   &b• &f14 chestshop limit"
+      - "   &b• &f64 Essence block"
+      - "   &b• &f/time - 5d"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 700k ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:700000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b40h %changeoutput_>=_input:{statistic_hours_played}_matcher:40_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b35 %changeoutput_>=_input:{player_level}_matcher:35_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 700000'
+      - '%statistic_hours_played% >= 40'
+      - '%player_level% >= 35'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f5 job limit"
+        - "   &b• &f11 auctions limit"
+        - "   &b• &f8 homes limit"
+        - "   &b• &f14 chestshop limit"
+        - "   &b• &f64 Essence block"
+        - "   &b• &f/time - 5d"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f5 job limit"
+        - "   &b• &f11 auctions limit"
+        - "   &b• &f8 homes limit"
+        - "   &b• &f14 chestshop limit"
+        - "   &b• &f64 Essence block"
+        - "   &b• &f/time - 5d"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 6."
+    commands:
+      - 'eco take {player} 700000'
+      - 'xp take {player} 35l'
+      - 'lp user {player} parent add level7'
+      - 'lp user {player} permission settemp ptime.manager true 5d'
+      - 'mm i give {player} Essence_Block 64'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 7 &b&lGG!'
+
+  Level8:
+    name: '&e⭐ ʟᴇᴠᴇʟ 8'
+    prefix: ' &e⭐ 8'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f5 pwarp limit"
+      - "   &b• &f5 claimblocks limit"
+      - "   &b• &f8 pv limit"
+      - "   &b• &f2 money crate key"
+      - "   &b• &f4 quest limit"
+      - "   &b• &f64 golden apple"
+      - "  "
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 800k ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:800000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b45h %changeoutput_>=_input:{statistic_hours_played}_matcher:45_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b40 %changeoutput_>=_input:{player_level}_matcher:40_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 800000'
+      - '%statistic_hours_played% >= 45'
+      - '%player_level% >= 40'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f5 pwarp limit"
+        - "   &b• &f5 claimblocks limit"
+        - "   &b• &f8 pv limit"
+        - "   &b• &f2 money crate key"
+        - "   &b• &f4 quest limit"
+        - "   &b• &f64 golden apple"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f5 pwarp limit"
+        - "   &b• &f5 claimblocks limit"
+        - "   &b• &f8 pv limit"
+        - "   &b• &f2 money crate key"
+        - "   &b• &f4 quest limit"
+        - "   &b• &f64 golden apple"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 7."
+    commands:
+      - 'eco take {player} 800000'
+      - 'xp take {player} 40l'
+      - 'lp user {player} parent add level8'
+      - 'crate key give {player} money 2'
+      - 'give {player} golden_apple 64'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 8 &b&lGG!'
+
+  Level9:
+    name: '&e⭐ ʟᴇᴠᴇʟ 9'
+    prefix: ' &e⭐ 9'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f6 job limit"
+      - "   &b• &f13 auctions limit"
+      - "   &b• &f10 homes limit"
+      - "   &b• &f16 chestshop limit"
+      - "   &b• &f8 Molten core block"
+      - "   &b• &f/time - 7d"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 900k ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:900000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b50h %changeoutput_>=_input:{statistic_hours_played}_matcher:50_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b45 %changeoutput_>=_input:{player_level}_matcher:45_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 900000'
+      - '%statistic_hours_played% >= 50'
+      - '%player_level% >= 45'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f6 job limit"
+        - "   &b• &f13 auctions limit"
+        - "   &b• &f10 homes limit"
+        - "   &b• &f16 chestshop limit"
+        - "   &b• &f8 Molten core block"
+        - "   &b• &f/time - 7d"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f6 job limit"
+        - "   &b• &f13 auctions limit"
+        - "   &b• &f10 homes limit"
+        - "   &b• &f16 chestshop limit"
+        - "   &b• &f8 Molten core block"
+        - "   &b• &f/time - 7d"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 8."
+    commands:
+      - 'eco take {player} 900000'
+      - 'xp take {player} 45l'
+      - 'lp user {player} parent add level9'
+      - 'lp user {player} permission settemp ptime.manager true 7d'
+      - 'mm i give {player} Molten_Core_Block 8'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 9 &b&lGG!'
+
+  Level10:
+    name: '&e⭐ ʟᴇᴠᴇʟ 10'
+    prefix: ' &e⭐ 10'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f6 pwarp limit"
+      - "   &b• &f6 claimblocks limit"
+      - "   &b• &f10 minions limit"
+      - "   &b• &f10 pv limit"
+      - "   &b• &f3 money crate key"
+      - "   &b• §e⛳ §f| §eᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §6[x16]"
+      - "   &b• &f/ec - 15d"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 1M ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:1000000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b55h %changeoutput_>=_input:{statistic_hours_played}_matcher:55_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b50 %changeoutput_>=_input:{player_level}_matcher:50_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 1000000'
+      - '%statistic_hours_played% >= 55'
+      - '%player_level% >= 50'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f6 pwarp limit"
+        - "   &b• &f6 claimblocks limit"
+        - "   &b• &f10 minions limit"
+        - "   &b• &f10 pv limit"
+        - "   &b• &f3 money crate key"
+        - "   &b• §e⛳ §f| §eᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §6[x16]"
+        - "   &b• &f/ec - 15d"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f6 pwarp limit"
+        - "   &b• &f6 claimblocks limit"
+        - "   &b• &f10 minions limit"
+        - "   &b• &f10 pv limit"
+        - "   &b• &f3 money crate key"
+        - "   &b• §e⛳ §f| §eᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §6[x16]"
+        - "   &b• &f/ec - 15d"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 9."
+    commands:
+      - 'eco take {player} 1000000'
+      - 'xp take {player} 50l'
+      - 'lp user {player} parent add level10'
+      - 'crate key give {player} money 3'
+      - 'lp user {player} permission settemp essentials.enderchest true 15d'
+      - 'console= ps give 16 {player} 1'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 10 &b&lGG!'
+
+  Level11:
+    name: '&e⭐ ʟᴇᴠᴇʟ 11'
+    prefix: ' &e⭐ 11'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f7 job limit"
+      - "   &b• &f15 auctions limit"
+      - "   &b• &f12 homes limit"
+      - "   &b• &f18 chestshop limit"
+      - "   &b• &f16 Molten core block"
+      - "   &b• &f/time - 15d"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 1.1M ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:1100000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b60h %changeoutput_>=_input:{statistic_hours_played}_matcher:60_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b55 %changeoutput_>=_input:{player_level}_matcher:55_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 1100000'
+      - '%statistic_hours_played% >= 60'
+      - '%player_level% >= 55'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f7 job limit"
+        - "   &b• &f15 auctions limit"
+        - "   &b• &f12 homes limit"
+        - "   &b• &f18 chestshop limit"
+        - "   &b• &f16 Molten core block"
+        - "   &b• &f/time - 15d"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f7 job limit"
+        - "   &b• &f15 auctions limit"
+        - "   &b• &f12 homes limit"
+        - "   &b• &f18 chestshop limit"
+        - "   &b• &f16 Molten core block"
+        - "   &b• &f/time - 15d"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 10."
+    commands:
+      - 'eco take {player} 1100000'
+      - 'xp take {player} 55l'
+      - 'lp user {player} parent add level11'
+      - 'lp user {player} permission settemp ptime.manager true 15d'
+      - 'mm i give {player} Molten_Core_Block 16'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 11 &b&lGG!'
+
+  Level12:
+    name: '&e⭐ ʟᴇᴠᴇʟ 12'
+    prefix: ' &e⭐ 12'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f7 pwarp limit"
+      - "   &b• &f7 claimblocks limit"
+      - "   &b• &f12 pv limit"
+      - "   &b• &f4 money crate key"
+      - "   &b• §a⛳ §f| §aᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §2[x32]"
+      - "   &b• &f6 quest limit"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 1.2M ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:1200000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b65h %changeoutput_>=_input:{statistic_hours_played}_matcher:65_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b60 %changeoutput_>=_input:{player_level}_matcher:60_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 1200000'
+      - '%statistic_hours_played% >= 65'
+      - '%player_level% >= 60'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f7 pwarp limit"
+        - "   &b• &f7 claimblocks limit"
+        - "   &b• &f12 pv limit"
+        - "   &b• &f4 money crate key"
+        - "   &b• §a⛳ §f| §aᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §2[x32]"
+        - "   &b• &f6 quest limit"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f7 pwarp limit"
+        - "   &b• &f7 claimblocks limit"
+        - "   &b• &f12 pv limit"
+        - "   &b• &f4 money crate key"
+        - "   &b• §a⛳ §f| §aᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §2[x32]"
+        - "   &b• &f6 quest limit"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 11."
+    commands:
+      - 'eco take {player} 1200000'
+      - 'xp take {player} 60l'
+      - 'lp user {player} parent add level12'
+      - 'crate key give {player} money 4'
+      - 'ps give 32 {player} 1'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 12 &b&lGG!'
+
+  Level13:
+    name: '&e⭐ ʟᴇᴠᴇʟ 13'
+    prefix: ' &e⭐ 13'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f8 job limit"
+      - "   &b• &f17 auctions limit"
+      - "   &b• &f14 homes limit"
+      - "   &b• &f20 chestshop limit"
+      - "   &b• &f32 Molten core block"
+      - "   &b• &f/fly - 5d"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 1.3M ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:1300000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b70h %changeoutput_>=_input:{statistic_hours_played}_matcher:70_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b65 %changeoutput_>=_input:{player_level}_matcher:65_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 1300000'
+      - '%statistic_hours_played% >= 70'
+      - '%player_level% >= 65'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f8 job limit"
+        - "   &b• &f17 auctions limit"
+        - "   &b• &f14 homes limit"
+        - "   &b• &f20 chestshop limit"
+        - "   &b• &f32 Molten core block"
+        - "   &b• &f/fly - 5d"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f8 job limit"
+        - "   &b• &f17 auctions limit"
+        - "   &b• &f14 homes limit"
+        - "   &b• &f20 chestshop limit"
+        - "   &b• &f32 Molten core block"
+        - "   &b• &f/fly - 5d"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 12."
+    commands:
+      - 'eco take {player} 1300000'
+      - 'xp take {player} 65l'
+      - 'lp user {player} parent add level13'
+      - 'lp user {player} permission settemp essentials.fly true 5d'
+      - 'mm i give {player} Molten_Core_Block 32'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 13 &b&lGG!'
+
+  Level14:
+    name: '&e⭐ ʟᴇᴠᴇʟ 14'
+    prefix: ' &e⭐ 14'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f8 pwarp limit"
+      - "   &b• &f8 claimblocks limit"
+      - "   &b• &f14 pv limit"
+      - "   &b• &f2 spawner crate key"
+      - "   &b• §b⛳ §f| §bᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §3[x64]"
+      - "   &b• &f8 quest limit"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 1.4M ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:1400000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b75h %changeoutput_>=_input:{statistic_hours_played}_matcher:75_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b70 %changeoutput_>=_input:{player_level}_matcher:70_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 1400000'
+      - '%statistic_hours_played% >= 75'
+      - '%player_level% >= 70'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f8 pwarp limit"
+        - "   &b• &f8 claimblocks limit"
+        - "   &b• &f14 pv limit"
+        - "   &b• &f2 spawner crate key"
+        - "   &b• §b⛳ §f| §bᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §3[x64]"
+        - "   &b• &f8 quest limit"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f8 pwarp limit"
+        - "   &b• &f8 claimblocks limit"
+        - "   &b• &f14 pv limit"
+        - "   &b• &f2 spawner crate key"
+        - "   &b• §b⛳ §f| §bᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §3[x64]"
+        - "   &b• &f8 quest limit"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 13."
+    commands:
+      - 'eco take {player} 1400000'
+      - 'xp take {player} 70l'
+      - 'lp user {player} parent add level14'
+      - 'crate key give {player} spawner 2'
+      - 'ps give 64 {player} 1'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 14 &b&lGG!'
+
+  Level15:
+    name: '&e⭐ ʟᴇᴠᴇʟ 15'
+    prefix: ' &e⭐ 15'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f9 job limit"
+      - "   &b• &f20 auctions limit"
+      - "   &b• &f16 homes limit"
+      - "   &b• &f22 chestshop limit"
+      - "   &b• &f64 Molten core block"
+      - "   &b• &f/fly - 7d"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 1.5M ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:1500000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b80h %changeoutput_>=_input:{statistic_hours_played}_matcher:80_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b75 %changeoutput_>=_input:{player_level}_matcher:75_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 1500000'
+      - '%statistic_hours_played% >= 80'
+      - '%player_level% >= 75'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f9 job limit"
+        - "   &b• &f20 auctions limit"
+        - "   &b• &f16 homes limit"
+        - "   &b• &f22 chestshop limit"
+        - "   &b• &f64 Molten core block"
+        - "   &b• &f/fly - 7d"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f9 job limit"
+        - "   &b• &f20 auctions limit"
+        - "   &b• &f16 homes limit"
+        - "   &b• &f22 chestshop limit"
+        - "   &b• &f64 Molten core block"
+        - "   &b• &f/fly - 7d"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 14."
+    commands:
+      - 'eco take {player} 1500000'
+      - 'xp take {player} 75l'
+      - 'lp user {player} parent add level15'
+      - 'lp user {player} permission settemp essentials.fly true 7d'
+      - 'mm i give {player} Molten_Core_Block 64'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 15 &b&lGG!'
+
+  Level16:
+    name: '&e⭐ ʟᴇᴠᴇʟ 16'
+    prefix: ' &e⭐ 16'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f10 pwarp limit"
+      - "   &b• &f9 claimblocks limit"
+      - "   &b• &f16 pv limit"
+      - "   &b• &f3 spawner crate key"
+      - "   &b• &f8 Frozen block"
+      - "   &b• &f10 quest limit"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 1.6M ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:1600000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b85h %changeoutput_>=_input:{statistic_hours_played}_matcher:85_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b80 %changeoutput_>=_input:{player_level}_matcher:80_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 1600000'
+      - '%statistic_hours_played% >= 85'
+      - '%player_level% >= 80'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f10 pwarp limit"
+        - "   &b• &f9 claimblocks limit"
+        - "   &b• &f16 pv limit"
+        - "   &b• &f3 spawner crate key"
+        - "   &b• &f8 Frozen block"
+        - "   &b• &f10 quest limit"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f10 pwarp limit"
+        - "   &b• &f9 claimblocks limit"
+        - "   &b• &f16 pv limit"
+        - "   &b• &f3 spawner crate key"
+        - "   &b• &f8 Frozen block"
+        - "   &b• &f10 quest limit"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 15."
+    commands:
+      - 'eco take {player} 1600000'
+      - 'xp take {player} 80l'
+      - 'lp user {player} parent add level16'
+      - 'crate key give {player} spawner 3'
+      - 'mm i give {player} Frozen_Block 8'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 16 &b&lGG!'
+
+  Level17:
+    name: '&e⭐ ʟᴇᴠᴇʟ 17'
+    prefix: ' &e⭐ 17'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f11 job limit"
+      - "   &b• &f23 auctions limit"
+      - "   &b• &f18 homes limit"
+      - "   &b• &f23 chestshop limit"
+      - "   &b• &f16 Frozen block"
+      - "   &b• &f/fly - 15d"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 1.7M ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:1700000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b90h %changeoutput_>=_input:{statistic_hours_played}_matcher:90_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b85 %changeoutput_>=_input:{player_level}_matcher:85_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 1700000'
+      - '%statistic_hours_played% >= 90'
+      - '%player_level% >= 85'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f11 job limit"
+        - "   &b• &f23 auctions limit"
+        - "   &b• &f18 homes limit"
+        - "   &b• &f23 chestshop limit"
+        - "   &b• &f16 Frozen block"
+        - "   &b• &f/fly - 15d"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f11 job limit"
+        - "   &b• &f23 auctions limit"
+        - "   &b• &f18 homes limit"
+        - "   &b• &f23 chestshop limit"
+        - "   &b• &f16 Frozen block"
+        - "   &b• &f/fly - 15d"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 16."
+    commands:
+      - 'eco take {player} 1700000'
+      - 'xp take {player} 85l'
+      - 'lp user {player} parent add level17'
+      - 'lp user {player} permission settemp essentials.fly true 15d'
+      - 'mm i give {player} Frozen_Block 16'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 17 &b&lGG!'
+
+  Level18:
+    name: '&e⭐ ʟᴇᴠᴇʟ 18'
+    prefix: ' &e⭐ 18'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f12 pwarp limit"
+      - "   &b• &f10 claimblocks limit"
+      - "   &b• &f18 pv limit"
+      - "   &b• &f4 spawner crate key"
+      - "   &b• &f32 Frozen block"
+      - "   &b• &f12 quest limit"
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 1.8M ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:1800000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b95h %changeoutput_>=_input:{statistic_hours_played}_matcher:95_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b90 %changeoutput_>=_input:{player_level}_matcher:90_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 1800000'
+      - '%statistic_hours_played% >= 95'
+      - '%player_level% >= 90'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f12 pwarp limit"
+        - "   &b• &f10 claimblocks limit"
+        - "   &b• &f18 pv limit"
+        - "   &b• &f4 spawner crate key"
+        - "   &b• &f32 Frozen block"
+        - "   &b• &f12 quest limit"
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f12 pwarp limit"
+        - "   &b• &f10 claimblocks limit"
+        - "   &b• &f18 pv limit"
+        - "   &b• &f4 spawner crate key"
+        - "   &b• &f32 Frozen block"
+        - "   &b• &f12 quest limit"
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 17."
+    commands:
+      - 'eco take {player} 1800000'
+      - 'xp take {player} 90l'
+      - 'lp user {player} parent add level18'
+      - 'crate key give {player} spawner 4'
+      - 'mm i give {player} Frozen_Block 32'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 18 &b&lGG!'
+
+  Level19:
+    name: '&e⭐ ʟᴇᴠᴇʟ 19'
+    prefix: ' &e⭐ 19'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f12 job limit"
+      - "   &b• &f25 auctions limit"
+      - "   &b• &f20 homes limit"
+      - "   &b• &f25 chestshop limit"
+      - "   &b• &f64 Frozen block"
+      - "   &b• &f/ptime "
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 1.9M ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:1900000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b100h %changeoutput_>=_input:{statistic_hours_played}_matcher:100_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b95 %changeoutput_>=_input:{player_level}_matcher:95_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 1900000'
+      - '%statistic_hours_played% >= 100'
+      - '%player_level% >= 95'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f12 job limit"
+        - "   &b• &f25 auctions limit"
+        - "   &b• &f20 homes limit"
+        - "   &b• &f25 chestshop limit"
+        - "   &b• &f64 Frozen block"
+        - "   &b• &f/ptime "
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f12 job limit"
+        - "   &b• &f25 auctions limit"
+        - "   &b• &f20 homes limit"
+        - "   &b• &f25 chestshop limit"
+        - "   &b• &f64 Frozen block"
+        - "   &b• &f/ptime "
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 18."
+    commands:
+      - 'eco take {player} 1900000'
+      - 'xp take {player} 95l'
+      - 'lp user {player} parent add level19'
+      - 'mm i give {player} Frozen_Block 64'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 19 &b&lGG!'
+
+  Level20:
+    name: '&e⭐ ʟᴇᴠᴇʟ 20'
+    prefix: ' &e⭐ 20'
+    item: TNT_MINECART
+    lore:
+      - ''
+      - "&b→ &lᴘᴇʀᴋꜱ"
+      - "   &b• &f15 pwarp limit"
+      - "   &b• &f15 claimblocks limit"
+      - "   &b• &f20 minions limit"
+      - "   &b• &f20 pv limit"
+      - "   &b• &f10 legendary crate key"
+      - "   &b• &f15 quest limit"
+      - "   &b• &fBypasses repair cooldowns"
+      - "   &b• #fa5603&lᴜʟᴛʀᴀ &f30d"
+      - "   &b• §d⛳ §f| §dᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §5[x128]"
+      - "   &b• &f/fly"
+      - "   &b• &f/nick"
+      - "   &b• &f/ps flag"
+      - "   &b• &f/heal"
+      - "   &b• &f/back"
+      - "   &b• &f/ec"
+      - "   &b• &f/ptime "
+      - ""
+      - "&b→ &lʀᴇǫᴜɪʀᴇᴍᴇɴᴛꜱ:"
+      - "   &b• &fᴍᴏɴᴇʏ:&b 2M ⛁ %changeoutput_>=_input:{vault_eco_balance}_matcher:2000000_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴘʟᴀʏᴛɪᴍᴇ: &b110h %changeoutput_>=_input:{statistic_hours_played}_matcher:110_ifmatch:&a✔_else:&c✘%"
+      - "   &b• &fᴇxᴘ: &b100 %changeoutput_>=_input:{player_level}_matcher:100_ifmatch:&a✔_else:&c✘%"
+      - ""
+      - "&#40FF26→ ᴄʟɪᴄᴋ ᴛᴏ ʟᴇᴠᴇʟ ᴜᴘ ←"
+    requirements:
+      - '%vault_eco_balance_fixed% >= 2000000'
+      - '%statistic_hours_played% >= 110'
+      - '%player_level% >= 100'
+    cost: 5
+    hide-nbt: true
+    completion-lore:
+      enabled: true
+      item: CHEST_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴜɴʟᴏᴄᴋᴇᴅ ᴘᴇʀᴋꜱ"
+        - "   &b• &f15 pwarp limit"
+        - "   &b• &f15 claimblocks limit"
+        - "   &b• &f20 minions limit"
+        - "   &b• &f20 pv limit"
+        - "   &b• &f10 legendary crate key"
+        - "   &b• &f15 quest limit"
+        - "   &b• &fBypasses repair cooldowns"
+        - "   &b• #fa5603&lᴜʟᴛʀᴀ &f30d"
+        - "   &b• §d⛳ §f| §dᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §5[x128]"
+        - "   &b• &f/fly"
+        - "   &b• &f/nick"
+        - "   &b• &f/ps flag"
+        - "   &b• &f/heal"
+        - "   &b• &f/back"
+        - "   &b• &f/ec"
+        - "   &b• &f/ptime "
+        - ""
+    not-on-rank:
+      enabled: true
+      item: TNT_MINECART
+      lore:
+        - ""
+        - "&b→ &lᴘᴇʀᴋꜱ"
+        - "   &b• &f15 pwarp limit"
+        - "   &b• &f15 claimblocks limit"
+        - "   &b• &f20 minions limit"
+        - "   &b• &f20 pv limit"
+        - "   &b• &f10 legendary crate key"
+        - "   &b• &f15 quest limit"
+        - "   &b• &fBypasses repair cooldowns"
+        - "   &b• #fa5603&lᴜʟᴛʀᴀ &f30d"
+        - "   &b• §d⛳ §f| §dᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §5[x128]"
+        - "   &b• &f/fly"
+        - "   &b• &f/nick"
+        - "   &b• &f/ps flag"
+        - "   &b• &f/heal"
+        - "   &b• &f/back"
+        - "   &b• &f/ec"
+        - "   &b• &f/ptime "
+        - ""
+        - " &6ᴛᴏ ᴜɴʟᴏᴄᴋ ᴛʜɪꜱ ʟᴇᴠᴇʟ "
+        - " &6ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ʟᴇᴠᴇʟ 19."
+    commands:
+      - 'eco take {player} 2000000'
+      - 'xp take {player} 100l'
+      - 'lp user {player} parent add level20'
+      - 'crate key give {player} legendary 10'
+      - 'lp user {player} parent addtemp ultra 30d'
+      - 'ps give 128 {player} 1'
+      - 'bc &#40FF26{player} &fhas reached &#40FF26Level 20 &b&lGG!'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

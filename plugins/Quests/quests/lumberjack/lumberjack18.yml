@@ -1,0 +1,44 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 850
+    blocks: 
+     - DARK_OAK_LOG
+     - DARK_OAK_WOOD
+display:
+  name: "&#AACB73📖 &f| &#CDE990Lumberjack #18"
+  lore-normal:
+    - ""
+    - " &#AACB73📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#CDE990 • &7Chop 850 dark oak logs "
+    - ""
+    - " &#AACB73🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#CDE990 • 77,419.35 ⛃ "
+    - " &#CDE990 • 40 EXP "
+  lore-started:
+    - ""
+    - " &#AACB73📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#CDE990 • &a{quest:progress}&7/850 dark oak logs chopped"
+  type: "IRON_AXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 77,419.35"
+  - "xp give {player} 40l"
+
+placeholders:
+  description: "&7Chop 850 dark oak logs."
+  progress: " &8- &f{quest:progress}&7/850 dark oak logs chopped"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/850 dark oak logs chopped"
+
+options:
+  category: "lumberjack"
+  requires:
+    - "lumberjack17"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 18

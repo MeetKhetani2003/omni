@@ -1,0 +1,51 @@
+type: CAPTURE
+name: arena
+capture: 30
+cooldownStart: 300
+stopAfterSeconds: 3600
+startCommands: []
+endCommands: []
+randomEndCommands:
+  commandAmount: 0
+  commands: []
+enableStartCapMessage: true
+enableLooseCapMessage: true
+enableEverySecondsCapMessage: false
+minLocation:
+  world: Spawn
+  x: -734
+  y: 96
+  z: -688
+maxLocation:
+  world: Spawn
+  x: -749
+  y: 94
+  z: -703
+scoreboard:
+  cooldown:
+    enable: false
+    title: zKoth
+    lines:
+    - Default Configuration
+  start:
+    enable: false
+    title: zKoth
+    lines:
+    - Default Configuration
+hologram:
+  enable: false
+  lines: []
+  world: Spawn
+  x: -741
+  y: 95
+  z: -695
+progressBar:
+  length: 10
+  symbol: '-'
+  completedColor: '&a'
+  notCompletedColor: '&7'
+loot:
+  type: NONE
+  random: 0
+  items:
+  - H4sIAAAAAAAA/71UvW/TQBR/zUdVUiRC2JBAkWFBSh3S0lJSdUjSBkVKQ6SIL1VVdXauqZuzz5yfo4QqCBY6dIABZhgYO/JXMPA3ADMMsLDy7ERJSPfc4Ht+/vn3cWff2S+IewquStXSDb/dtlD30RK6JfXHirkuV3/q93/+Tsl4BOaqELWZi3CpesQ6LBsAszvM3ei6RLFqSltvSdkSXKfSlg5NQnAT9Ypt+8gMwQl8s8GVxYT1nDfLUtkwHBGIVCHW5j0PITWgF8xpZR8YR8SwUYX5DhM+957BC4h1XV/Bld0QpgcwfQh7+/XJh6R3S0QAui6xxhAim5sIcx2kuudymmyOzA9o5geA6xPRLafDHZSqp1eQ2w1kZpuSXR7rVBzkLa5SPz5++vvqZJ3WpALx0FlXQXKMq/m2wdXrs/fXFt99Ox3aSe4hLJaeFmr7pUJtq7odhoHwGh07CooFhAuBz6WB54tNy3MF6y05jLqQqvuGsMxi6PlRuCyTgRYC7zv0NkLiYa1R3y5VypUSRnePNeRd1PKaltGoUEzLj3tfXlLXQ2W1OR4q6bcOtfwBEx7PaNI48D2TIW+OWoYUdIPKp9pC2k5z9Mh3mlwJy5lA03cgFWncyOWK5XJZ62dGst8/z0T3bqHwv+5s4pburU7HPUnPQHh5ef32tPDpLHTX14rnAs9Cd2t1bWp/38xAdmXlTi6Q3esj6MeJNA36sUxOp56DpiIJLx9O+3Sw6RYxpDXFFNcS/X8t3zOTeAUAAA==

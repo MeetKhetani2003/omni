@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 27.97.96.72
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1754977007945
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754977464929
+  login: 1754975417932
+money: '6502.0'
+last-account-name: MourenLegendOP
+lastlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 62.51099695559935
+  y: 83.0
+  z: 97.64122073205031
+  yaw: -9.610849380493164
+  pitch: 22.42357063293457
+logoutlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 66.83437396273703
+  y: 83.0
+  z: 95.95615699896024
+  yaw: 39.697021484375
+  pitch: 33.762367248535156

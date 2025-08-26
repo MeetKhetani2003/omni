@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "consume"
+    amount: 64
+    item: 'COOKED_BEEF'
+display:
+  name: "&6📖 &f| &eHunger"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Eat 64 Cooked beef "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 10,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/64 Cooked beef consumed"
+  type: "COOKED_BEEF"
+
+rewards:
+  - "eco give {player} 10000"
+
+placeholders:
+  description: "&7Eat 64 Cooked beef."
+  progress: " &8- &f{quest:progress}&7/64 Cooked beef consumed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 Cooked beef consumed"
+
+options:
+  category: "weekly"
+  requires:
+    - "wbreeding3"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 10

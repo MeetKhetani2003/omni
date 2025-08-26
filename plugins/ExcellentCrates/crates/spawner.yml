@@ -1,0 +1,400 @@
+Name: '#FE11EE&lꜱ#FD1CEF&lᴘ#FB27F0&lᴀ#FA33F2&lᴡ#F93EF3&lɴ#F749F4&lᴇ#F654F5&lʀ #F36AF7&lᴄ#F276F9&lʀ#F181FA&lᴀ#EF8CFB&lᴛ#EE97FC&lᴇ &d🎁'
+Permission_Required: false
+Opening:
+  Cooldown: 0
+Key:
+  # Sets whether or not keys are required to open this crate.
+  Required: true
+  Ids:
+  - spawner
+Block:
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: true
+    Template: default
+    Y_Offset: 0.0
+  Effect:
+    Model: helix
+    Particle:
+      Name: CHERRY_LEAVES
+  Positions:
+  - 103,83,119,Spawn
+Milestones:
+  Repeatable: false
+Rewards:
+  List:
+    skeleton_:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:block_entity_data":{EntityId:"skeleton",EntityTag:{id:"minecraft:skeleton"},SpawnData:{entity:{id:"minecraft:skeleton"}},SpawnPotentials:{},id:"mob_spawner"},"minecraft:custom_data":{SilkSpawners:{entity:"skeleton"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Skeleton ","underlined":false},{"color":"gold","italic":false,"text":"[ꜱᴘᴀᴡɴᴇʀ]"}],"text":""}''},count:1,id:"minecraft:spawner"}'
+            DataVersion: 4189
+    zombified_piglin_:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:block_entity_data":{EntityId:"zombified_piglin",EntityTag:{id:"minecraft:zombified_piglin"},SpawnData:{entity:{id:"minecraft:zombified_piglin"}},SpawnPotentials:{},id:"mob_spawner"},"minecraft:custom_data":{SilkSpawners:{entity:"zombified_piglin"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Zombified Piglin ","underlined":false},{"color":"gold","italic":false,"text":"[ꜱᴘᴀᴡɴᴇʀ]"}],"text":""}''},count:1,id:"minecraft:spawner"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    creeper_:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:block_entity_data":{EntityId:"creeper",EntityTag:{id:"minecraft:creeper"},SpawnData:{entity:{id:"minecraft:creeper"}},SpawnPotentials:{},id:"mob_spawner"},"minecraft:custom_data":{SilkSpawners:{entity:"creeper"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Creeper ","underlined":false},{"color":"gold","italic":false,"text":"[ꜱᴘᴀᴡɴᴇʀ]"}],"text":""}''},count:1,id:"minecraft:spawner"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    magma_cube_:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:block_entity_data":{EntityId:"magma_cube",EntityTag:{id:"minecraft:magma_cube"},SpawnData:{entity:{id:"minecraft:magma_cube"}},SpawnPotentials:{},id:"mob_spawner"},"minecraft:custom_data":{SilkSpawners:{entity:"magma_cube"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Magma Cube ","underlined":false},{"color":"gold","italic":false,"text":"[ꜱᴘᴀᴡɴᴇʀ]"}],"text":""}''},count:1,id:"minecraft:spawner"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    witch_:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:block_entity_data":{EntityId:"witch",EntityTag:{id:"minecraft:witch"},SpawnData:{entity:{id:"minecraft:witch"}},SpawnPotentials:{},id:"mob_spawner"},"minecraft:custom_data":{SilkSpawners:{entity:"witch"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Witch ","underlined":false},{"color":"gold","italic":false,"text":"[ꜱᴘᴀᴡɴᴇʀ]"}],"text":""}''},count:1,id:"minecraft:spawner"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    cow_:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:block_entity_data":{EntityId:"cow",EntityTag:{id:"minecraft:cow"},SpawnData:{entity:{id:"minecraft:cow"}},SpawnPotentials:{},id:"mob_spawner"},"minecraft:custom_data":{SilkSpawners:{entity:"cow"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Cow ","underlined":false},{"color":"gold","italic":false,"text":"[ꜱᴘᴀᴡɴᴇʀ]"}],"text":""}''},count:1,id:"minecraft:spawner"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    chicken_:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:block_entity_data":{EntityId:"chicken",EntityTag:{id:"minecraft:chicken"},SpawnData:{entity:{id:"minecraft:chicken"}},SpawnPotentials:{},id:"mob_spawner"},"minecraft:custom_data":{SilkSpawners:{entity:"chicken"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Chicken ","underlined":false},{"color":"gold","italic":false,"text":"[ꜱᴘᴀᴡɴᴇʀ]"}],"text":""}''},count:1,id:"minecraft:spawner"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    pig_:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:block_entity_data":{EntityId:"pig",EntityTag:{id:"minecraft:pig"},SpawnData:{entity:{id:"minecraft:pig"}},SpawnPotentials:{},id:"mob_spawner"},"minecraft:custom_data":{SilkSpawners:{entity:"pig"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Pig ","underlined":false},{"color":"gold","italic":false,"text":"[ꜱᴘᴀᴡɴᴇʀ]"}],"text":""}''},count:1,id:"minecraft:spawner"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    sheep_:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:block_entity_data":{EntityId:"sheep",EntityTag:{id:"minecraft:sheep"},SpawnData:{entity:{id:"minecraft:sheep"}},SpawnPotentials:{},id:"mob_spawner"},"minecraft:custom_data":{SilkSpawners:{entity:"sheep"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Sheep ","underlined":false},{"color":"gold","italic":false,"text":"[ꜱᴘᴀᴡɴᴇʀ]"}],"text":""}''},count:1,id:"minecraft:spawner"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    spider_:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:block_entity_data":{EntityId:"spider",EntityTag:{id:"minecraft:spider"},SpawnData:{entity:{id:"minecraft:spider"}},SpawnPotentials:{},id:"mob_spawner"},"minecraft:custom_data":{SilkSpawners:{entity:"spider"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Spider ","underlined":false},{"color":"gold","italic":false,"text":"[ꜱᴘᴀᴡɴᴇʀ]"}],"text":""}''},count:1,id:"minecraft:spawner"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    zombie_:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:block_entity_data":{EntityId:"zombie",EntityTag:{id:"minecraft:zombie"},SpawnData:{entity:{id:"minecraft:zombie"}},SpawnPotentials:{},id:"mob_spawner"},"minecraft:custom_data":{SilkSpawners:{entity:"zombie"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Zombie ","underlined":false},{"color":"gold","italic":false,"text":"[ꜱᴘᴀᴡɴᴇʀ]"}],"text":""}''},count:1,id:"minecraft:spawner"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+    cave_spider_:
+      Type: ITEM
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      ItemsData:
+        '0':
+          Type: VANILLA
+          Tag:
+            Value: '{components:{"minecraft:block_entity_data":{EntityId:"cave_spider",EntityTag:{id:"minecraft:cave_spider"},SpawnData:{entity:{id:"minecraft:cave_spider"}},SpawnPotentials:{},id:"mob_spawner"},"minecraft:custom_data":{SilkSpawners:{entity:"cave_spider"}},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Cave Spider ","underlined":false},{"color":"gold","italic":false,"text":"[ꜱᴘᴀᴡɴᴇʀ]"}],"text":""}''},count:1,id:"minecraft:spawner"}'
+            DataVersion: 4189
+      PreviewData:
+        Tag:
+          Value: '{}'
+          DataVersion: 4189
+_dataver: 600
+ItemProvider:
+  Type: VANILLA
+  Tag:
+    Value: '{count:1,id:"minecraft:pink_shulker_box"}'
+    DataVersion: 4189
+Preview:
+  Enabled: true
+  Id: default
+Animation:
+  Enabled: true
+  Id: enclosing
+Description: []
+ItemStackable: true

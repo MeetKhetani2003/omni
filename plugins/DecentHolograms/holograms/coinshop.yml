@@ -1,0 +1,14 @@
+location: Spawn:63.470:86.533:114.546
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&#F3FB61&lC&#D7FC58&lO&#BAFC4F&lI&#9EFD46&lN &#81FD3C&lS&#65FE33&lH&#48FE2A&lO&#2CFF21&lP'
+    height: 0.3
+  - content: '&a➡ &fᴄʟɪᴄᴋ ɴᴘᴄ &a⬅'  
+    height: 0.3
+  actions: {}

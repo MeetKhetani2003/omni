@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 10000
+    block: PRISMARINE_BRICKS
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #25"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 10,000 Prismarine bricks "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 161,290.32 ⛃ "
+    - " &#FFEEA9 • 30 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/10,000 Prismarine bricks mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 161,290.32"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Mine 10,000 Primarine bricks."
+  progress: " &8- &f{quest:progress}&7/10,000 Prismarine bricks mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/10,000 Prismarine bricks mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner24"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 25

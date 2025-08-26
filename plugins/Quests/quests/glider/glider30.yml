@@ -1,0 +1,44 @@
+tasks:
+  quest:
+    type: "walking"
+    distance: 150000
+    mode: elytra
+display:
+  name: "&#35635B📖 &f| &#529471Glider #30"
+  lore-normal:
+    - ""
+    - " &#35635B📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#529471 • &7Fly with elytra 150,000 metres "
+    - ""
+    - " &#35635B🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#529471 • 119,354.84 ⛃ "
+    - " &#529471 • 60 EXP "
+    - " &#529471 • Badge "
+  lore-started:
+    - ""
+    - " &#35635B📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#529471 • &a{quest:progress}&7/150,000 metres traveled"
+  type: "ELYTRA"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 119,354.84"
+  - "xp give {player} 60l"
+  - "lp user {player} permission set glider.badge.unlocked true"
+
+placeholders:
+  description: "&7Fly with elytra 150,000 metres."
+  progress: " &8- &f{quest:progress}&7/150,000 metres traveled"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/150,000 metres traveled"
+
+options:
+  category: "glider"
+  requires:
+    - "glider29"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 30

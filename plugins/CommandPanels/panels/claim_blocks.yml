@@ -1,0 +1,190 @@
+panels:
+  claim_blocks:
+    perm: default
+    rows: 3
+    title: '&0☀ | ᴄʟᴀɪᴍ ʙʟᴏᴄᴋꜱ'
+    empty: BLACK_STAINED_GLASS_PANE
+    commands:
+      - claimblocks
+      - ps get
+    item:
+      '3':
+        material: WHITE_GLAZED_TERRACOTTA
+        stack: 1
+        name: '§f⛳ §f| §fᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §7[x4]'
+        lore:
+          - '§7• §fClaim zone: §7X: 4 §7Y: 319 §7Z: 4'
+          - ''
+          - '§7• §fPrice: §f2,000 ⛁'
+          - ''
+          - '§7→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 4'
+      '4':
+        material: LIGHT_GRAY_GLAZED_TERRACOTTA
+        stack: 1
+        name: '§f⛳ §f| §fᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §7[x8]'
+        lore:
+          - '§7• §fClaim zone: §7X: 8 §7Y: 319 §7Z: 8'
+          - ''
+          - '§7• §fPrice: §f4,000 ⛁'
+          - ''
+          - '§7→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 8'
+
+      '5':
+        material: GRAY_GLAZED_TERRACOTTA
+        stack: 1
+        name: '§8⛳ §f| §8ᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §7[x12]'
+        lore:
+          - '§8• §fClaim zone: §8X: 12 §8Y: 319 §8Z: 12'
+          - ''
+          - '§8• §fPrice: §f8,000 ⛁'
+          - ''
+          - '§8→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 12'
+
+      '10':
+        material: YELLOW_GLAZED_TERRACOTTA
+        stack: 1
+        name: '§e⛳ §f| §eᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §6[x16]'
+        lore:
+          - '§e• §fClaim zone: §eX: 16 §eY: 319 §eZ: 16'
+          - ''
+          - '§e• §fPrice: §e13,000 ⛁'
+          - ''
+          - '§e→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 16'
+
+      '11':
+        material: LIME_GLAZED_TERRACOTTA
+        stack: 1
+        name: '§a⛳ §f| §aᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §2[x18]'
+        lore:
+          - '§a• §fClaim zone: §aX: 18 §aY: 319 §aZ: 18'
+          - ''
+          - '§a• §fPrice: §a15,500 ⛁'
+          - ''
+          - '§a→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 18'
+
+      '12':
+        material: GREEN_GLAZED_TERRACOTTA
+        stack: 1
+        name: '§2⛳ §f| §2ᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §a[x20]'
+        lore:
+          - '§2• §fClaim zone: §2X: 20 §2Y: 319 §2Z: 20'
+          - ''
+          - '§2• §fPrice: §a17,000 ⛁'
+          - ''
+          - '§2→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 20'
+
+      '13':
+        material: CYAN_GLAZED_TERRACOTTA
+        stack: 1
+        name: '§3⛳ §f| §3ᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §b[x22]'
+        lore:
+          - '§3• §fClaim zone: §3X: 22 §3Y: 319 §3Z: 22'
+          - ''
+          - '§3• §fPrice: §b19,500 ⛁'
+          - ''
+          - '§3→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 22'
+
+      '14':
+        material: LIGHT_BLUE_GLAZED_TERRACOTTA
+        stack: 1
+        name: '§b⛳ §f| §bᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §3[x24]'
+        lore:
+          - '§b• §fClaim zone: §bX: 24 §bY: 319 §bZ: 24'
+          - ''
+          - '§b• §fPrice: §b22,000 ⛁'
+          - ''
+          - '§b→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 24'
+
+      '15':
+        material: BLUE_GLAZED_TERRACOTTA
+        stack: 1
+        name: '§9⛳ §f| §9ᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §1[x26]'
+        lore:
+          - '§9• §fClaim zone: §9X: 26 §9Y: 319 §9Z: 26'
+          - ''
+          - '§9• §fPrice: §925,000 ⛁'
+          - ''
+          - '§9→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 26'
+
+      '16':
+        material: PURPLE_GLAZED_TERRACOTTA
+        stack: 1
+        name: '§5⛳ §f| §5ᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §d[x32]'
+        lore:
+          - '§5• §fClaim zone: §5X: 32 §5Y: 319 §5Z: 32'
+          - ''
+          - '§5• §fPrice: §d28,500 ⛁'
+          - ''
+          - '§5→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 32'
+
+      '21':
+        material: MAGENTA_GLAZED_TERRACOTTA
+        stack: 1
+        name: '§d⛳ §f| §dᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §5[x64]'
+        lore:
+          - '§d• §fClaim zone: §dX: 64 §dY: 319 §dZ: 64'
+          - ''
+          - '§d• §fPrice: §d45,000 ⛁'
+          - ''
+          - '§d→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 64'
+
+      '22':
+        material: RED_GLAZED_TERRACOTTA
+        stack: 1
+        name: '§c⛳ §f| §cᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §4[x128]'
+        lore:
+          - '§c• §fClaim zone: §cX: 128 §cY: 319 §cZ: 128'
+          - ''
+          - '§c• §fPrice: §d70,000 ⛁'
+          - ''
+          - '§c→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 128'
+
+      '23':
+        material: GOLD_BLOCK
+        stack: 1
+        name: '§4⛳ §f| §4ᴄʟᴀɪᴍ ʙʟᴏᴄᴋ §c[x256]'
+        lore:
+          - '§4• §fClaim zone: §4X: 256 §4Y: 319 §4Z: 256'
+          - ''
+          - '§4• §fPrice: §c1,300,069 ⛁'
+          - ''
+          - '§4→ Click to buy ←'
+        commands:
+          - 'cpc'
+          - 'sudo= ps get 256'

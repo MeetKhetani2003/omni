@@ -1,0 +1,13 @@
+location: Spawn:94.500:86.369:102.524
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&#FDFB35&l♔  &#FDFB35&lᴏ&#FDFB36&lᴍ&#FDFB36&lɴ&#FEFC37&lɪ &#FEFC37&lᴋ&#FEFC38&lɴ&#FEFC38&lɪ&#FFFD39&lɢ&#FFFD39&lʜ&#FFFD3A&lᴛ&f
+      %player_name%'
+    height: 0.3
+  actions: {}

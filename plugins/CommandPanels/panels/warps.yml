@@ -1,0 +1,115 @@
+panels:
+  warps:
+    perm: default
+    rows: 3
+    title: '&0☀ | ᴡᴀʀᴘꜱ'
+    empty: BLACK_STAINED_GLASS_PANE
+    panelType:
+    - static
+    commands: 
+    - warps
+    - warp
+    item:
+      '10':
+        material: Beacon
+        stack: 1
+        name: '&a→ Spawn'
+        lore:
+        - '&7 '
+        - '&a • &fGo to spawn &a•'
+        - '&7'
+        - '&a→ Click to go ←'
+        commands:
+        - "sudo= spawn"
+      '11':
+        material: Netherite_sword
+        stack: 1
+        name: '&c→ Arena'
+        lore:
+        - " "
+        - '&4 • &fFight freely against players &4• '
+        - '&f  &7&o(( For private fights use /duel ))  '
+        - ''
+        - '&c→ Click to go ←'
+        - ''
+        commands:
+        - "sudo= warp arena"
+      '12':
+        material: Ender_Chest
+        stack: 1
+        name: '&6→ Crates'
+        lore:
+        - '§7'
+        - '§6 • &fOpen crates to '
+        - '§f win amazing prizes &6• '
+        - ''
+        - '&6→ Click to go ←'
+        - ''
+        commands:
+        - "sudo= warp crates"
+      '4':
+        material: Water_bucket
+        stack: 1
+        name: '&e→ Afk Zone'
+        lore:
+        - '§7'
+        - '§e • &fFight mobs and  '
+        - '§f  get their loot &e• '
+        - ''
+        - '&e→ Click to go ←'
+        - ''
+        commands:
+        - "sudo= warp afkzone"
+      '14':
+        material: Zombie_head
+        stack: 1
+        name: '&b→ Dungeon'
+        lore:
+        - " "
+        - '&b • &fEvery 2 mins    '
+        - '&b    &fThe Boss Mobs will Spawn &b•  '
+        - ''
+        - '&b→ Click to go ←'
+        - ''
+        commands:
+        - "sudo= warp dungeon"
+      '15':
+        material: end_crystal
+        stack: 1
+        name: '&2→ Leaderboards'
+        lore:
+        - " "
+        - '&2 • &fThe most prominent   '
+        - '&b   &fusers of the server &2•  '
+        - ''
+        - '&2→ Click to go ←'
+        - ''
+        commands:
+        - "sudo= warp top"
+      '16':
+        material: cps= eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWYxNWZlNGI3NjIzYzc1MzM5MzUyNGY1NTdiMzZlYzgxMjU4YTc1ZGFiYTE1OWIzOWE2ZjgwMGY3MTcxYTQ3NSJ9fX0=
+        stack: 1
+        name: '&d→ Trade'
+        lore:
+        - " "
+        - '&d • &fTrade with villagers   '
+        - '&b   &ffor unique items &d•  '
+        - ''
+        - '&d→ Click to go ←'
+        - ''
+        commands:
+        - "sudo= warp trade"
+      '22':
+        material: warped_door
+        stack: 1
+        name: '&b→ City'
+        lore:
+        - " "
+        - '&b • &fBuild Your Own house   '
+        - '&b   &fand trade with other PLayers &b•  '
+        - ''
+        - '&7→  Coming SOON... '
+        - ''
+        commands:
+        - 
+

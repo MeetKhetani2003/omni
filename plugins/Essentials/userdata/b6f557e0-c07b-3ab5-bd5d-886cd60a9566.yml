@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 49.126.208.5
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1754981976221
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754984361074
+  login: 1754984319415
+money: '0'
+last-account-name: Itz_Gamer
+lastlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: -738.2261442633196
+  y: 87.0
+  z: -595.8729691740508
+  yaw: -25.94873046875
+  pitch: 16.537139892578125
+logoutlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 69.76047595100836
+  y: 83.0
+  z: 96.45698907644552
+  yaw: 88.53597259521484
+  pitch: -3.1333062648773193

@@ -1,0 +1,34 @@
+id: '11'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: aa37b33a-25f1-43b4-a258-c015c782fc7d
+world: Spawn
+location:
+  x: 87.55121166249363
+  y: 84.0
+  z: 115.4795072062397
+  yaw: 197.13628
+  pitch: 2.4759984
+type: player
+properties:
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  display_name: ASD
+  skin: fetching;minnion
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  look: CLOSEST_PLAYER
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+  skin_right_leg: 'true'
+hologram:
+  lines:
+  - '&#807cff🧲 &f| &#807cff&lᴍɪɴɪᴏɴꜱ &f| &#807cff🗜'
+  - '&#cdcdcd(/minions)'
+  - '&#807cffᴍɪɴɪᴏɴꜱ &fᴡɪʟʟ ᴅᴏ ᴅɪꜰꜰᴇʀᴇɴᴛ'
+  - '&#807cffᴛᴀꜱᴋꜱ &fꜰᴏʀ ʏᴏᴜ'
+  - ''
+  - '&#807cff↓ ᴄʟɪᴄᴋ ʜᴇʀᴇ ↓'
+actions:
+- lol.pyr.znpcsplus.interaction.playerchat.PlayerChatAction;L21pbmlvbnM=;0;ANY_CLICK;0

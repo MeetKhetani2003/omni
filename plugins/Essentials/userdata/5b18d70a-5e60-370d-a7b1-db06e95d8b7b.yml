@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 152.59.1.227
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1755420478367
+  login: 1755419773805
+money: '0'
+last-account-name: Dheerkava
+logoutlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 70.5065587670411
+  y: 83.0
+  z: 96.4566057348321
+  yaw: 89.6255874633789
+  pitch: -5.886625289916992
+lastlocation:
+  world: 58d933fd-925c-40e5-8555-f71a6caec3a4
+  world-name: world
+  x: -4799.696932796059
+  y: 72.0
+  z: -1731.699999988079
+  yaw: -5.96295166015625
+  pitch: 18.255294799804688

@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "smelting"
+    amount: 450
+    item: IRON_INGOT
+display:
+  name: "&#CAD315📖 &f| &#E4E978Blacksmith #12"
+  lore-normal:
+    - ""
+    - " &#CAD315📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#E4E978 • &7Smelt 450 raw iron "
+    - ""
+    - " &#CAD315🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#E4E978 • 51,612.90 ⛃ "
+    - " &#E4E978 • 25 EXP "
+  lore-started:
+    - ""
+    - " &#CAD315📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#E4E978 • &a{quest:progress}&7/450 raw iron melted"
+  type: "SMITHING_TABLE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 51,612.90"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Smelt 450 raw iron."
+  progress: " &8- &f{quest:progress}&7/450 raw iron melted"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/450 raw iron melted"
+
+options:
+  category: "blacksmith"
+  requires:
+    - "blacksmith11"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 12

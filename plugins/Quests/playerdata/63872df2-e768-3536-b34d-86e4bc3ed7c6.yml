@@ -1,0 +1,28 @@
+quest-progress:
+  explorer:
+    started: false
+    started-date: 1755354354776
+    completed: true
+    completed-before: true
+    completion-date: 1755354354776
+    task-progress:
+      quest:
+        completed: false
+  explorer2:
+    started: false
+    started-date: 1755409685056
+    completed: true
+    completed-before: true
+    completion-date: 1755409685056
+    task-progress:
+      quest:
+        completed: false
+  glider:
+    started: false
+    started-date: 1755418071705
+    completed: true
+    completed-before: true
+    completion-date: 1755418071705
+    task-progress:
+      quest:
+        completed: false

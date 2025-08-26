@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 15000
+    block: NETHER_QUARTZ_ORE
+display:
+  name: "&#FFBF78📖 &f| &#FFEEA9Miner #19"
+  lore-normal:
+    - ""
+    - " &#FFBF78📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#FFEEA9 • &7Mine 15,000 Nether quartz ore "
+    - ""
+    - " &#FFBF78🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#FFEEA9 • 122,580.65 ⛃ "
+    - " &#FFEEA9 • 30 EXP "
+  lore-started:
+    - ""
+    - " &#FFBF78📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#FFEEA9 • &a{quest:progress}&7/15,000 Nether quartz ore mined"
+  type: "DIAMOND_PICKAXE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 122,580.65"
+  - "xp give {player} 30l"
+
+placeholders:
+  description: "&7Mine 15,000 Nether quartz ore."
+  progress: " &8- &f{quest:progress}&7/15,000 Nether quartz ore mined"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/15,000 Nether quartz ore mined"
+
+options:
+  category: "miner"
+  requires:
+    - "miner18"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 19

@@ -1,0 +1,123 @@
+cooldown: 604800
+one_time: false
+auto_armor: false
+permission_required: true
+save_original_items: true
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: NETHERITE_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"🗡 ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"light_purple","bold":false},{"text":"H","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#F04190","bold":true},{"text":"U","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#ED4999","bold":true},{"text":"N","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E950A2","bold":true},{"text":"T","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E658AB","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E360B4","bold":true},{"text":"R
+          ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DF67BD","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D876CE","bold":true},{"text":"W","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D57ED7","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D286E0","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CE8DE9","bold":true},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#CB95F2","bold":true}]}'
+        lore:
+        - '{"text":"","extra":[{"text":"______________________________","obfuscated":false,"italic":false,"underlined":true,"strikethrough":false,"color":"aqua","bold":false},{"text":"","italic":false,"underlined":false,"color":"white"}]}'
+        - '""'
+        - '{"text":"","extra":[{"text":"• ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false},{"text":"PREMIUM
+          KIT ","italic":false,"color":"aqua","bold":true},{"text":"•","italic":false,"color":"aqua","bold":false}]}'
+        - '{"text":"","extra":[{"text":"• ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false},{"text":"Get
+          this kit in our store ","italic":false,"color":"white"},{"text":"→ ","italic":false,"color":"dark_aqua"},{"text":"/store","italic":false,"color":"aqua"}]}'
+        - '""'
+        - '{"text":"","extra":[{"text":"______________________________","obfuscated":false,"italic":false,"underlined":true,"strikethrough":false,"color":"aqua","bold":false},{"text":"","italic":false,"underlined":false,"color":"white"}]}'
+        enchants:
+          minecraft:bane_of_netherspawn: 5
+          minecraft:decapitator: 4
+          minecraft:exp_hunter: 5
+          minecraft:nimble: 1
+          minecraft:scavenger: 2
+          DURABILITY: 5
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: NETHERITE_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"🗡 ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false},{"text":"K","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#FC5295","bold":true},{"text":"I","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#F24B89","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#E7437C","bold":true},{"text":"L","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#DD3C70","bold":true},{"text":"E","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#D33463","bold":true},{"text":"R
+          ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#C82D57","bold":true},{"text":"S","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#B31E3E","bold":true},{"text":"W","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#A91631","bold":true},{"text":"O","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#9F0F25","bold":true},{"text":"R","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#940718","bold":true},{"text":"D","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"#8A000C","bold":true}]}'
+        lore:
+        - '{"text":"","extra":[{"text":"______________________________","obfuscated":false,"italic":false,"underlined":true,"strikethrough":false,"color":"aqua","bold":false},{"text":"","italic":false,"underlined":false,"color":"white"}]}'
+        - '""'
+        - '{"text":"","extra":[{"text":"• ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false},{"text":"PREMIUM
+          KIT ","italic":false,"color":"aqua","bold":true},{"text":"•","italic":false,"color":"aqua","bold":false}]}'
+        - '{"text":"","extra":[{"text":"• ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":false},{"text":"Get
+          this kit in our store ","italic":false,"color":"white"},{"text":"→ ","italic":false,"color":"dark_aqua"},{"text":"/store","italic":false,"color":"aqua"}]}'
+        - '""'
+        - '{"text":"","extra":[{"text":"______________________________","obfuscated":false,"italic":false,"underlined":true,"strikethrough":false,"color":"aqua","bold":false},{"text":"","italic":false,"underlined":false,"color":"white"}]}'
+        enchants:
+          minecraft:blindness: 2
+          minecraft:confusion: 2
+          minecraft:cutter: 3
+          minecraft:double_strike: 3
+          minecraft:rage: 2
+          minecraft:rocket: 2
+          DAMAGE_ALL: 5
+          minecraft:temper: 4
+          minecraft:thunder: 2
+          DURABILITY: 5
+          minecraft:vampire: 2
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false
+display:
+  default:
+    id: PLAYER_HEAD
+    name: '&4✎ &f| &c&lᴋɪʟʟᴇʀ ᴋɪᴛ &f| &a✔'
+    amount: 1
+    lore:
+    - ''
+    - ' &4• &cInformation:'
+    - " "
+    - ' &4- &fStatus: #40FF26Unlocked 🔓 '
+    - ''
+    - ' &c[!] Left-Click to claim'
+    - ' &4[!] Right-click to preview '
+    - ''
+    skull_data:
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzBiNDNiNTNiNzc0OTllMDgzNWRiZDAwMmU0MTczMGMzMTBlNGZkYTYzODViMDc2MzM4M2ZkYTM5MDI5ZGI4ZSJ9fX0=
+  no_permission:
+    id: PLAYER_HEAD
+    name: '&4✎ &f| &c&lᴋɪʟʟᴇʀ ᴋɪᴛ &f| &c✘'
+    amount: 1
+    lore:
+    - ''
+    - ' &4• &cInformation:'
+    - " "
+    - ' &4- &fStatus: #FF2626Locked 🔒 '
+    - ''
+    - ' &4- &fBuy this kits at &c/store'
+    - ''
+    - ' &4[!] Right-click to preview '
+    - ''
+    skull_data:
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzBiNDNiNTNiNzc0OTllMDgzNWRiZDAwMmU0MTczMGMzMTBlNGZkYTYzODViMDc2MzM4M2ZkYTM5MDI5ZGI4ZSJ9fX0=
+  cooldown:
+    id: PLAYER_HEAD
+    name: '&4✎ &f| &c&lᴋɪʟʟᴇʀ ᴋɪᴛ &f| &c✘'
+    amount: 1
+    lore:
+    - ''
+    - ' &4• &cInformation:'
+    - " "
+    - ' &4- &fStatus: #FF2626Locked 🔒 '
+    - ' &4- &fRequires: &c&lᴋɪʟʟᴇʀ '
+    - ' &4- &fClaim again in: &a%time% '
+    - ''
+    - ' &4[!] Right-click to preview '
+    - ''
+    skull_data:
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWFiYTczZjYzOWY0YmM0MmJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+

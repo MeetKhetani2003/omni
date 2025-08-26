@@ -1,0 +1,41 @@
+tasks:
+  quest:
+    type: "playerkilling"
+    amount: 800
+display:
+  name: "&4📖 &f| &cKiller #16"
+  lore-normal:
+    - ""
+    - " &4📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &c • &7Kill 800 players "
+    - ""
+    - " &4🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &c • 206,451.61 ⛃ "
+    - " &c • 35 EXP "
+  lore-started:
+    - ""
+    - " &4📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &c • &a{quest:progress}&7/800 players killed"
+  type: "NETHERITE_SWORD"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 206,451.61"
+  - "xp give {player} 35l"
+
+placeholders:
+  description: "&7Kill 800 players."
+  progress: " &8- &f{quest:progress}&7/800 players killed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/800 players killed"
+
+options:
+  category: "killer"
+  requires:
+    - "killer15"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 16

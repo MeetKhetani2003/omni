@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockbreak"
+    amount: 550
+    block: PUMPKIN
+display:
+  name: "&#C58940📖 &f| &#E5BA73Farmer #11"
+  lore-normal:
+    - ""
+    - " &#C58940📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#E5BA73 • &7Crop 550 Pumpkin "
+    - ""
+    - " &#C58940🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#E5BA73 • 82,795.70 ⛃ "
+    - " &#E5BA73 • 25 EXP "
+  lore-started:
+    - ""
+    - " &#C58940📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#E5BA73 • &a{quest:progress}&7/550 Pumpkin harvested"
+  type: "GOLDEN_HOE"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 82,795.70"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Crop 550 Pumpkin."
+  progress: " &8- &f{quest:progress}&7/550 Pumpkin harvested"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/550 Pumpkin harvested"
+
+options:
+  category: "farmer"
+  requires:
+    - "farmer10"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 11

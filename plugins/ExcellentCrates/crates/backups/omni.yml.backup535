@@ -1,0 +1,540 @@
+Name: '#5C00FBᴏᴍɴɪ ᴄʀᴀᴛᴇ'
+Description: []
+ItemProvider:
+  Type: VANILLA
+  Tag:
+    Value: '{components:{"minecraft:custom_name":''{"bold":false,"extra":["Omni Crate"],"italic":false,"obfuscated":false,"strikethrough":false,"text":"","underlined":false}'',"minecraft:hide_additional_tooltip":{},"minecraft:profile":{id:[I;-850160402,1534147744,-2009838519,1945945916],name:"1ff041976a09dd05",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWZmMDQxOTc2YTA5ZGQwNTNlM2QxZDRlNjExYWFjMDk1OTRkNzRmYzcxYTBlYzRkYTAxMTA0MTZkMzE3ZGJhOCJ9fX0="}]}},count:1,id:"minecraft:player_head"}'
+    DataVersion: 4189
+ItemStackable: false
+Permission_Required: true
+Preview:
+  Enabled: true
+  Id: default
+Animation:
+  Enabled: true
+  Id: enclosing
+Opening:
+  Cooldown: 0
+Key:
+  Required: true
+  Ids:
+  - omni
+Block:
+  Positions:
+  - 97,83,131,Spawn
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: true
+    Template: default
+    Y_Offset: 0.0
+  Effect:
+    Model: helix
+    Particle:
+      Name: FALLING_OBSIDIAN_TEAR
+Milestones:
+  Repeatable: false
+_dataver: 600
+Rewards:
+  List:
+    _:
+Type: ITEM
+PreviewData:
+  Type: VANILLA
+  Tag:
+    Value: '{
+      "components": {
+        "minecraft:custom_name": {
+          "extra": [
+            {"bold":true,"color":"#5C00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},
+            {"bold":true,"color":"#6106FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},
+            {"bold":true,"color":"#670CFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},
+            {"bold":true,"color":"#6C12FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ ","underlined":false},
+            {"bold":true,"color":"#7118FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},
+            {"bold":true,"color":"#771DFD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},
+            {"bold":true,"color":"#7C23FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},
+            {"bold":true,"color":"#8129FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},
+            {"bold":true,"color":"#872FFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},
+            {"bold":true,"color":"#8C35FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false}
+          ],
+          "text":""
+        },
+        "minecraft:enchantments": {
+          "levels": {
+            "minecraft:depth_strider":5,
+            "minecraft:protection":7,
+            "minecraft:respiration":5,
+            "minecraft:unbreaking":5
+          }
+        }
+      },
+      "count":1,
+      "id":"minecraft:netherite_helmet"
+    }'
+  DataVersion: 4189
+Weight: 10.0
+Rarity: common
+Broadcast: false
+Placeholder_Apply: false
+Win_Limit:
+  Player:
+    Enabled: false
+    Amount: -1
+    Cooldown: 0
+    CooldownStep: 1
+  Global:
+    Enabled: false
+    Amount: -1
+    Cooldown: 0
+    CooldownStep: 1
+Ignored_For_Permissions: []
+Required_Permissions: []
+Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#5c00fb>ᴏ</#5c00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6106fb>ᴍ</#6106fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#670cfc>ɴ</#670cfc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c12fc>ɪ </#6c12fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7118fd>ʜ</#7118fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#771dfd>ᴇ</#771dfd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7c23fe>ʟ</#7c23fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#8129fe>ᴍ</#8129fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#872fff>ᴇ</#872fff></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#8c35ff>ᴛ</#8c35ff></!obfuscated></bold></!strikethrough></!underlined></!italic>
+Description: []
+Commands: []
+    __1:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#5C00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6004FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#6308FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#670CFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6B10FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#6E14FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#7218FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#761DFD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#7A21FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#7D25FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴘ","underlined":false},{"bold":true,"color":"#8129FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#852DFE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#8831FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#8C35FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:protection":7,"minecraft:unbreaking":5}}},count:1,id:"minecraft:netherite_chestplate"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#5c00fb>ᴏ</#5c00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6004fb>ᴍ</#6004fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6308fc>ɴ</#6308fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#670cfc>ɪ </#670cfc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6b10fc>ᴄ</#6b10fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e14fd>ʜ</#6e14fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7218fd>ᴇ</#7218fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#761dfd>ꜱ</#761dfd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7a21fd>ᴛ</#7a21fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7d25fe>ᴘ</#7d25fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#8129fe>ʟ</#8129fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#852dfe>ᴀ</#852dfe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#8831ff>ᴛ</#8831ff></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#8c35ff>ᴇ
+      Description: []
+      Commands: []
+    __2:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#5C00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6005FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#650AFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#690EFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6D13FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#7218FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#761DFD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#7B22FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#7F27FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#832BFE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#8830FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɢ","underlined":false},{"bold":true,"color":"#8C35FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:protection":7,"minecraft:swift_sneak":5,"minecraft:unbreaking":5}}},count:1,id:"minecraft:netherite_leggings"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#5c00fb>ᴏ</#5c00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6005fb>ᴍ</#6005fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#650afc>ɴ</#650afc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#690efc>ɪ </#690efc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d13fc>ʟ</#6d13fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7218fd>ᴇ</#7218fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#761dfd>ɢ</#761dfd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7b22fe>ɢ</#7b22fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7f27fe>ɪ</#7f27fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#832bfe>ɴ</#832bfe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#8830ff>ɢ</#8830ff></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#8c35ff>ꜱ
+      Description: []
+      Commands: []
+    __3:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#5C00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6207FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#680DFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#6E14FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#741BFD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʙ","underlined":false},{"bold":true,"color":"#7A21FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#8028FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#862EFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#8C35FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:depth_strider":5,"minecraft:feather_falling":6,"minecraft:protection":7,"minecraft:unbreaking":5}}},count:1,id:"minecraft:netherite_boots"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#5c00fb>ᴏ</#5c00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6207fc>ᴍ</#6207fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#680dfc>ɴ</#680dfc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e14fd>ɪ </#6e14fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#741bfd>ʙ</#741bfd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7a21fe>ᴏ</#7a21fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#8028fe>ᴏ</#8028fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#862eff>ᴛ</#862eff></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#8c35ff>ꜱ
+      Description: []
+      Commands: []
+    __4:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#6B00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6C0AFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#6C14FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#6D1EFD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6E28FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#6E31FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false},{"bold":true,"color":"#6F3BFE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6F45FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#704FFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:looting":4,"minecraft:sharpness":6,"minecraft:sweeping_edge":4,"minecraft:unbreaking":5}}},count:1,id:"minecraft:netherite_sword"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#6b00fb>ᴏ</#6b00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c0afc>ᴍ</#6c0afc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c14fc>ɴ</#6c14fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d1efd>ɪ </#6d1efd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e28fd>ꜱ</#6e28fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e31fe>ᴡ</#6e31fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f3bfe>ᴏ</#6f3bfe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f45ff>ʀ</#6f45ff></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#704fff>ᴅ
+      Description: []
+      Commands: []
+    _x:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#6B00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6C08FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#6C10FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#6D18FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6D20FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴘ","underlined":false},{"bold":true,"color":"#6E28FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#6E2FFD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#6F37FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴋ","underlined":false},{"bold":true,"color":"#6F3FFE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#7047FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"x","underlined":false},{"bold":true,"color":"#704FFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:efficiency":7,"minecraft:fortune":5,"minecraft:unbreaking":5}}},count:1,id:"minecraft:netherite_pickaxe"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#6b00fb>ᴏ</#6b00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c08fb>ᴍ</#6c08fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c10fc>ɴ</#6c10fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d18fc>ɪ </#6d18fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d20fd>ᴘ</#6d20fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e28fd>ɪ</#6e28fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e2ffd>ᴄ</#6e2ffd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f37fe>ᴋ</#6f37fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f3ffe>ᴀ</#6f3ffe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7047ff>x</#7047ff></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#704fff>ᴇ
+      Description: []
+      Commands: []
+    _x_1:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#6B00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6C08FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#6C10FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#6D18FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6D20FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴘ","underlined":false},{"bold":true,"color":"#6E28FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#6E2FFD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#6F37FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴋ","underlined":false},{"bold":true,"color":"#6F3FFE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#7047FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"x","underlined":false},{"bold":true,"color":"#704FFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:efficiency":7,"minecraft:silk_touch":2,"minecraft:unbreaking":5}}},count:1,id:"minecraft:netherite_pickaxe"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#6b00fb>ᴏ</#6b00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c08fb>ᴍ</#6c08fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c10fc>ɴ</#6c10fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d18fc>ɪ </#6d18fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d20fd>ᴘ</#6d20fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e28fd>ɪ</#6e28fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e2ffd>ᴄ</#6e2ffd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f37fe>ᴋ</#6f37fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f3ffe>ᴀ</#6f3ffe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7047ff>x</#7047ff></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#704fff>ᴇ
+      Description: []
+      Commands: []
+    _x_2:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#6B00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6C0DFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#6D1AFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#6E28FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6E35FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false},{"bold":true,"color":"#6F42FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"x","underlined":false},{"bold":true,"color":"#704FFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:sharpness":6,"minecraft:unbreaking":5}}},count:1,id:"minecraft:netherite_axe"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#6b00fb>ᴏ</#6b00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c0dfc>ᴍ</#6c0dfc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d1afc>ɴ</#6d1afc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e28fd>ɪ </#6e28fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e35fe>ᴀ</#6e35fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f42fe>x</#6f42fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#704fff>ᴇ
+      Description: []
+      Commands: []
+    __5:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#6B00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6C09FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#6C12FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#6D1AFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6D23FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#6E2CFD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#6E35FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6F3DFE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴠ","underlined":false},{"bold":true,"color":"#6F46FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#704FFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:efficiency":7,"minecraft:unbreaking":5}}},count:1,id:"minecraft:netherite_shovel"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#6b00fb>ᴏ</#6b00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c09fb>ᴍ</#6c09fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c12fc>ɴ</#6c12fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d1afc>ɪ </#6d1afc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d23fd>ꜱ</#6d23fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e2cfd>ʜ</#6e2cfd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e35fe>ᴏ</#6e35fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f3dfe>ᴠ</#6f3dfe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f46ff>ᴇ</#6f46ff></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#704fff>ʟ
+      Description: []
+      Commands: []
+    __6:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#6B00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6C0DFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#6D1AFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#6E28FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6E35FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#6F42FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#704FFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:efficiency":7,"minecraft:unbreaking":5}}},count:1,id:"minecraft:netherite_hoe"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#6b00fb>ᴏ</#6b00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c0dfc>ᴍ</#6c0dfc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d1afc>ɴ</#6d1afc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e28fd>ɪ </#6e28fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e35fe>ʜ</#6e35fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f42fe>ᴏ</#6f42fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#704fff>ᴇ
+      Description: []
+      Commands: []
+    __7:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#6B00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6C0DFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#6D1AFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#6E28FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6E35FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʙ","underlined":false},{"bold":true,"color":"#6F42FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#704FFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:infinity":2,"minecraft:power":6,"minecraft:punch":4,"minecraft:unbreaking":5}}},count:1,id:"minecraft:bow"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#6b00fb>ᴏ</#6b00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c0dfc>ᴍ</#6c0dfc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d1afc>ɴ</#6d1afc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e28fd>ɪ </#6e28fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e35fe>ʙ</#6e35fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f42fe>ᴏ</#6f42fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#704fff>ᴡ
+      Description: []
+      Commands: []
+    __8:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#6B00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6B07FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#6C0EFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#6C16FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6D1DFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴄ","underlined":false},{"bold":true,"color":"#6D24FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#6E2BFD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6E32FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#6F39FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#6F41FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʙ","underlined":false},{"bold":true,"color":"#7048FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#704FFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴡ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:multishot":3,"minecraft:quick_charge":5,"minecraft:unbreaking":5}}},count:1,id:"minecraft:crossbow"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#6b00fb>ᴏ</#6b00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6b07fb>ᴍ</#6b07fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c0efc>ɴ</#6c0efc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c16fc>ɪ </#6c16fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d1dfc>ᴄ</#6d1dfc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d24fd>ʀ</#6d24fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e2bfd>ᴏ</#6e2bfd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e32fe>ꜱ</#6e32fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f39fe>ꜱ</#6f39fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f41fe>ʙ</#6f41fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7048ff>ᴏ</#7048ff></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#704fff>ᴡ
+      Description: []
+      Commands: []
+    __9:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#6B00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6C08FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#6C10FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#6D18FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6D20FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#6E28FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#6E2FFD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#6F37FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false},{"bold":true,"color":"#6F3FFE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#7047FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#704FFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:impaling":6,"minecraft:riptide":5,"minecraft:unbreaking":5}}},count:1,id:"minecraft:trident"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#6b00fb>ᴏ</#6b00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c08fb>ᴍ</#6c08fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c10fc>ɴ</#6c10fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d18fc>ɪ </#6d18fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d20fd>ᴛ</#6d20fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e28fd>ʀ</#6e28fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e2ffd>ɪ</#6e2ffd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f37fe>ᴅ</#6f37fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f3ffe>ᴇ</#6f3ffe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#7047ff>ɴ</#7047ff></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#704fff>ᴛ
+      Description: []
+      Commands: []
+    __10:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#6B00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6C09FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#6C12FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#6D1AFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6D23FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#6E2CFD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#6E35FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʏ","underlined":false},{"bold":true,"color":"#6F3DFE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴛ","underlined":false},{"bold":true,"color":"#6F46FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʀ","underlined":false},{"bold":true,"color":"#704FFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴀ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:protection":5,"minecraft:unbreaking":5}}},count:1,id:"minecraft:elytra"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#6b00fb>ᴏ</#6b00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c09fb>ᴍ</#6c09fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c12fc>ɴ</#6c12fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d1afc>ɪ </#6d1afc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d23fd>ᴇ</#6d23fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e2cfd>ʟ</#6e2cfd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e35fe>ʏ</#6e35fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f3dfe>ᴛ</#6f3dfe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f46ff>ʀ</#6f46ff></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#704fff>ᴀ
+      Description: []
+      Commands: []
+    __11:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#6B00FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴏ","underlined":false},{"bold":true,"color":"#6C09FB","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍ","underlined":false},{"bold":true,"color":"#6C12FC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɴ","underlined":false},{"bold":true,"color":"#6D1AFC","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ
+            ","underlined":false},{"bold":true,"color":"#6D23FD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱ","underlined":false},{"bold":true,"color":"#6E2CFD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʜ","underlined":false},{"bold":true,"color":"#6E35FE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪ","underlined":false},{"bold":true,"color":"#6F3DFE","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴇ","underlined":false},{"bold":true,"color":"#6F46FF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ʟ","underlined":false},{"bold":true,"color":"#704FFF","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴅ","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:unbreaking":7}}},count:1,id:"minecraft:shield"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><!underlined><!strikethrough><bold><!obfuscated><#6b00fb>ᴏ</#6b00fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c09fb>ᴍ</#6c09fb></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6c12fc>ɴ</#6c12fc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d1afc>ɪ </#6d1afc></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6d23fd>ꜱ</#6d23fd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e2cfd>ʜ</#6e2cfd></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6e35fe>ɪ</#6e35fe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f3dfe>ᴇ</#6f3dfe></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#6f46ff>ʟ</#6f46ff></!obfuscated></bold></!strikethrough></!underlined></!italic><!italic><!underlined><!strikethrough><bold><!obfuscated><#704fff>ᴅ
+      Description: []
+      Commands: []
+    enchanted_golden_apple:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:16,id:"minecraft:enchanted_golden_apple"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: Enchanted Golden Apple
+      Description: []
+      Commands: []
+    golden_apple:
+      Type: COMMAND
+      PreviewData:
+        Type: VANILLA
+        Tag:
+          Value: '{count:64,id:"minecraft:golden_apple"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Win_Limit:
+        Player:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+        Global:
+          Enabled: false
+          Amount: -1
+          Cooldown: 0
+          CooldownStep: 1
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: Golden Apple
+      Description: []
+      Commands: []

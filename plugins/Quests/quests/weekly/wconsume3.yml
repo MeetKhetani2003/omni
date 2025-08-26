@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "consume"
+    amount: 64
+    item: 'GOLDEN_APPLE'
+display:
+  name: "&6📖 &f| &eHunger #3"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Eat 64 Golden apples "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 50,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/64 Golden apples consumed"
+  type: "GOLDEN_APPLE"
+
+rewards:
+  - "eco give {player} 50000"
+
+placeholders:
+  description: "&7Eat 64 Golden apples."
+  progress: " &8- &f{quest:progress}&7/64 Golden apples consumed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 Golden apples consumed"
+
+options:
+  category: "weekly"
+  requires:
+    - "wconsume2"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 12

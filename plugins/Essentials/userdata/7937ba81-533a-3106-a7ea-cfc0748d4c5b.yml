@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 49.43.112.45
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1754899874781
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754900205108
+  login: 1754898568892
+money: '5000'
+last-account-name: OBISTERGAMING
+lastlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 69.32169763218414
+  y: 83.0
+  z: 109.69999998807907
+  yaw: -40.85693359375
+  pitch: 11.850083351135254
+logoutlocation:
+  world: ba90cb86-eca1-47f7-81ff-e53698922185
+  world-name: Spawn
+  x: 74.43120782320008
+  y: 83.5
+  z: 85.7194777392
+  yaw: 95.04638671875
+  pitch: 19.373275756835938

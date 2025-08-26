@@ -1,0 +1,268 @@
+panels:
+  badges:
+    perm: default
+    rows: 4
+    title: '&0☀ | ʏᴏᴜʀ ʙᴀᴅɢᴇꜱ'
+    empty: BLACK_STAINED_GLASS_PANE
+    item:
+      '10':
+        material: cps= self
+        stack: 1
+        name: '&b✎ ʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:'
+        lore:
+        - ''
+        - ' &b• #E7E7E7Badges: &e%javascript_badges_progress%'
+        - ' &b• #E7E7E7Progress: %javascript_badges_bar%  '
+      '19':
+        material: LECTERN
+        stack: 1
+        name: '&b✎ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ'
+        lore:
+        - ''
+        - '      #E7E7E7ʙᴀᴅɢᴇꜱ ᴀʀᴇ ᴀᴡᴀʀᴅᴇᴅ ᴛᴏ '
+        - ' #E7E7E7ᴛʜᴇ ᴜꜱᴇʀ ꜰᴏʀ ᴄᴏᴍᴘʟᴇᴛɪɴɢ ǫᴜᴇꜱᴛꜱ.'
+        - ''
+
+      '12': #UNLOCKED
+        material: NETHERITE_SWORD
+        name: '&6🗡 &f| &6ᴋɪʟʟᴇʀ'
+        itemType:
+        - noAttributes 
+        enchanted:
+        - true
+        lore:
+        - ''
+        - ' &f• #F76633Demonstrate your prowess by bravely '
+        - ' #F76633   and powerfully eliminating enemies. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%luckperms_check_permission_killer.badge.unlocked%' 
+          compare0: 'no'
+          material: NETHERITE_SWORD
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oUnlock this badge by  ' 
+          - ' #F6431B&ocompleting Killer quests'
+
+      '13':
+        material: CROSSBOW
+        itemType:
+        - noAttributes 
+        enchanted:
+        - true
+        name: '&6🏹 &f| &6ʜᴜɴᴛᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Hunt with precision and skill, '
+        - ' #F76633 mastering the art of survival. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%luckperms_check_permission_hunter.badge.unlocked%' 
+          compare0: 'no'
+          material: CROSSBOW
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oUnlock this badge by  '
+          - ' #F6431B&ocompleting Hunting quests'
+
+
+      '14':
+        material: DIAMOND_PICKAXE
+        stack: 1
+        itemType:
+        - noAttributes 
+        enchanted:
+        - true
+        name: '&6⛏ &f| &6ᴍɪɴᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Extract precious minerals with dedication '
+        - ' #F76633        and underground expertise. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%luckperms_check_permission_miner.badge.unlocked%' 
+          compare0: 'no'
+          material: DIAMOND_PICKAXE
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oUnlock this badge by  '
+          - ' #F6431B&ocompleting Mining quests'
+
+
+      '15':
+        material: BRICKS
+        itemType:
+        - noAttributes 
+        enchanted:
+        - true
+        name: '&6🔨 &f| &6ʙᴜɪʟᴅᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Construct impressive structures,   '
+        - ' #F76633 showcasing creativity and mastery. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%luckperms_check_permission_builder.badge.unlocked%' 
+          compare0: 'no'
+          material: BRICKS
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oUnlock this badge by  '
+          - ' #F6431B&ocompleting Building quests'
+
+
+      '16':
+        material: SPYGLASS
+        itemType:
+        - noAttributes 
+        enchanted:
+        - true
+        name: '&6🔎 &f| &6ᴇxᴘʟᴏʀᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Venture into unknown lands '
+        - ' #F76633 and uncover hidden wonders. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%luckperms_check_permission_explorer.badge.unlocked%' 
+          compare0: 'no'
+          material: SPYGLASS
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oUnlock this badge by  '
+          - ' #F6431B&ocompleting Exploring quests'
+
+
+      '21':
+        material: ELYTRA
+        enchanted:
+        - true
+        itemType:
+        - noAttributes 
+        name: '&6🪁 &f| &6ɢʟɪᴅᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Soar through the sky with agility '
+        - ' #F76633  and skill, mastering the heights. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%luckperms_check_permission_glider.badge.unlocked%' 
+          compare0: 'no'
+          material: ELYTRA
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oUnlock this badge by  '
+          - ' #F6431B&ocompleting Gliding quests'
+
+
+      '22':
+        material: IRON_AXE
+        enchanted:
+        - true
+        itemType:
+        - noAttributes 
+        name: '&6🪓 &f| &6ʟᴜᴍʙᴇʀᴊᴀᴄᴋ  '
+        lore:
+        - ''
+        - ' &f• #F76633Chop down trees efficiently, '
+        - ' #F76633maintaining environmental balance. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%luckperms_check_permission_lumberjack.badge.unlocked%' 
+          compare0: 'no'
+          material: IRON_AXE
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oUnlock this badge by  '
+          - ' #F6431B&ocompleting Lumberjacking quests'
+
+      '23':
+        material: GOLDEN_HOE
+        enchanted:
+        - true
+        itemType:
+        - noAttributes 
+        name: '&6🏜 &f| &6ꜰᴀʀᴍᴇʀ  '
+        lore:
+        - ''
+        - ' &f• #F76633Cultivate and harvest crops, '
+        - ' #F76633ensuring the community''s prosperity. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%luckperms_check_permission_farmer.badge.unlocked%' 
+          compare0: 'no'
+          material: GOLDEN_HOE
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oUnlock this badge by  '
+          - ' #F6431B&ocompleting Farming quests'
+
+      '24':
+        material: FISHING_ROD
+        enchanted:
+        - true
+        stack: 1
+        name: '&6🎣 &f| &6ꜰɪꜱʜᴇʀᴍᴀɴ  '
+        lore:
+        - ''
+        - ' &f• #F76633Fish with patience and skill, '
+        - ' #F76633   mastering the waters.  &f• ' 
+        - ''
+        has0: #LOCKED
+          value0: '%luckperms_check_permission_fisherman.badge.unlocked%' 
+          compare0: 'no'
+          material: FISHING_ROD
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oUnlock this badge by  '
+          - ' #F6431B&ocompleting Fishing quests'
+
+      '25':
+        material: SMITHING_TABLE
+        enchanted:
+        - true
+        stack: 1
+        name: '&6⚓ &f| &6ʙʟᴀᴄᴋꜱᴍɪᴛʜ  '
+        lore:
+        - ''
+        - ' &f• #F76633Forge powerful tools and weapons, '
+        - ' #F76633    showcasing talent in smithing. &f• '
+        - ''
+        has0: #LOCKED
+          value0: '%luckperms_check_permission_blacksmith.badge.unlocked%' 
+          compare0: 'no'
+          material: SMITHING_TABLE
+          itemType:
+          - noAttributes 
+          name: "#F9271A🔒 &f | #F9271AUndiscovered "
+          lore:
+          - ''
+          - ' #F6431B🔒 #F6431B&oUnlock this badge by  '
+          - ' #F6431B&ocompleting Blacksmithing quests'

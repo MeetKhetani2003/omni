@@ -1,0 +1,5 @@
+name: iamhelio
+events:
+  claimblock:
+    one_time: true
+    cooldown: 0

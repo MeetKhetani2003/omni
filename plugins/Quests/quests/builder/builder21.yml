@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 5000
+    block: ORANGE_TERRACOTTA
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #21"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 5,000 Orange terracotta "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 135,483.87 ⛃ "
+    - " &#A0DEFF • 25 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/5,000 Orange terracotta placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 135,483.87"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Place 5,000 Orange terracotta."
+  progress: " &8- &f{quest:progress}&7/5,000 Orange terracotta placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/5,000 Orange terracotta placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder20"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 21

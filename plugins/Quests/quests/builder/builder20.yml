@@ -1,0 +1,42 @@
+tasks:
+  quest:
+    type: "blockplace"
+    amount: 20000
+    block: NETHERRACK
+display:
+  name: "&#5AB2FF📖 &f| &#A0DEFFBuilder #20"
+  lore-normal:
+    - ""
+    - " &#5AB2FF📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &#A0DEFF • &7Place 20,000 Netherrack "
+    - ""
+    - " &#5AB2FF🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &#A0DEFF • 129,032.26 ⛃ "
+    - " &#A0DEFF • 25 EXP "
+  lore-started:
+    - ""
+    - " &#5AB2FF📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &#A0DEFF • &a{quest:progress}&7/20,000 Netherrack placed"
+  type: "BRICKS"
+  itemflags:
+  - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 129,032.26"
+  - "xp give {player} 25l"
+
+placeholders:
+  description: "&7Place 20,000 Netherrack."
+  progress: " &8- &f{quest:progress}&7/20,000 Netherrack placed"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/20,000 Netherrack placed"
+
+options:
+  category: "builder"
+  requires:
+    - "builder19"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 21600
+  sort-order: 20

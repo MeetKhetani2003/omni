@@ -1,0 +1,20 @@
+location: Spawn:97.458:36.000:-1031.499
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&f༺ &r&b✩ &r&f| &r&bɪᴄᴇ ꜱᴇʀᴘᴇɴᴛ'
+    height: 0.5
+  - content: '&fWill spawn every &b2 &fminutes'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&fWhen &bkilled &fit will drop its drop between &b2 or 5'
+    height: 0.3
+  - content: '&b→&f Drop: &b❆ ꜰʀᴏᴢᴇɴ ꜰᴀɴɢ ❆'
+    height: 0.3
+  actions: {}

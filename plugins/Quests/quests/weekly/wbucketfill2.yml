@@ -1,0 +1,39 @@
+tasks:
+  quest:
+    type: "bucketfill"
+    amount: 64
+    bucket: WATER_BUCKET
+display:
+  name: "&6📖 &f| &eWaterman"
+  lore-normal:
+    - ""
+    - " &6📕 &fᴏʙᴊᴇᴄᴛɪᴠᴇ:"
+    - " &e • &7Fill 64 water buckets "
+    - ""
+    - " &6🗳 &fʀᴇᴡᴀʀᴅꜱ:"
+    - " &e • 10,000 ⛃ "
+  lore-started:
+    - ""
+    - " &6📊 &fʏᴏᴜʀ ᴘʀᴏɢʀᴇꜱꜱ:"
+    - " &e • &a{quest:progress}&7/64 filled water buckets."
+  type: "WATER_BUCKET"
+
+rewards:
+  - "eco give {player} 10000"
+
+placeholders:
+  description: "&7Fill 64 water buckets."
+  progress: " &8- &f{quest:progress}&7/64 filled water buckets"
+
+progress-placeholders:
+  '*': "&f{quest:progress}&7/64 filled water buckets"
+
+options:
+  category: "weekly"
+  requires:
+    - "wbucketfill"
+  repeatable: true
+  cooldown:
+    enabled: true
+    time: 10080
+  sort-order: 20

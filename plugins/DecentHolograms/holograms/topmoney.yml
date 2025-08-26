@@ -1,0 +1,49 @@
+location: Spawn:39.455:87.000:75.429
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&#B6FFA1⛃ &#8AFF00&lᴛᴏᴘ &f| &#8AFF00&lᴍᴏɴᴇʏ &#B6FFA1⛃'
+    height: 0.5
+  - content: '&#8AFF00⭐ %ajlb_lb_vault_eco_balance_commas_1_alltime_name% &a→ &#B6FFA1%ajlb_lb_vault_eco_balance_commas_1_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&#8AFF00#2 &f%ajlb_lb_vault_eco_balance_commas_2_alltime_name% &a→ &#B6FFA1%ajlb_lb_vault_eco_balance_commas_2_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&#8AFF00#2 &f%ajlb_lb_vault_eco_balance_commas_3_alltime_name% &a→ &#B6FFA1%ajlb_lb_vault_eco_balance_commas_3_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&#8AFF00#4 &f%ajlb_lb_vault_eco_balance_commas_4_alltime_name% &a→ &#B6FFA1%ajlb_lb_vault_eco_balance_commas_4_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&#8AFF00#5 &f%ajlb_lb_vault_eco_balance_commas_5_alltime_name% &a→ &#B6FFA1%ajlb_lb_vault_eco_balance_commas_5_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&#8AFF00#6 &f%ajlb_lb_vault_eco_balance_commas_6_alltime_name% &a→ &#B6FFA1%ajlb_lb_vault_eco_balance_commas_6_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&#8AFF00#7 &f%ajlb_lb_vault_eco_balance_commas_7_alltime_name% &a→ &#B6FFA1%ajlb_lb_vault_eco_balance_commas_7_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&#8AFF00#8 &f%ajlb_lb_vault_eco_balance_commas_8_alltime_name% &a→ &#B6FFA1%ajlb_lb_vault_eco_balance_commas_8_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&#8AFF00#9 &f%ajlb_lb_vault_eco_balance_commas_9_alltime_name% &a→ &#B6FFA1%ajlb_lb_vault_eco_balance_commas_9_alltime_value%
+      ⛃'
+    height: 0.3
+  - content: '&#8AFF00#10 &f%ajlb_lb_vault_eco_balance_commas_10_alltime_name% &a→
+      &#B6FFA1%ajlb_lb_vault_eco_balance_commas_10_alltime_value% ⛃'
+    height: 0.3
+  - content: '&f'
+    height: 0.3
+  - content: '&#8AFF00• ʏᴏᴜʀ ᴘᴏꜱɪᴛɪᴏɴ:'
+    height: 0.3
+  - content: '&#8AFF00#%ajlb_position_vault_eco_balance_commas_alltime% &f%player_name%
+      &a→ &#B6FFA1%ajlb_value_vault_eco_balance_commas_alltime% ⛃'
+    height: 0.3
+  actions: {}
